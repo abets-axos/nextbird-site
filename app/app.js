@@ -74,14 +74,16 @@
   const topic = e => C.topicLabel(snapshot, e.topic);
   const coverKey = e => e.cover.src.replace(/^.*\//, "").replace(/\.\w+$/, "");
   // The event's own image (cropped for the app at build time) when there is one; otherwise its drawn cover.
-  // A photo licensed without changes (photo.whole) is shown whole on its tone: never cropped or blurred.
+  // A photo licensed without changes (photo.whole) is never cropped or blurred: its frame takes the photo's own
+  // proportions (photo.w x photo.h), so the photo fills it edge to edge.
   const poster = (e, cls = "poster") => e.photo
-    ? `<img class="${cls} photo${e.photo.whole ? " whole" : ""}" src="${esc(e.photo.card)}" alt="${esc(`${e.title} 행사 이미지`)}" width="720" height="900">`
+    ? `<img class="${cls} photo${e.photo.whole ? " whole" : ""}" src="${esc(e.photo.card)}" alt="${esc(`${e.title} 행사 이미지`)}" width="${e.photo.whole && e.photo.w ? e.photo.w : 720}" height="${e.photo.whole && e.photo.h ? e.photo.h : 900}">`
     : `<img class="${cls} drawn" src="${esc(e.cover.src)}" alt="${esc(e.cover.alt)}" width="1152" height="912">`;
   const thumb = e => e.photo
-    ? `<img class="thumb${e.photo.whole ? " whole" : ""}" src="${esc(e.photo.thumb)}" alt="" width="76" height="76" loading="lazy">`
+    ? `<img class="thumb${e.photo.whole ? " whole" : ""}" src="${esc(e.photo.thumb)}" alt="" width="${e.photo.whole && e.photo.tw ? e.photo.tw : 76}" height="${e.photo.whole && e.photo.th ? e.photo.th : 76}" loading="lazy">`
     : `<img class="thumb drawn" src="${esc(e.cover.src)}" alt="" width="76" height="76" loading="lazy">`;
   const titleOf = e => e.displayTitle || e.title;
+  const wholeFrame = e => (e.photo && e.photo.whole && e.photo.w ? " whole-frame" : "");
   const kicker = e => e.kicker ? `<p class="kicker">${esc(e.kicker)}</p>` : "";
   // The stage: the page takes the colour of the invitation shown (a blurred copy of its image and its tone).
   const stage = document.querySelector(".backdrop");
@@ -104,8 +106,9 @@
   }
   const sessionCount = e => (e.sessions || []).filter(s => !s.past).length;
   const placeLine = e => e.mode === "online" ? "온라인" : `${esc(C.placeLabel(e))}${e.venue ? `<span class="middot">·</span>${esc(e.venue)}` : ""}`;
+  const when = e => { const w = C.whenParts(e); return `<span class="fact-date">${esc(w.date)}</span>${w.time ? `<span class="fact-time">${esc(w.time)}</span>` : ""}`; };
   const facts = e => `<div class="facts">
-      <div>${icon("calendar")}<span>${esc(C.whenLabel(e))}</span></div>
+      <div>${icon("calendar")}<span>${when(e)}</span></div>
       <div>${icon("pin")}<span>${placeLine(e)}</span></div></div>`;
   const tags = e => `<div class="tags"><span class="category">${esc(topic(e))}</span><span class="fee">${esc(C.priceText(e))}</span></div>`;
   const saveButton = (e, wide) => wide
@@ -113,7 +116,7 @@
     : `<button class="save-action" type="button" data-save="${esc(e.id)}" aria-pressed="${isSaved(e.id)}" aria-label="${isSaved(e.id) ? "보관 해제" : "초대장 보관"}">${icon(isSaved(e.id) ? "saved" : "bookmark")}</button>`;
   function row(e, extra = "") {
     return `<a href="#invite/${encodeURIComponent(e.id)}" data-event="${esc(e.id)}">${thumb(e)}
-      <span><strong>${esc(e.title)}</strong><small>${esc(C.whenLabel(e))} · ${esc(C.placeLabel(e))} · ${esc(C.priceText(e))}</small>${extra}</span>
+      <span><strong>${esc(e.title)}</strong><small class="row-when">${esc(C.whenLabel(e))}</small><small>${esc(C.placeLabel(e))} · ${esc(C.priceText(e))}</small>${extra}</span>
       ${statusChip(e)}</a>`;
   }
   const list = items => `<ul class="results">${items.map(e => `<li>${row(e)}</li>`).join("")}</ul>`;
@@ -121,13 +124,14 @@
   // ---------- today: a finite edition, one invitation at a time ----------
   function renderToday(arg) {
     const head = (position, total) => `<div class="issue-head"><div class="issue-heading">
-        <span class="issue-date"><span class="line-mark"></span>${esc(C.dayLabel(today))} · ${snapshot.demo ? "시연판" : snapshot.editionKind === "rules" ? "규칙으로 고른 행사" : "편집판"}</span>
+        <span class="issue-date"><span class="line-mark"></span>${esc(C.dayLabel(today))} · ${snapshot.demo ? "시연판" : snapshot.editionKind === "rules" ? "분야마다 한 장씩" : "편집판"}</span>
         <h1 id="home-title" tabindex="-1">오늘의 초대장<span class="title-dot">.</span></h1></div>${position}</div>`;
     const briefCount = C.hasPrefs(prefs) ? C.brief(snapshot, prefs).items.length : null;
     const briefLink = briefCount === null ? `<a href="#brief">내 관심사로 고르기</a>`
       : `<a href="#brief" class="brief-entry">내 브리핑 ${briefCount}건</a>`;
-    const rule = snapshot.editionKind === "rules" ? `<p class="edition-rule">${esc(C.editionRuleText(snapshot))}</p>` : "";
-    // Council decision (option B): the briefing entry comes before the first card. The rule text follows the card.
+    // Council decision (option B): the briefing entry comes before the first card. Each rule-based card says
+    // in a few words why it is in the edition (its topic, and when it starts or how long it still runs).
+    const reason = e => snapshot.editionKind === "rules" ? `<p class="pick-reason"><span>${esc(topic(e))}</span>${esc(C.pickReason(snapshot, e))}</p>` : "";
     const links = `<p class="issue-links">${briefLink}<a href="#today/list">목록으로 보기</a></p>`;
     if (!picks.length) {
       main.innerHTML = `<section class="discovery">${head("", 0)}<div class="empty"><h2>이번 호에 발행된 초대장이 없어요</h2>
@@ -163,15 +167,14 @@
     const more = sessionCount(e) > 1 ? `<p class="more-sessions">이 행사는 ${sessionCount(e)}회 열려요</p>` : "";
     main.innerHTML = `<section class="discovery" aria-labelledby="home-title">${head(position)}${links}
       <article class="feature invite-card">
-        <a class="feature-image" href="#invite/${encodeURIComponent(e.id)}" data-event="${esc(e.id)}" aria-label="${esc(e.title)} 초대장 열기">${poster(e)}</a>
+        <a class="feature-image${wholeFrame(e)}" href="#invite/${encodeURIComponent(e.id)}" data-event="${esc(e.id)}" aria-label="${esc(e.title)} 초대장 열기">${poster(e)}</a>
         <div class="feature-copy">
-          ${kicker(e)}
+          ${reason(e)}${kicker(e)}
           <h2 class="event-title">${esc(titleOf(e))}</h2>
           ${e.note ? `<p class="editor-line">${esc(e.note)}</p>` : ""}
           ${facts(e)}${more}
-          <div class="card-meta">${tags(e)}${statusChip(e)}</div>
+          <div class="card-meta">${snapshot.editionKind === "rules" ? `<div class="tags"><span class="fee">${esc(C.priceText(e))}</span></div>` : tags(e)}${statusChip(e)}</div>
           <div class="actions"><a class="primary" href="#invite/${encodeURIComponent(e.id)}" data-event="${esc(e.id)}">초대장 열기${icon("arrow")}</a>${saveButton(e)}</div>
-          ${rule ? `<div class="edition-links">${rule}</div>` : ""}
         </div>
       </article></section>`;
     return "오늘의 초대장";
@@ -356,11 +359,11 @@
     main.innerHTML = `<article class="invitation theme-${esc(coverKey(e))}">
       <a class="back" href="${esc(returnHash())}" data-return>${icon("back")}돌아가기</a>
       <div class="invite-shell">
-        <div class="invite-cover">${poster(e)}</div>
+        <div class="invite-cover${wholeFrame(e)}">${poster(e)}</div>
         <div class="invite-heading">${kicker(e)}
           <h1 tabindex="-1">${esc(titleOf(e))}</h1>${(e.host && e.host !== e.kicker) || snapshot.demo ? `<p class="host">${e.host && e.host !== e.kicker ? `${esc(e.host)} 주최` : ""}${snapshot.demo ? `${e.host && e.host !== e.kicker ? " · " : ""}가상 행사` : ""}</p>` : ""}</div>
         <div class="invite-body">
-          <div class="invite-logistics">${e.join ? `<p class="when-line">${icon("calendar")}<span>${esc(C.whenLabel(e))}</span></p>${whereCard(e)}` : facts(e)}<div class="card-meta">${tags(e)}${statusChip(e)}</div></div>
+          <div class="invite-logistics">${e.join ? `<p class="when-line">${icon("calendar")}<span>${when(e)}</span></p>${whereCard(e)}` : facts(e)}<div class="card-meta">${tags(e)}${statusChip(e)}</div></div>
           ${noticeBoxes(e)}
           ${sessionsPanel(e)}
           ${e.note ? `<div class="editor-note"><img src="assets/sparrow.png" width="35" height="28" alt=""><div><h2>참새가 고른 이유</h2><p>${esc(e.note)}</p></div></div>` : ""}

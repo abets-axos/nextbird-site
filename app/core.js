@@ -57,6 +57,33 @@
     const sameDay = event.end.slice(0, 10) === event.start.slice(0, 10);
     return `${day} · ${clock(event.start)}–${sameDay ? "" : `${dayLabel(event.end, false)} `}${clock(event.end)}${disputed}`;
   }
+  // The same facts as whenLabel, split for cards that put the days and the hours on their own lines.
+  // A range in one month names the month once ("12월 7일 (월) – 8일 (화)").
+  function whenParts(event) {
+    const first = firstDay(event);
+    const years = event.endDate && event.endDate.slice(0, 4) !== first.slice(0, 4);
+    const range = to => {
+      const sameMonth = !years && to.slice(0, 7) === first.slice(0, 7);
+      const { d } = ymd(to);
+      return `${years ? `${first.slice(0, 4)}년 ` : ""}${dayLabel(first)} – ${years ? `${to.slice(0, 4)}년 ` : ""}${sameMonth ? `${d}일 (${WEEKDAYS[dow(to)]})` : dayLabel(to)}`;
+    };
+    const multi = event.endDate && event.endDate !== first;
+    if (!event.timeKnown) return { date: `${multi && event.periodKind === "operating" ? "운영 기간 " : ""}${multi ? range(event.endDate) : dayLabel(first)}`, time: event.timeNote || "" };
+    const disputed = event.startDisputed ? " · 시각 확인 필요" : "";
+    if (!event.end) return multi ? { date: range(event.endDate), time: `첫날 ${clock(event.start)} 시작${disputed}` } : { date: dayLabel(first), time: `${clock(event.start)}${disputed}` };
+    const sameDay = event.end.slice(0, 10) === first;
+    return sameDay ? { date: dayLabel(first), time: `${clock(event.start)}–${clock(event.end)}${disputed}` }
+      : { date: range(event.end.slice(0, 10)), time: `${clock(event.start)} – ${dayLabel(event.end, false)} ${clock(event.end)}${disputed}` };
+  }
+  // Why an event is in today's edition, in one short phrase: when it starts, or how long it still runs.
+  function pickReason(snapshot, event) {
+    const days = (a, b) => Math.round((Date.UTC(ymd(a).y, ymd(a).m - 1, ymd(a).d) - Date.UTC(ymd(b).y, ymd(b).m - 1, ymd(b).d)) / 86400000);
+    const today = snapshot.today, first = firstDay(event), last = lastDay(event);
+    if (first > today) { const n = days(first, today); return n === 1 ? "내일 시작" : `${n}일 뒤 시작`; }
+    if (first === today) return "오늘 시작";
+    const left = days(last, today);
+    return left <= 0 ? "오늘 마지막 날" : left === 1 ? "내일까지" : `${left}일 남음`;
+  }
   const stampLabel = value => `${String(value).slice(0, 10).replaceAll("-", ".")} ${clock(value)}`;
   function ageLabel(checkedAt, asOf) {
     const hours = Math.max(0, Math.floor((Date.parse(asOf) - Date.parse(checkedAt)) / 3600000));
@@ -286,10 +313,11 @@
     return { prefs: p, ready: true, items, matched: matches.length, until };
   }
 
-  // How a rule-based edition was chosen, in the words the app and the landing page both show.
+  // How a rule-based edition was chosen, in one sentence (the landing page). Each card adds its own reason
+  // (pickReason); the full order is in tools/pipeline.cjs.
   function editionRuleText(snapshot) {
-    return `앞으로 ${snapshot.editionWindowDays}일 안에 시작하는 행사 중 분야마다 하나씩, 시작일이 가까운 순으로 골랐어요. ` +
-      "자리가 남으면 이미 기간이 시작된 행사 중 끝나는 날이 가까운 것으로 채워요. 같은 날이면 접수 중으로 확인된 행사를 앞에 놓아요. 편집자가 쓴 글은 없어요.";
+    const days = snapshot.editionWindowDays;
+    return `${days === 14 ? "2주" : `${days}일`} 안에 열리는 행사에서 분야마다 한 장씩, 가까운 날부터 골랐어요.`;
   }
   function touchesWeekend(from, to) {
     for (let d = from, i = 0; d <= to && i < 7; d = addDays(d, 1), i++) if (dow(d) === 0 || dow(d) === 6) return true;
@@ -330,7 +358,7 @@
   }
 
   return {
-    SCHEMA, BRIEF_DAYS, BRIEF_LIMIT, dow, addDays, dayLabel, whenLabel, editionRuleText, stampLabel, ageLabel, priceLabel, priceText, isFree, placeLabel,
+    SCHEMA, BRIEF_DAYS, BRIEF_LIMIT, dow, addDays, dayLabel, whenLabel, whenParts, pickReason, editionRuleText, stampLabel, ageLabel, priceLabel, priceText, isFree, placeLabel,
     statusLabel, isActive, sessionApplication, isSuggestible, firstDay, lastDay, topicLabel, applicationState, changeSummary, parseCriteria, serializeCriteria, cleanCriteria,
     conditionCount, dateRange, search, cleanPrefs, hasPrefs, brief, resolveId, savedView, validateSnapshot
   };

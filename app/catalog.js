@@ -4,12 +4,12 @@ window.NEXTBIRD_SNAPSHOT = {
  "demo": false,
  "editionKind": "rules",
  "editionWindowDays": 14,
- "collectedAt": "2026-12-07T06:14:58+09:00",
- "asOf": "2026-12-07T06:14:59+09:00",
+ "collectedAt": "2026-12-07T08:15:30+09:00",
+ "asOf": "2026-12-07T08:16:49+09:00",
  "today": "2026-12-07",
  "tz": "Asia/Seoul",
  "staleAfterDays": 7,
- "inputsHash": "f4fecd0c9c137151",
+ "inputsHash": "f3476b763f8abb2d",
  "sources": [
   {
    "id": "seoul-culture",
@@ -17,6 +17,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "tier": "public",
    "editable": true,
    "attribution": "서울특별시, 서울시 문화행사 정보(서울 열린데이터광장), 공공누리 제1유형",
+   "credit": "서울특별시 문화행사 정보(공공누리 제1유형)",
    "licenseUrl": "https://data.seoul.go.kr/dataList/OA-15486/S/1/datasetView.do"
   },
   {
@@ -25,6 +26,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "tier": "public",
    "editable": true,
    "attribution": "서울특별시, 서울시 교육 공공서비스예약 정보(서울 열린데이터광장)",
+   "credit": "서울특별시 교육 공공서비스예약",
    "licenseUrl": "https://data.seoul.go.kr/dataList/OA-2268/S/1/datasetView.do"
   },
   {
@@ -41,6 +43,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "tier": "public",
    "editable": true,
    "attribution": "한국관광공사, 국문 관광정보 서비스(공공데이터포털), 이용허락범위 제한 없음. 사진은 공공누리 제3유형(출처표시·변경금지)",
+   "credit": "한국관광공사(사진 공공누리 제3유형)",
    "licenseUrl": "https://www.data.go.kr/data/15101578/openapi.do"
   },
   {
@@ -49,6 +52,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "tier": "public",
    "editable": true,
    "attribution": "한국문화정보원, 한눈에보는문화정보(공공데이터포털), 이용허락범위 제한 없음",
+   "credit": "한국문화정보원",
    "licenseUrl": "https://www.data.go.kr/data/15138937/openapi.do"
   }
  ],
@@ -328,7 +332,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "페인터즈 광화문 전용관",
    "host": "㈜펜타토닉",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:11:05+09:00",
+   "anchorCheckedAt": "2026-12-07T08:15:23+09:00",
    "price": {
     "kind": "paid",
     "amount": null,
@@ -374,7 +378,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:11:05+09:00",
+   "lastCheckedAt": "2026-12-07T08:15:23+09:00",
    "changes": [],
    "conflicts": [],
    "series": "5054b4204307",
@@ -396,7 +400,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "한국관광공사 행사·축제 정보",
      "tier": "public",
      "key": "kto-festival/t3481597",
-     "capturedAt": "2026-12-07T06:11:05+09:00",
+     "capturedAt": "2026-12-07T08:15:23+09:00",
      "title": "페인터즈",
      "start": null,
      "date": "2022-11-01",
@@ -419,11 +423,15 @@ window.NEXTBIRD_SNAPSHOT = {
     }
    ],
    "photo": {
-    "card": "media/967ff49f1a3226a76a94-0d005993d7-v1-w-card.jpg",
-    "thumb": "media/967ff49f1a3226a76a94-0d005993d7-v1-w-thumb.jpg",
+    "card": "media/967ff49f1a3226a76a94-0d005993d7-v2-w-card.jpg",
+    "thumb": "media/967ff49f1a3226a76a94-0d005993d7-v2-w-thumb.jpg",
     "tone": "#3d4147",
     "credit": "한국관광공사 행사·축제 정보",
-    "whole": true
+    "whole": true,
+    "w": 470,
+    "h": 627,
+    "tw": 240,
+    "th": 320
    }
   },
   {
@@ -1780,7 +1788,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "동대문디자인플라자(DDP)",
    "host": "서울특별시",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:57+09:00",
+   "anchorCheckedAt": "2026-12-07T08:15:15+09:00",
    "price": {
     "kind": "paid",
     "amount": null,
@@ -1826,7 +1834,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:57+09:00",
+   "lastCheckedAt": "2026-12-07T08:15:15+09:00",
    "changes": [],
    "conflicts": [],
    "series": "f23c7a41c292",
@@ -1848,7 +1856,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "한국관광공사 행사·축제 정보",
      "tier": "public",
      "key": "kto-festival/t3473295",
-     "capturedAt": "2026-12-07T06:10:57+09:00",
+     "capturedAt": "2026-12-07T08:15:15+09:00",
      "title": "DDP 건축투어",
      "start": null,
      "date": "2026-01-01",
@@ -1871,11 +1879,15 @@ window.NEXTBIRD_SNAPSHOT = {
     }
    ],
    "photo": {
-    "card": "media/cfdd53303943e6b67cbb-5665c391c8-v1-w-card.jpg",
-    "thumb": "media/cfdd53303943e6b67cbb-5665c391c8-v1-w-thumb.jpg",
+    "card": "media/cfdd53303943e6b67cbb-5665c391c8-v2-w-card.jpg",
+    "thumb": "media/cfdd53303943e6b67cbb-5665c391c8-v2-w-thumb.jpg",
     "tone": "#2e5255",
     "credit": "한국관광공사 행사·축제 정보",
-    "whole": true
+    "whole": true,
+    "w": 443,
+    "h": 627,
+    "tw": 226,
+    "th": 320
    }
   },
   {
@@ -12637,7 +12649,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울남산국악당, 남산골한옥마을 천우각 일대",
    "host": "서울특별시 문화본부 문화예술과",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:40+09:00",
+   "anchorCheckedAt": "2026-12-07T08:14:58+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -12674,7 +12686,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:40+09:00",
+   "lastCheckedAt": "2026-12-07T08:14:58+09:00",
    "changes": [],
    "conflicts": [],
    "series": "dc894c6b068b",
@@ -12696,7 +12708,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "한국관광공사 행사·축제 정보",
      "tier": "public",
      "key": "kto-festival/t4178037",
-     "capturedAt": "2026-12-07T06:10:40+09:00",
+     "capturedAt": "2026-12-07T08:14:58+09:00",
      "title": "서울한국춤페스티벌",
      "start": null,
      "date": "2026-12-07",
@@ -12719,11 +12731,15 @@ window.NEXTBIRD_SNAPSHOT = {
     }
    ],
    "photo": {
-    "card": "media/13f244a4341ed01dacc2-ceb4ff4c3e-v1-w-card.jpg",
-    "thumb": "media/13f244a4341ed01dacc2-ceb4ff4c3e-v1-w-thumb.jpg",
+    "card": "media/13f244a4341ed01dacc2-ceb4ff4c3e-v2-w-card.jpg",
+    "thumb": "media/13f244a4341ed01dacc2-ceb4ff4c3e-v2-w-thumb.jpg",
     "tone": "#323141",
     "credit": "한국관광공사 행사·축제 정보",
-    "whole": true
+    "whole": true,
+    "w": 940,
+    "h": 627,
+    "tw": 320,
+    "th": 213
    }
   },
   {
@@ -13308,7 +13324,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "광화문광장 일대",
    "host": "서울특별시",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:35+09:00",
+   "anchorCheckedAt": "2026-12-07T08:14:52+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -13345,7 +13361,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:35+09:00",
+   "lastCheckedAt": "2026-12-07T08:14:52+09:00",
    "changes": [],
    "conflicts": [],
    "series": "2c21fac4ec2a",
@@ -13367,7 +13383,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "한국관광공사 행사·축제 정보",
      "tier": "public",
      "key": "kto-festival/t3073454",
-     "capturedAt": "2026-12-07T06:10:35+09:00",
+     "capturedAt": "2026-12-07T08:14:52+09:00",
      "title": "서울라이트 광화문",
      "start": null,
      "date": "2026-12-11",
@@ -13390,11 +13406,15 @@ window.NEXTBIRD_SNAPSHOT = {
     }
    ],
    "photo": {
-    "card": "media/c1377213c5fcdb4c2d2d-a0ee979bb8-v1-w-card.jpg",
-    "thumb": "media/c1377213c5fcdb4c2d2d-a0ee979bb8-v1-w-thumb.jpg",
+    "card": "media/c1377213c5fcdb4c2d2d-a0ee979bb8-v2-w-card.jpg",
+    "thumb": "media/c1377213c5fcdb4c2d2d-a0ee979bb8-v2-w-thumb.jpg",
     "tone": "#2f2932",
     "credit": "한국관광공사 행사·축제 정보",
-    "whole": true
+    "whole": true,
+    "w": 443,
+    "h": 627,
+    "tw": 226,
+    "th": 320
    }
   },
   {
@@ -13431,7 +13451,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울특별시 중구 청계천 청계광장 일대",
    "host": "경향신문사",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:50+09:00",
+   "anchorCheckedAt": "2026-12-07T08:15:08+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -13468,7 +13488,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:50+09:00",
+   "lastCheckedAt": "2026-12-07T08:15:08+09:00",
    "changes": [],
    "conflicts": [],
    "series": "cd0fb2d33dd0",
@@ -13490,7 +13510,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "한국관광공사 행사·축제 정보",
      "tier": "public",
      "key": "kto-festival/t2785797",
-     "capturedAt": "2026-12-07T06:10:50+09:00",
+     "capturedAt": "2026-12-07T08:15:08+09:00",
      "title": "청계천의 빛",
      "start": null,
      "date": "2026-12-11",
@@ -13513,11 +13533,15 @@ window.NEXTBIRD_SNAPSHOT = {
     }
    ],
    "photo": {
-    "card": "media/1e5974c38a1264570713-bbaf23aacb-v1-w-card.jpg",
-    "thumb": "media/1e5974c38a1264570713-bbaf23aacb-v1-w-thumb.jpg",
+    "card": "media/1e5974c38a1264570713-bbaf23aacb-v2-w-card.jpg",
+    "thumb": "media/1e5974c38a1264570713-bbaf23aacb-v2-w-thumb.jpg",
     "tone": "#322a2e",
     "credit": "한국관광공사 행사·축제 정보",
-    "whole": true
+    "whole": true,
+    "w": 940,
+    "h": 705,
+    "tw": 320,
+    "th": 240
    }
   },
   {
