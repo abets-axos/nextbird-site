@@ -45,6 +45,10 @@
     }
     if (!event.timeKnown) return `${day} · 시간 미확인`;
     const disputed = event.startDisputed ? " · 시각 확인 필요" : "";
+    if (!event.end && event.endDate && event.endDate !== firstDay(event)) {
+      const endYear = event.endDate.slice(0, 4) !== firstDay(event).slice(0, 4) ? `${event.endDate.slice(0, 4)}년 ` : "";
+      return `${day} ${clock(event.start)} – ${endYear}${dayLabel(event.endDate)}${disputed}`;
+    }
     if (!event.end) return `${day} · ${clock(event.start)}${disputed}`;
     const sameDay = event.end.slice(0, 10) === event.start.slice(0, 10);
     return `${day} · ${clock(event.start)}–${sameDay ? "" : `${dayLabel(event.end, false)} `}${clock(event.end)}${disputed}`;
@@ -181,7 +185,8 @@
     const items = snapshot.events.filter(e => {
       if (e.past && !c.past) return false;
       if (range && (lastDay(e) < range[0] || firstDay(e) > range[1])) return false;
-      if (c.where.length && !c.where.includes(placeLabel(e))) return false;
+      // An event held both on site and online also matches "온라인".
+      if (c.where.length && !c.where.includes(placeLabel(e)) && !(e.alsoOnline && c.where.includes("온라인"))) return false;
       if (c.topic.length && !c.topic.includes(e.topic)) return false;
       if (c.open && !isActive(e)) return false;
       if (words.length) {
@@ -235,7 +240,7 @@
       const day = firstDay(e) < snapshot.today ? snapshot.today : firstDay(e);
       if (lastDay(e) < snapshot.today || firstDay(e) > until) return false;
       if (p.topics.length && !p.topics.includes(e.topic)) return false;
-      if ((p.regions.length || p.online) && !((e.mode === "online" && p.online) || (e.mode === "offline" && p.regions.includes(e.region)))) return false;
+      if ((p.regions.length || p.online) && !(((e.mode === "online" || e.alsoOnline) && p.online) || (e.mode === "offline" && p.regions.includes(e.region)))) return false;
       const weekday = dow(day);
       if (p.time === "weeknight" && (!e.timeKnown || weekday === 0 || weekday === 6 || Number(e.start.slice(11, 13)) < 18)) return false;
       if (p.time === "weekend" && !touchesWeekend(day, lastDay(e) < until ? lastDay(e) : until)) return false;
@@ -254,7 +259,7 @@
       perSource.set(e.anchorSource, (perSource.get(e.anchorSource) || 0) + 1);
       const reasons = [];
       if (p.topics.length) reasons.push(`관심사 ‘${topicLabel(snapshot, e.topic)}’`);
-      if (p.regions.length || p.online) reasons.push(e.mode === "online" ? "온라인" : `지역 ‘${e.region}’`);
+      if (p.regions.length || p.online) reasons.push(e.mode === "online" || (e.alsoOnline && !p.regions.includes(e.region)) ? "온라인" : `지역 ‘${e.region}’`);
       if (p.time) reasons.push(p.time === "weeknight" ? "평일 저녁" : "주말");
       if (p.freeOnly) reasons.push("무료");
       if (picks.has(e.id)) reasons.push(snapshot.editionKind === "rules" ? "오늘의 초대장" : "옆집참새 편집");

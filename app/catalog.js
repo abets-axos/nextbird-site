@@ -4,12 +4,12 @@ window.NEXTBIRD_SNAPSHOT = {
  "demo": false,
  "editionKind": "rules",
  "editionWindowDays": 14,
- "collectedAt": "2026-12-06T18:07:23+09:00",
- "asOf": "2026-12-06T18:07:23+09:00",
+ "collectedAt": "2026-12-06T18:10:42+09:00",
+ "asOf": "2026-12-06T18:16:17+09:00",
  "today": "2026-12-06",
  "tz": "Asia/Seoul",
  "staleAfterDays": 7,
- "inputsHash": "71625f06fcbe8960",
+ "inputsHash": "e25392dff2a38ede",
  "sources": [
   {
    "id": "seoul-culture",
@@ -26,6 +26,14 @@ window.NEXTBIRD_SNAPSHOT = {
    "editable": true,
    "attribution": "서울특별시, 서울시 교육 공공서비스예약 정보(서울 열린데이터광장)",
    "licenseUrl": "https://data.seoul.go.kr/dataList/OA-2268/S/1/datasetView.do"
+  },
+  {
+   "id": "dev-event",
+   "name": "Dev-Event 개발자 행사 모음",
+   "tier": "aggregator",
+   "editable": true,
+   "attribution": "Dev-Event(brave-people, GitHub)의 개발자 행사 목록에서 제목·일시·분류·주최·링크만 가져옴",
+   "licenseUrl": "https://github.com/brave-people/Dev-Event"
   }
  ],
  "topics": [
@@ -40,6 +48,10 @@ window.NEXTBIRD_SNAPSHOT = {
   {
    "id": "work",
    "label": "일 · 창업"
+  },
+  {
+   "id": "tech",
+   "label": "IT · 개발"
   },
   {
    "id": "learn",
@@ -105,7 +117,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "ev-44a471dfdf",
    "ev-9723ada326",
    "ev-9c2407b8fd",
-   "ev-1306abe1f6"
+   "ev-f54b3fe0e8"
   ]
  },
  "events": [
@@ -148,6 +160,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -220,6 +233,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -292,6 +306,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:19+09:00",
@@ -364,6 +379,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:18+09:00",
@@ -436,6 +452,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -508,6 +525,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -580,6 +598,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -652,6 +671,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -729,6 +749,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:14+09:00",
@@ -801,6 +822,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -873,6 +895,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -945,6 +968,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:11+09:00",
@@ -1022,6 +1046,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:09+09:00",
@@ -1094,6 +1119,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:09+09:00",
@@ -1166,6 +1192,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:09+09:00",
@@ -1238,6 +1265,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -1310,6 +1338,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:08+09:00",
@@ -1382,6 +1411,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -1454,6 +1484,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -1526,6 +1557,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -1598,6 +1630,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -1670,6 +1703,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -1742,6 +1776,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:08+09:00",
@@ -1814,6 +1849,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -1886,6 +1922,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -1958,6 +1995,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:08+09:00",
@@ -2035,6 +2073,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:08+09:00",
@@ -2107,6 +2146,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:08+09:00",
@@ -2179,6 +2219,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -2251,6 +2292,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -2323,6 +2365,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:08+09:00",
@@ -2395,6 +2438,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -2467,6 +2511,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -2539,6 +2584,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:08+09:00",
@@ -2611,6 +2657,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -2683,6 +2730,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -2755,6 +2803,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:08+09:00",
@@ -2827,6 +2876,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -2899,6 +2949,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -2971,6 +3022,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -3048,6 +3100,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:08+09:00",
@@ -3120,6 +3173,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -3192,6 +3246,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -3269,6 +3324,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:08+09:00",
@@ -3341,6 +3397,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -3413,6 +3470,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -3485,6 +3543,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:08+09:00",
@@ -3557,6 +3616,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:08+09:00",
@@ -3629,6 +3689,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -3706,6 +3767,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -3778,6 +3840,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -3855,6 +3918,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -3927,6 +3991,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -3999,6 +4064,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -4071,6 +4137,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -4143,6 +4210,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -4215,6 +4283,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -4287,6 +4356,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -4359,6 +4429,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -4431,6 +4502,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -4503,6 +4575,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -4575,6 +4648,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -4647,6 +4721,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -4719,6 +4794,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -4791,6 +4867,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -4868,6 +4945,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -4940,6 +5018,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -5012,6 +5091,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -5084,6 +5164,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -5156,6 +5237,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -5233,6 +5315,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -5305,6 +5388,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -5377,6 +5461,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -5454,6 +5539,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -5526,6 +5612,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -5598,6 +5685,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:07+09:00",
@@ -5675,6 +5763,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -5747,6 +5836,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -5819,6 +5909,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -5891,6 +5982,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -5963,6 +6055,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -6035,6 +6128,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -6107,6 +6201,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -6179,6 +6274,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -6251,6 +6347,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -6323,6 +6420,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -6395,6 +6493,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -6472,6 +6571,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -6544,6 +6644,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -6620,6 +6721,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -6692,6 +6794,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -6764,6 +6867,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -6836,6 +6940,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -6908,6 +7013,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -6980,6 +7086,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -7052,6 +7159,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -7124,6 +7232,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -7196,6 +7305,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -7268,6 +7378,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -7340,6 +7451,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -7412,6 +7524,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -7489,6 +7602,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -7561,6 +7675,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -7633,6 +7748,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -7705,6 +7821,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -7777,6 +7894,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -7849,6 +7967,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -7921,6 +8040,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -7993,6 +8113,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -8065,6 +8186,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -8137,6 +8259,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -8209,6 +8332,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -8281,6 +8405,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -8353,6 +8478,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -8425,6 +8551,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -8497,6 +8624,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -8569,6 +8697,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -8641,6 +8770,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -8713,6 +8843,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -8785,6 +8916,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -8857,6 +8989,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -8929,6 +9062,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -9001,6 +9135,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -9073,6 +9208,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -9145,6 +9281,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -9217,6 +9354,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -9289,6 +9427,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -9361,6 +9500,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -9433,6 +9573,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -9505,6 +9646,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -9577,6 +9719,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:06+09:00",
@@ -9649,6 +9792,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -9721,6 +9865,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -9793,6 +9938,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -9865,6 +10011,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -9942,6 +10089,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -10014,6 +10162,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -10086,6 +10235,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -10158,6 +10308,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -10235,6 +10386,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -10312,6 +10464,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -10389,6 +10542,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -10461,6 +10615,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -10533,6 +10688,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -10605,6 +10761,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -10677,6 +10834,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -10749,6 +10907,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -10821,6 +10980,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -10893,6 +11053,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -10965,6 +11126,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -11042,6 +11204,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -11119,6 +11282,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -11191,6 +11355,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -11263,6 +11428,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -11340,6 +11506,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -11412,6 +11579,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -11484,6 +11652,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -11556,6 +11725,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -11628,6 +11798,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -11700,6 +11871,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -11772,6 +11944,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -11844,6 +12017,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -11916,6 +12090,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -11988,6 +12163,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -12060,6 +12236,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -12132,6 +12309,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -12204,6 +12382,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -12230,6 +12409,75 @@ window.NEXTBIRD_SNAPSHOT = {
      "key": "seoul-culture/c159911",
      "capturedAt": "2026-12-06T18:07:05+09:00",
      "title": "[서울시] 서울시 공공미술 작품전시 《평화의 잔상》",
+     "start": null,
+     "priceText": "무료",
+     "statusText": "주최측확인",
+     "anchor": true
+    }
+   ]
+  },
+  {
+   "id": "ev-280e4b75d7",
+   "title": "TripPups AI Game Hackathon 2026",
+   "topic": "tech",
+   "start": "2026-10-26T00:00:00+09:00",
+   "end": null,
+   "endDate": "2026-12-12",
+   "timeKnown": false,
+   "mode": "online",
+   "region": null,
+   "venue": null,
+   "host": "Trip-Pups",
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-06T18:10:42+09:00",
+   "price": {
+    "kind": "free",
+    "amount": 0
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "see_source",
+    "method": null,
+    "url": null,
+    "verified": false
+   },
+   "sourceUrl": "https://github.com/brave-people/Dev-Event",
+   "relatedUrl": "https://hackon.kr/e/d0c8a7e5",
+   "facts": [
+    [
+     "분류",
+     "대회, AI"
+    ]
+   ],
+   "periodKind": null,
+   "alsoOnline": false,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-06T18:10:42+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "3b73cf64c76f",
+   "anchorSource": "dev-event",
+   "editorial": false,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "text": "",
+    "sourceName": "Dev-Event 개발자 행사 모음"
+   },
+   "cover": {
+    "src": "assets/covers/tech.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "dev-event",
+     "sourceName": "Dev-Event 개발자 행사 모음",
+     "tier": "aggregator",
+     "key": "dev-event/ube2a4fd6a13623db",
+     "capturedAt": "2026-12-06T18:10:42+09:00",
+     "title": "TripPups AI Game Hackathon 2026",
      "start": null,
      "priceText": "무료",
      "statusText": "주최측확인",
@@ -12276,6 +12524,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -12348,6 +12597,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -12420,6 +12670,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -12492,6 +12743,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -12564,6 +12816,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -12636,6 +12889,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -12708,6 +12962,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -12780,6 +13035,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -12852,6 +13108,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -12924,6 +13181,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -12996,6 +13254,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -13068,6 +13327,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -13140,6 +13400,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -13212,6 +13473,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -13289,6 +13551,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -13361,6 +13624,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -13433,6 +13697,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -13505,6 +13770,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -13577,6 +13843,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -13649,6 +13916,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -13721,6 +13989,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -13793,6 +14062,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -13865,6 +14135,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -13937,6 +14208,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -14009,6 +14281,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -14081,6 +14354,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -14153,6 +14427,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -14225,6 +14500,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -14297,6 +14573,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -14369,6 +14646,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -14441,6 +14719,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -14513,6 +14792,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -14590,6 +14870,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -14662,6 +14943,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -14734,6 +15016,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -14806,6 +15089,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -14878,6 +15162,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -14950,6 +15235,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -15022,6 +15308,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -15094,6 +15381,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -15166,6 +15454,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -15238,6 +15527,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -15310,6 +15600,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -15382,6 +15673,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -15454,6 +15746,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -15526,6 +15819,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -15598,6 +15892,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -15670,6 +15965,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -15742,6 +16038,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -15814,6 +16111,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -15886,6 +16184,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -15958,6 +16257,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -16030,6 +16330,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -16102,6 +16403,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -16174,6 +16476,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -16246,6 +16549,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -16318,6 +16622,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -16390,6 +16695,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -16462,6 +16768,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -16534,6 +16841,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -16606,6 +16914,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -16678,6 +16987,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -16750,6 +17060,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -16822,6 +17133,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -16894,6 +17206,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -16966,6 +17279,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -17038,6 +17352,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -17110,6 +17425,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -17182,6 +17498,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -17254,6 +17571,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -17326,6 +17644,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -17398,6 +17717,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -17470,6 +17790,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -17542,6 +17863,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -17614,6 +17936,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -17686,6 +18009,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -17758,6 +18082,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -17830,6 +18155,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -17902,6 +18228,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -17974,6 +18301,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -18046,6 +18374,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -18118,6 +18447,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -18190,6 +18520,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -18267,6 +18598,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -18339,6 +18671,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -18411,6 +18744,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -18483,6 +18817,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -18555,6 +18890,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -18627,6 +18963,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -18699,6 +19036,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -18771,6 +19109,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -18843,6 +19182,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -18915,6 +19255,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -18987,6 +19328,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -19059,6 +19401,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -19131,6 +19474,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -19203,6 +19547,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -19275,6 +19620,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -19347,6 +19693,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -19419,6 +19766,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -19491,6 +19839,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -19563,6 +19912,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -19635,6 +19985,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -19707,6 +20058,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -19779,6 +20131,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -19851,6 +20204,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -19923,6 +20277,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -19995,6 +20350,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -20067,6 +20423,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -20139,6 +20496,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -20211,6 +20569,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -20283,6 +20642,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -20355,6 +20715,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -20427,6 +20788,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -20499,6 +20861,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -20571,6 +20934,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -20643,6 +21007,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -20715,6 +21080,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -20787,6 +21153,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -20859,6 +21226,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -20936,6 +21304,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -21008,6 +21377,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -21080,6 +21450,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -21152,6 +21523,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -21224,6 +21596,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -21296,6 +21669,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -21368,6 +21742,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -21440,6 +21815,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -21512,6 +21888,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -21584,6 +21961,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -21656,6 +22034,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -21728,6 +22107,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -21800,6 +22180,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -21872,6 +22253,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -21944,6 +22326,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -22016,6 +22399,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -22088,6 +22472,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -22160,6 +22545,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -22232,6 +22618,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -22304,6 +22691,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -22376,6 +22764,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -22448,6 +22837,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -22520,6 +22910,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -22592,6 +22983,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -22664,6 +23056,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -22736,6 +23129,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -22808,6 +23202,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -22880,6 +23275,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -22952,6 +23348,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -23024,6 +23421,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -23101,6 +23499,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -23173,6 +23572,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -23245,6 +23645,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -23317,6 +23718,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -23389,6 +23791,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -23461,6 +23864,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -23533,6 +23937,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -23605,6 +24010,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -23677,6 +24083,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -23749,6 +24156,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -23821,6 +24229,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -23893,6 +24302,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -23965,6 +24375,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -24037,6 +24448,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -24109,6 +24521,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -24181,6 +24594,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -24253,6 +24667,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -24325,6 +24740,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -24402,6 +24818,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -24474,6 +24891,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -24546,6 +24964,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -24618,6 +25037,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -24695,6 +25115,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -24767,6 +25188,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -24839,6 +25261,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -24911,6 +25334,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -24983,6 +25407,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -25055,6 +25480,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -25127,6 +25553,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -25204,6 +25631,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -25276,6 +25704,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -25348,6 +25777,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -25420,6 +25850,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -25492,6 +25923,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -25564,6 +25996,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -25636,6 +26069,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -25713,6 +26147,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -25785,6 +26220,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -25857,6 +26293,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": "operating",
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:23+09:00",
@@ -25929,6 +26366,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -26001,6 +26439,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -26073,6 +26512,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -26145,6 +26585,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -26222,6 +26663,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -26294,6 +26736,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -26366,6 +26809,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -26442,6 +26886,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -26514,6 +26959,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -26586,6 +27032,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -26658,6 +27105,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -26730,6 +27178,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -26807,6 +27256,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -26884,6 +27334,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -26956,6 +27407,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -27028,6 +27480,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -27100,6 +27553,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -27172,6 +27626,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -27248,6 +27703,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -27276,6 +27732,75 @@ window.NEXTBIRD_SNAPSHOT = {
      "title": "[그루브재즈데이] November in Jazz - 그루버김\u0026재즈업밴드",
      "start": null,
      "priceText": "15,000원",
+     "statusText": "주최측확인",
+     "anchor": true
+    }
+   ]
+  },
+  {
+   "id": "ev-f54b3fe0e8",
+   "title": "AX Failure Con — 기업 AI 전환의 실패와 교훈",
+   "topic": "tech",
+   "start": "2026-12-10T16:00:00+09:00",
+   "end": "2026-12-10T18:30:00+09:00",
+   "endDate": null,
+   "timeKnown": true,
+   "mode": "offline",
+   "region": "서울 강남",
+   "venue": null,
+   "host": "DAY1 AX (데이원컴퍼니)",
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-06T18:10:42+09:00",
+   "price": {
+    "kind": "free",
+    "amount": 0
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "see_source",
+    "method": null,
+    "url": null,
+    "verified": false
+   },
+   "sourceUrl": "https://github.com/brave-people/Dev-Event",
+   "relatedUrl": "https://day1ax.com/ax-failure-con/",
+   "facts": [
+    [
+     "분류",
+     "세미나, AI"
+    ]
+   ],
+   "periodKind": null,
+   "alsoOnline": false,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-06T18:10:42+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "9c5dbd731b63",
+   "anchorSource": "dev-event",
+   "editorial": true,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "text": "",
+    "sourceName": "Dev-Event 개발자 행사 모음"
+   },
+   "cover": {
+    "src": "assets/covers/tech.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "dev-event",
+     "sourceName": "Dev-Event 개발자 행사 모음",
+     "tier": "aggregator",
+     "key": "dev-event/u75392c4a9298f430",
+     "capturedAt": "2026-12-06T18:10:42+09:00",
+     "title": "AX Failure Con — 기업 AI 전환의 실패와 교훈",
+     "start": "2026-12-10T16:00:00+09:00",
+     "priceText": "무료",
      "statusText": "주최측확인",
      "anchor": true
     }
@@ -27325,6 +27850,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -27353,6 +27879,75 @@ window.NEXTBIRD_SNAPSHOT = {
      "title": "2026 제45회 대한민국작곡상 연주회",
      "start": "2026-12-10T19:00:00+09:00",
      "priceText": "유료",
+     "statusText": "주최측확인",
+     "anchor": true
+    }
+   ]
+  },
+  {
+   "id": "ev-814faefcbe",
+   "title": "AWSKRUG 자격증 #Cert 소모임 - AI Business Strategist 취득 스터디 (12월 10일)",
+   "topic": "tech",
+   "start": "2026-12-10T19:00:00+09:00",
+   "end": "2026-12-10T21:00:00+09:00",
+   "endDate": null,
+   "timeKnown": true,
+   "mode": "offline",
+   "region": "서울 강남",
+   "venue": null,
+   "host": "AWSKRUG",
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-06T18:10:42+09:00",
+   "price": {
+    "kind": "free",
+    "amount": 0
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "see_source",
+    "method": null,
+    "url": null,
+    "verified": false
+   },
+   "sourceUrl": "https://github.com/brave-people/Dev-Event",
+   "relatedUrl": "https://www.meetup.com/awskrug/events/317578872/",
+   "facts": [
+    [
+     "분류",
+     "모임, 클라우드, AI"
+    ]
+   ],
+   "periodKind": null,
+   "alsoOnline": false,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-06T18:10:42+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "b01c0488ba07",
+   "anchorSource": "dev-event",
+   "editorial": false,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "text": "",
+    "sourceName": "Dev-Event 개발자 행사 모음"
+   },
+   "cover": {
+    "src": "assets/covers/tech.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "dev-event",
+     "sourceName": "Dev-Event 개발자 행사 모음",
+     "tier": "aggregator",
+     "key": "dev-event/u51bf80fb4ff53f54",
+     "capturedAt": "2026-12-06T18:10:42+09:00",
+     "title": "AWSKRUG 자격증 #Cert 소모임 - AI Business Strategist 취득 스터디 (12월 10일)",
+     "start": "2026-12-10T19:00:00+09:00",
+     "priceText": "무료",
      "statusText": "주최측확인",
      "anchor": true
     }
@@ -27397,6 +27992,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -27474,6 +28070,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -27546,6 +28143,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -27553,7 +28151,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "conflicts": [],
    "series": "9e93ca456f1d",
    "anchorSource": "seoul-culture",
-   "editorial": true,
+   "editorial": false,
    "note": null,
    "about": {
     "kind": "source",
@@ -27618,6 +28216,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -27690,6 +28289,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -27762,6 +28362,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -27834,6 +28435,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -27911,6 +28513,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -27988,6 +28591,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -28060,6 +28664,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -28137,6 +28742,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -28209,6 +28815,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -28281,6 +28888,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -28353,6 +28961,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -28380,6 +28989,75 @@ window.NEXTBIRD_SNAPSHOT = {
      "capturedAt": "2026-12-06T18:07:05+09:00",
      "title": "[수림문화재단] 스탠드업 × 꼭두각시 - 오래된 코미디와 요즘 코미디",
      "start": null,
+     "priceText": "무료",
+     "statusText": "주최측확인",
+     "anchor": true
+    }
+   ]
+  },
+  {
+   "id": "ev-f3d83010bf",
+   "title": "Capture, Explain, Defend — AI Cybersecurity Hackathon",
+   "topic": "tech",
+   "start": "2026-12-11T13:30:00+09:00",
+   "end": "2026-12-11T18:30:00+09:00",
+   "endDate": null,
+   "timeKnown": true,
+   "mode": "offline",
+   "region": "서울",
+   "venue": null,
+   "host": "AI Builders · GMI Cloud · F5 · NVIDIA",
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-06T18:10:42+09:00",
+   "price": {
+    "kind": "free",
+    "amount": 0
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "see_source",
+    "method": null,
+    "url": null,
+    "verified": false
+   },
+   "sourceUrl": "https://github.com/brave-people/Dev-Event",
+   "relatedUrl": "https://luma.com/aisecurityseoul",
+   "facts": [
+    [
+     "분류",
+     "대회, AI"
+    ]
+   ],
+   "periodKind": null,
+   "alsoOnline": false,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-06T18:10:42+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "9c6e74227f7d",
+   "anchorSource": "dev-event",
+   "editorial": false,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "text": "",
+    "sourceName": "Dev-Event 개발자 행사 모음"
+   },
+   "cover": {
+    "src": "assets/covers/tech.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "dev-event",
+     "sourceName": "Dev-Event 개발자 행사 모음",
+     "tier": "aggregator",
+     "key": "dev-event/u459e1f897a5271dc",
+     "capturedAt": "2026-12-06T18:10:42+09:00",
+     "title": "Capture, Explain, Defend — AI Cybersecurity Hackathon",
+     "start": "2026-12-11T13:30:00+09:00",
      "priceText": "무료",
      "statusText": "주최측확인",
      "anchor": true
@@ -28430,6 +29108,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -28507,6 +29186,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -28584,6 +29264,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -28661,6 +29342,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -28738,6 +29420,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -28815,6 +29498,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -28891,6 +29575,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -28968,6 +29653,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -29045,6 +29731,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -29122,6 +29809,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -29194,6 +29882,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -29271,6 +29960,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -29343,6 +30033,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -29415,6 +30106,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -29492,6 +30184,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -29564,6 +30257,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -29591,6 +30285,75 @@ window.NEXTBIRD_SNAPSHOT = {
      "capturedAt": "2026-12-06T18:07:05+09:00",
      "title": "[구산동도서관마을] 12월의 선율: 은평심포니 오케스트라와 함께하는 송년 음악회",
      "start": null,
+     "priceText": "무료",
+     "statusText": "주최측확인",
+     "anchor": true
+    }
+   ]
+  },
+  {
+   "id": "ev-4fa79fe024",
+   "title": "Vibe Coders Jam Session: feat. Base44",
+   "topic": "tech",
+   "start": "2026-12-12T14:00:00+09:00",
+   "end": "2026-12-12T17:00:00+09:00",
+   "endDate": null,
+   "timeKnown": true,
+   "mode": "offline",
+   "region": "서울",
+   "venue": null,
+   "host": "AI Builders · Base44 · Global Startup Center",
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-06T18:10:42+09:00",
+   "price": {
+    "kind": "free",
+    "amount": 0
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "see_source",
+    "method": null,
+    "url": null,
+    "verified": false
+   },
+   "sourceUrl": "https://github.com/brave-people/Dev-Event",
+   "relatedUrl": "https://luma.com/Base44seoul1211",
+   "facts": [
+    [
+     "분류",
+     "모임, AI"
+    ]
+   ],
+   "periodKind": null,
+   "alsoOnline": false,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-06T18:10:42+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "0e9a0b35131a",
+   "anchorSource": "dev-event",
+   "editorial": false,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "text": "",
+    "sourceName": "Dev-Event 개발자 행사 모음"
+   },
+   "cover": {
+    "src": "assets/covers/tech.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "dev-event",
+     "sourceName": "Dev-Event 개발자 행사 모음",
+     "tier": "aggregator",
+     "key": "dev-event/u34729090a5fdeb21",
+     "capturedAt": "2026-12-06T18:10:42+09:00",
+     "title": "Vibe Coders Jam Session: feat. Base44",
+     "start": "2026-12-12T14:00:00+09:00",
      "priceText": "무료",
      "statusText": "주최측확인",
      "anchor": true
@@ -29641,6 +30404,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -29718,6 +30482,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -29795,6 +30560,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -29867,6 +30633,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -29943,6 +30710,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -30015,6 +30783,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -30087,6 +30856,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -30164,6 +30934,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -30236,6 +31007,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -30263,6 +31035,144 @@ window.NEXTBIRD_SNAPSHOT = {
      "capturedAt": "2026-12-06T18:07:05+09:00",
      "title": "2026 한국미술 집중조망 성과공유회 [2026 ASIA FOCUS on KOREA]",
      "start": null,
+     "priceText": "무료",
+     "statusText": "주최측확인",
+     "anchor": true
+    }
+   ]
+  },
+  {
+   "id": "ev-01112bd8e4",
+   "title": "AutoRAG Agent 오픈소스 컨퍼런스 2026",
+   "topic": "tech",
+   "start": "2026-12-14T12:30:00+09:00",
+   "end": "2026-12-14T17:40:00+09:00",
+   "endDate": null,
+   "timeKnown": true,
+   "mode": "offline",
+   "region": "서울 강남",
+   "venue": null,
+   "host": "Markr · 브레인크루",
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-06T18:10:42+09:00",
+   "price": {
+    "kind": "free",
+    "amount": 0
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "see_source",
+    "method": null,
+    "url": null,
+    "verified": false
+   },
+   "sourceUrl": "https://github.com/brave-people/Dev-Event",
+   "relatedUrl": "https://luma.com/1j9tw0oj",
+   "facts": [
+    [
+     "분류",
+     "세미나, AI"
+    ]
+   ],
+   "periodKind": null,
+   "alsoOnline": false,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-06T18:10:42+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "0ae7982ccec4",
+   "anchorSource": "dev-event",
+   "editorial": false,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "text": "",
+    "sourceName": "Dev-Event 개발자 행사 모음"
+   },
+   "cover": {
+    "src": "assets/covers/tech.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "dev-event",
+     "sourceName": "Dev-Event 개발자 행사 모음",
+     "tier": "aggregator",
+     "key": "dev-event/uda5a9d75c8e6ffa1",
+     "capturedAt": "2026-12-06T18:10:42+09:00",
+     "title": "AutoRAG Agent 오픈소스 컨퍼런스 2026",
+     "start": "2026-12-14T12:30:00+09:00",
+     "priceText": "무료",
+     "statusText": "주최측확인",
+     "anchor": true
+    }
+   ]
+  },
+  {
+   "id": "ev-a26043e3d4",
+   "title": "MUG Seoul DEC 2026 - MongoDB 2026 Highlights",
+   "topic": "tech",
+   "start": "2026-12-15T19:00:00+09:00",
+   "end": "2026-12-15T21:30:00+09:00",
+   "endDate": null,
+   "timeKnown": true,
+   "mode": "offline",
+   "region": "서울 서초",
+   "venue": null,
+   "host": "Seoul MongoDB User Group",
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-06T18:10:42+09:00",
+   "price": {
+    "kind": "free",
+    "amount": 0
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "see_source",
+    "method": null,
+    "url": null,
+    "verified": false
+   },
+   "sourceUrl": "https://github.com/brave-people/Dev-Event",
+   "relatedUrl": "https://luma.com/ftkf0lxh",
+   "facts": [
+    [
+     "분류",
+     "모임, 기술일반, AI"
+    ]
+   ],
+   "periodKind": null,
+   "alsoOnline": false,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-06T18:10:42+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "0c06eb030ebf",
+   "anchorSource": "dev-event",
+   "editorial": false,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "text": "",
+    "sourceName": "Dev-Event 개발자 행사 모음"
+   },
+   "cover": {
+    "src": "assets/covers/tech.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "dev-event",
+     "sourceName": "Dev-Event 개발자 행사 모음",
+     "tier": "aggregator",
+     "key": "dev-event/uf20d057b22f8186d",
+     "capturedAt": "2026-12-06T18:10:42+09:00",
+     "title": "MUG Seoul DEC 2026 - MongoDB 2026 Highlights",
+     "start": "2026-12-15T19:00:00+09:00",
      "priceText": "무료",
      "statusText": "주최측확인",
      "anchor": true
@@ -30308,6 +31218,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -30380,6 +31291,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -30457,6 +31369,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -30529,6 +31442,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -30606,6 +31520,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -30678,6 +31593,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -30704,6 +31620,75 @@ window.NEXTBIRD_SNAPSHOT = {
      "key": "seoul-culture/c160224",
      "capturedAt": "2026-12-06T18:07:05+09:00",
      "title": "[서초문화원] 2026 송년음악회 : 크로스오버 콘서트",
+     "start": "2026-12-16T19:00:00+09:00",
+     "priceText": "무료",
+     "statusText": "주최측확인",
+     "anchor": true
+    }
+   ]
+  },
+  {
+   "id": "ev-264ab983e7",
+   "title": "AAIF Daegu: AI Agent Show \u0026 Tell",
+   "topic": "tech",
+   "start": "2026-12-16T19:00:00+09:00",
+   "end": "2026-12-16T20:00:00+09:00",
+   "endDate": null,
+   "timeKnown": true,
+   "mode": "online",
+   "region": null,
+   "venue": null,
+   "host": "Agentic AI Foundation 커뮤니티 · 맞다AI가",
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-06T18:10:42+09:00",
+   "price": {
+    "kind": "free",
+    "amount": 0
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "see_source",
+    "method": null,
+    "url": null,
+    "verified": false
+   },
+   "sourceUrl": "https://github.com/brave-people/Dev-Event",
+   "relatedUrl": "https://luma.com/3if5rscd",
+   "facts": [
+    [
+     "분류",
+     "모임, AI"
+    ]
+   ],
+   "periodKind": null,
+   "alsoOnline": false,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-06T18:10:42+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "dffb323dd0de",
+   "anchorSource": "dev-event",
+   "editorial": false,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "text": "",
+    "sourceName": "Dev-Event 개발자 행사 모음"
+   },
+   "cover": {
+    "src": "assets/covers/tech.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "dev-event",
+     "sourceName": "Dev-Event 개발자 행사 모음",
+     "tier": "aggregator",
+     "key": "dev-event/uc94b0e2edd7b142d",
+     "capturedAt": "2026-12-06T18:10:42+09:00",
+     "title": "AAIF Daegu: AI Agent Show \u0026 Tell",
      "start": "2026-12-16T19:00:00+09:00",
      "priceText": "무료",
      "statusText": "주최측확인",
@@ -30750,6 +31735,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -30822,6 +31808,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -30894,6 +31881,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -30971,6 +31959,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -31048,6 +32037,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -31125,6 +32115,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -31197,6 +32188,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -31274,6 +32266,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -31351,6 +32344,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -31428,6 +32422,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -31500,6 +32495,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -31577,6 +32573,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -31654,6 +32651,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -31726,6 +32724,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -31798,6 +32797,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -31875,6 +32875,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -31947,6 +32948,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -32019,6 +33021,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -32091,6 +33094,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -32163,6 +33167,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -32240,6 +33245,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -32317,6 +33323,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -32389,6 +33396,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -32461,6 +33469,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -32533,6 +33542,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -32610,6 +33620,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -32686,6 +33697,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -32763,6 +33775,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -32835,6 +33848,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -32912,6 +33926,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -32989,6 +34004,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -33066,6 +34082,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -33143,6 +34160,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -33220,6 +34238,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -33292,6 +34311,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -33364,6 +34384,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -33441,6 +34462,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -33513,6 +34535,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -33590,6 +34613,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -33662,6 +34686,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -33739,6 +34764,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -33816,6 +34842,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
@@ -33893,6 +34920,7 @@ window.NEXTBIRD_SNAPSHOT = {
     ]
    ],
    "periodKind": null,
+   "alsoOnline": false,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T18:07:05+09:00",
