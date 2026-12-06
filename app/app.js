@@ -261,6 +261,8 @@
     const rows = new Map();
     for (const [label, value] of e.facts || []) if (value) rows.set(label, [value]);
     for (const [label, value] of p ? p.rows : []) {
+      // The source's own reception window ("접수") already gives the dates; the notice's "신청" line adds only how.
+      if (label === "신청" && rows.has("접수") && /\d/.test(value)) continue;
       const list = rows.get(label) || [];
       if (!list.some(v => plainKey(v).includes(plainKey(value)) || plainKey(value).includes(plainKey(v)))) list.push(value);
       rows.set(label, list.slice(0, 3));

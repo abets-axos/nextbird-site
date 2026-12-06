@@ -5,11 +5,11 @@ window.NEXTBIRD_SNAPSHOT = {
  "editionKind": "rules",
  "editionWindowDays": 14,
  "collectedAt": "2026-12-06T19:25:14+09:00",
- "asOf": "2026-12-06T20:10:00+09:00",
+ "asOf": "2026-12-06T20:16:05+09:00",
  "today": "2026-12-06",
  "tz": "Asia/Seoul",
  "staleAfterDays": 7,
- "inputsHash": "ab3b2056878e52a7",
+ "inputsHash": "7bc37b77e65a2e2f",
  "sources": [
   {
    "id": "seoul-culture",
@@ -2215,7 +2215,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "curated": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "join"
@@ -2348,7 +2348,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "price"
@@ -2797,7 +2797,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "curated": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "join"
@@ -4814,7 +4814,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "price"
@@ -4980,7 +4980,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "timeNote"
@@ -5141,7 +5141,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "price"
@@ -5315,7 +5315,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "curated": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "join"
@@ -5363,36 +5363,7 @@ window.NEXTBIRD_SNAPSHOT = {
    ],
    "periodKind": null,
    "alsoOnline": false,
-   "program": {
-    "rows": [
-     [
-      "일시",
-      "2026.11.11(수) ~ 12.23(수) 매주 수요일 저녁 5시-6시 | 6시-7시 (총 2회 진행)"
-     ],
-     [
-      "장소",
-      "서울영화센터 4층 시네마라운지"
-     ],
-     [
-      "비용",
-      "무료 (입\u0026middot;퇴장 자율)"
-     ],
-     [
-      "문의",
-      "서울영화센터 대표문의 (02-3455-8389)"
-     ],
-     [
-      "문의",
-      "02-3455-8389"
-     ]
-    ],
-    "items": [],
-    "itemsTitle": null,
-    "from": {
-     "kind": "page",
-     "url": "https://www.seoulfilmcenter.com/evnt/view.do?evntSn=2611090001\u0026key=2508270012\u0026pageIndex=1\u0026sw=\u0026sc_sttsCd=\u0026sc_wDateS=\u0026sc_wDateE="
-    }
-   },
+   "program": null,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T19:24:55+09:00",
@@ -6548,21 +6519,16 @@ window.NEXTBIRD_SNAPSHOT = {
     "rows": [],
     "items": [
      {
-      "text": "1. 오늘의 활동 및 공간 소개",
-      "sub": [
-       "나만의 시선으로 사진 찍는 법"
-      ]
-     },
-     {
-      "text": "2. 아름다운 문화실험공간 호수, 석촌호수 (서호) 를 함께 결어보며 사진찍기",
+      "text": "목표",
       "sub": []
      },
      {
-      "text": "3. 촬영한 사진 중 마음에 드는 사진 고르기",
-      "sub": [
-       "내가 발견한 장면과 촬영한 이유 발표하기",
-       "친구들의 사진 감상하고 서로의 시선 나누기"
-      ]
+      "text": "12 월 5 일 (토)",
+      "sub": []
+     },
+     {
+      "text": "1. 오늘의 활동 및 공간 소개",
+      "sub": []
      }
     ],
     "itemsTitle": "강의내용",
@@ -6797,7 +6763,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "price"
@@ -7122,7 +7088,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "timeNote"
@@ -7686,8 +7652,7 @@ window.NEXTBIRD_SNAPSHOT = {
       "text": "3. 관찰",
       "sub": [
        "시기별 반딧불이 관찰 (11월 : 유충 관찰)",
-       "표본 현미경 관찰",
-       "인공증식하는 방법 안내"
+       "표본 현미경 관찰"
       ]
      }
     ],
@@ -8062,7 +8027,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "price"
@@ -8845,7 +8810,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "curated": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "join"
@@ -8893,36 +8858,7 @@ window.NEXTBIRD_SNAPSHOT = {
    ],
    "periodKind": null,
    "alsoOnline": false,
-   "program": {
-    "rows": [
-     [
-      "장소",
-      "아르코꿈밭극장"
-     ],
-     [
-      "일시",
-      "평일 19시 30분｜토 15시·19시｜일 15시 (월 공연없음)"
-     ],
-     [
-      "소요 시간",
-      "110분 (인터미션 없음) *변경될 수 있음"
-     ],
-     [
-      "문의",
-      "1600-6261"
-     ],
-     [
-      "대상",
-      "11세 이상 관람가(2015년 12월 31일 출생자까지)"
-     ]
-    ],
-    "items": [],
-    "itemsTitle": null,
-    "from": {
-     "kind": "page",
-     "url": "https://www.ntck.or.kr/ko/performance/info/257339"
-    }
-   },
+   "program": null,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T19:24:55+09:00",
@@ -9154,7 +9090,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "timeNote"
@@ -9931,7 +9867,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "timeNote"
@@ -10251,7 +10187,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "price"
@@ -10389,7 +10325,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "timeNote"
@@ -11008,7 +10944,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "timeNote"
@@ -11173,7 +11109,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "timeNote"
@@ -11486,7 +11422,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "price"
@@ -12046,7 +11982,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "curated": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "join"
@@ -12433,7 +12369,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "state": "open"
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "join"
@@ -12481,56 +12417,7 @@ window.NEXTBIRD_SNAPSHOT = {
    ],
    "periodKind": null,
    "alsoOnline": false,
-   "program": {
-    "rows": [
-     [
-      "대상",
-      "서울도서관 회원"
-     ],
-     [
-      "장소",
-      "서울도서관 1층 생각마루"
-     ],
-     [
-      "기간",
-      "2026/12/11"
-     ],
-     [
-      "신청",
-      "2026/11/24 11:00 ~ 2026/12/11 16:00"
-     ],
-     [
-      "비용",
-      "무료"
-     ],
-     [
-      "문의",
-      "02-2133-0238"
-     ],
-     [
-      "신청",
-      "온라인 선착순 접수"
-     ],
-     [
-      "강사",
-      "김지수 (대한민국 최전선 인터뷰어)"
-     ],
-     [
-      "일시",
-      "12. 11. (금) 19:00~20:30"
-     ],
-     [
-      "장소",
-      "서울도서관 일반자료실 내 생각마루"
-     ]
-    ],
-    "items": [],
-    "itemsTitle": null,
-    "from": {
-     "kind": "page",
-     "url": "https://lib.seoul.go.kr/lecture/applyDetail/7641"
-    }
-   },
+   "program": null,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T19:24:55+09:00",
@@ -12615,7 +12502,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "price"
@@ -12885,7 +12772,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "price"
@@ -13151,7 +13038,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "curated": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "join"
@@ -13203,28 +13090,7 @@ window.NEXTBIRD_SNAPSHOT = {
    ],
    "periodKind": null,
    "alsoOnline": false,
-   "program": {
-    "rows": [
-     [
-      "장소",
-      "꿈의숲 콘서트홀"
-     ],
-     [
-      "일시",
-      "14:00"
-     ],
-     [
-      "대상",
-      "3세 이상 관람 가능"
-     ]
-    ],
-    "items": [],
-    "itemsTitle": null,
-    "from": {
-     "kind": "page",
-     "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37779\u0026menuNo=1200007"
-    }
-   },
+   "program": null,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T19:24:55+09:00",
@@ -13309,7 +13175,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "price"
@@ -13575,7 +13441,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "curated": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "join"
@@ -13628,28 +13494,7 @@ window.NEXTBIRD_SNAPSHOT = {
    ],
    "periodKind": null,
    "alsoOnline": false,
-   "program": {
-    "rows": [
-     [
-      "장소",
-      "세종대극장"
-     ],
-     [
-      "일시",
-      "12.17(목)"
-     ],
-     [
-      "대상",
-      "4세 이상 관람 가능"
-     ]
-    ],
-    "items": [],
-    "itemsTitle": null,
-    "from": {
-     "kind": "page",
-     "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37726\u0026menuNo=200320#none"
-    }
-   },
+   "program": null,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T19:24:55+09:00",
@@ -13999,7 +13844,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "curated": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "join",
@@ -14053,24 +13898,7 @@ window.NEXTBIRD_SNAPSHOT = {
    ],
    "periodKind": null,
    "alsoOnline": false,
-   "program": {
-    "rows": [
-     [
-      "장소",
-      "소월아트홀"
-     ],
-     [
-      "문의",
-      "02-2204-6410"
-     ]
-    ],
-    "items": [],
-    "itemsTitle": null,
-    "from": {
-     "kind": "page",
-     "url": "https://www.sdfac.or.kr/kor/sdfac/performance/plan_view.do?p_idx=1701"
-    }
-   },
+   "program": null,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T19:24:55+09:00",
@@ -14157,7 +13985,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "state": "open"
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "join"
@@ -14205,56 +14033,7 @@ window.NEXTBIRD_SNAPSHOT = {
    ],
    "periodKind": null,
    "alsoOnline": false,
-   "program": {
-    "rows": [
-     [
-      "대상",
-      "서울도서관 회원"
-     ],
-     [
-      "장소",
-      "서울도서관 1층 생각마루"
-     ],
-     [
-      "기간",
-      "2026/12/18"
-     ],
-     [
-      "신청",
-      "2026/11/24 11:00 ~ 2026/12/18 16:00"
-     ],
-     [
-      "비용",
-      "무료"
-     ],
-     [
-      "문의",
-      "02-2133-0238"
-     ],
-     [
-      "신청",
-      "온라인 선착순 접수"
-     ],
-     [
-      "강사",
-      "희정 (삶을 기록하는 기록노동자)"
-     ],
-     [
-      "일시",
-      "12. 18. (금) 19:00~20:30"
-     ],
-     [
-      "장소",
-      "서울도서관 일반자료실 내 생각마루"
-     ]
-    ],
-    "items": [],
-    "itemsTitle": null,
-    "from": {
-     "kind": "page",
-     "url": "https://lib.seoul.go.kr/lecture/applyDetail/7642"
-    }
-   },
+   "program": null,
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T19:24:55+09:00",
@@ -14467,7 +14246,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "curated": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "join"
@@ -15046,7 +14825,24 @@ window.NEXTBIRD_SNAPSHOT = {
    ],
    "periodKind": null,
    "alsoOnline": false,
-   "program": null,
+   "program": {
+    "rows": [
+     [
+      "일시",
+      "총 60분"
+     ],
+     [
+      "장소",
+      "대학로 소극장 혜화당"
+     ]
+    ],
+    "items": [],
+    "itemsTitle": null,
+    "from": {
+     "kind": "page",
+     "url": "https://ticket.yes24.com/perf/61332"
+    }
+   },
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-06T19:24:55+09:00",
@@ -15131,7 +14927,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "login": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "price"
@@ -15270,7 +15066,7 @@ window.NEXTBIRD_SNAPSHOT = {
     "curated": true
    },
    "curated": {
-    "at": "2026-12-06T20:03:57+09:00",
+    "at": "2026-12-06T20:16:05+09:00",
     "exclude": false,
     "fields": [
      "join"
