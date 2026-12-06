@@ -63,7 +63,7 @@
   const picks = snapshot.edition.picks.map(id => events.get(id)).filter(Boolean);
   const today = snapshot.today;
 
-  const GONE_REASON = { curating: "행사 정보를 다시 확인하고 있어요", revoked: "출처가 게시를 철회했어요", hidden: "출처가 표시를 허락하지 않아요", removed: "출처에서 내려갔어요", missing: "더 이상 찾을 수 없어요" };
+  const GONE_REASON = { curating: "행사 정보를 다시 확인하고 있어요", closed: "신청이 마감됐어요", revoked: "출처가 게시를 철회했어요", hidden: "출처가 표시를 허락하지 않아요", removed: "출처에서 내려갔어요", missing: "더 이상 찾을 수 없어요" };
 
   // ---------- small pieces ----------
   const statusClass = e => ({ "취소": "s-cancelled", "지난 행사": "s-past", "마감": "s-closed", "시간 변경": "s-changed", "확인 필요": "s-stale", "신청 확인 불가": "s-unknown", "접수 예정": "s-unknown" })[C.statusLabel(e)] || "s-open";
@@ -221,9 +221,7 @@
   function hostOf(url) {
     try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; }
   }
-  function extraFacts(e) {
-    return e.facts && e.facts.length ? `<dl class="extra-facts">${e.facts.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>` : "";
-  }
+
   function attribution(e) {
     const ids = [...new Set(e.provenance.map(p => p.sourceId))];
     const lines = ids.map(id => sourceById.get(id)).filter(s => s && s.attribution)
@@ -239,37 +237,43 @@
         <p>${esc(p.title)}</p><p class="muted">${esc([p.start ? `${C.dayLabel(p.start)} ${p.start.slice(11, 16)}` : p.date ? C.dayLabel(p.date) : "", p.priceText, p.statusText === "주최측확인" ? "" : p.statusText].filter(Boolean).join(" · "))}</p>
       </li>`).join("")}</ul></details>${attribution(e)}`;
   }
-  // The place: venue and district, a map of the spot (OpenStreetMap, loaded only when it scrolls into view),
-  // and the map apps Korean readers use, opened at the source's coordinates.
+  // The place: venue and district, and a map of the spot from the source's coordinates (OpenStreetMap), shown
+  // at once. Map-app links are not offered: none could be checked to open the right place every time.
   function whereCard(e) {
     if (e.mode === "online") return "";
     const name = e.venue || C.placeLabel(e);
     const g = e.geo;
     const box = g ? [g.lng - 0.004, g.lat - 0.0025, g.lng + 0.004, g.lat + 0.0025].map(n => n.toFixed(5)).join(",") : "";
-    // The map comes from OpenStreetMap only when the reader asks for it: until then nothing leaves the page.
-    const map = g ? `<div class="map" data-map-src="https://www.openstreetmap.org/export/embed.html?bbox=${box}&amp;layer=mapnik&amp;marker=${g.lat},${g.lng}" data-map-title="${esc(name)} 위치 지도">
-        <button class="map-open" type="button" data-open-map>${icon("pin")}<span>지도 열기</span><small>OpenStreetMap에서 지도를 불러와요</small></button></div>` : "";
-    const link = (href, label) => `<a class="map-link" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${label}${icon("external")}</a>`;
-    const links = g ? [
-      link(`https://map.kakao.com/link/map/${encodeURIComponent(name)},${g.lat},${g.lng}`, "카카오맵"),
-      link(`https://map.naver.com/p/search/${encodeURIComponent(`${name} ${e.region || ""}`.trim())}`, "네이버 지도"),
-      link(`https://map.kakao.com/link/to/${encodeURIComponent(name)},${g.lat},${g.lng}`, "길찾기")
-    ].join("") : "";
+    const map = g ? `<div class="map"><iframe src="https://www.openstreetmap.org/export/embed.html?bbox=${box}&amp;layer=mapnik&amp;marker=${g.lat},${g.lng}"
+        title="${esc(name)} 위치 지도" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-popups"></iframe></div>` : "";
     return `<section class="where" aria-labelledby="where-title"><h2 id="where-title" class="sr-only">장소</h2>
       <p class="where-name">${icon("pin")}<span><strong>${esc(name)}</strong><small>${esc(C.placeLabel(e))}</small></span></p>
-      ${map}${links ? `<div class="map-links">${links}</div>` : ""}</section>`;
+      ${map}</section>`;
   }
 
-  function openMap(button) {
-    const box = button.closest(".map");
-    if (!box || box.querySelector("iframe")) return;
-    const frame = document.createElement("iframe");
-    frame.title = box.dataset.mapTitle || "위치 지도";
-    frame.referrerPolicy = "no-referrer";
-    frame.setAttribute("sandbox", "allow-scripts allow-same-origin allow-popups");
-    frame.src = box.dataset.mapSrc;
-    box.replaceChildren(frame);
-    frame.focus();
+  // The programme: the source's own fields (대상, 접수, 문의) and the labelled lines and content list read from the
+  // notice (or from the organiser's page). Every value is the source's words; a line that differs from a field is
+  // shown under it, never instead of it.
+  const plainKey = v => String(v ?? "").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+  const PROGRAM_ORDER = ["일시", "기간", "장소", "대상", "인원", "요금", "비용", "준비물", "강사", "소요 시간", "코스", "접수", "신청", "문의"];
+  function programSection(e) {
+    const p = e.program;
+    const rows = new Map();
+    for (const [label, value] of e.facts || []) if (value) rows.set(label, [value]);
+    for (const [label, value] of p ? p.rows : []) {
+      const list = rows.get(label) || [];
+      if (!list.some(v => plainKey(v).includes(plainKey(value)) || plainKey(value).includes(plainKey(v)))) list.push(value);
+      rows.set(label, list.slice(0, 3));
+    }
+    if (!rows.size && !(p && p.items.length)) return "";
+    const order = [...rows.keys()].sort((a, b) => (PROGRAM_ORDER.indexOf(a) + 99) % 99 - (PROGRAM_ORDER.indexOf(b) + 99) % 99);
+    const dl = rows.size ? `<dl class="program-rows">${order.map(label => `<div><dt>${esc(label)}</dt>${rows.get(label).map(v => `<dd>${esc(v)}</dd>`).join("")}</div>`).join("")}</dl>` : "";
+    const steps = p && p.items.length ? `<h3>${esc(p.itemsTitle || "프로그램 내용")}</h3><ul class="program-steps">${p.items.map(x =>
+      `<li>${esc(x.text)}${x.sub.length ? `<ul>${x.sub.map(s => `<li>${esc(s)}</li>`).join("")}</ul>` : ""}</li>`).join("")}</ul>` : "";
+    const from = !p ? "" : p.from.kind === "page"
+      ? `<p class="fine">항목은 주최 측 페이지(<a href="${esc(p.from.url)}" target="_blank" rel="noopener noreferrer">${esc(hostOf(p.from.url))}</a>)의 문구를 그대로 옮겨 정리했어요.</p>`
+      : `<p class="fine">항목은 ${esc(e.about.sourceName)} 공지 문구를 그대로 옮겨 정리했어요.</p>`;
+    return `<section class="program" aria-labelledby="program-title"><h2 id="program-title">프로그램 안내</h2>${dl}${steps}${from}</section>`;
   }
 
   // How to take part, from what the build found (real data). The demo keeps the older application panel.
@@ -297,8 +301,11 @@
       e.relatedUrl && e.relatedUrl !== j.url ? `<a class="secondary" href="${esc(e.relatedUrl)}" target="_blank" rel="noopener noreferrer">주최 측 페이지 · ${esc(hostOf(e.relatedUrl))}${icon("external")}</a>` : "",
       ...(e.alsoListed || []).map(x => `<a class="secondary" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.sourceName)}에서 보기 · ${esc(hostOf(x.url))}${icon("external")}</a>`)
     ].filter(Boolean).join("");
+    const FIELD = { join: "참여 방법", price: "요금", timeNote: "시간" };
+    const curated = e.curated && e.curated.fields && e.curated.fields.length
+      ? `<p class="curated-note">${esc(e.curated.fields.map(f => FIELD[f]).join("·"))}은 옆집참새가 출처의 안내문을 확인해 적었어요${e.curated.at ? ` (${esc(C.stampLabel(e.curated.at))})` : ""}.</p>` : "";
     return `<section class="apply join-${esc(j.kind)}" aria-labelledby="apply-title"><h2 id="apply-title">참여 방법</h2>
-      <p class="apply-title">${esc(title)}</p><p>${esc(detail)}</p>${login}${action}${links ? `<div class="apply-links">${links}</div>` : ""}</section>`;
+      <p class="apply-title">${esc(title)}</p><p>${esc(detail)}</p>${login}${action}${links ? `<div class="apply-links">${links}</div>` : ""}${curated}</section>`;
   }
 
   // Sessions of the same programme (one source), soonest first; past sessions stay listed but dimmed.
@@ -326,8 +333,10 @@
     }
     setStage(e);
     const paragraphs = text => String(text).split("\n").map(line => `<p>${esc(line)}</p>`).join("");
+    // The notice's full text stays available; when the programme card already lays it out, it is folded away.
     const about = e.about.kind === "editorial" ? `<p class="about">${esc(e.about.text)}</p>`
       : e.about.kind === "withheld" ? `<div class="source-text"><h2>${esc(e.about.sourceName)} 공지 내용</h2><p class="muted">이 공지의 설명은 검토가 끝날 때까지 보여드리지 않아요.</p></div>`
+      : e.about.text && e.program ? `<details class="source-text"><summary>${esc(e.about.sourceName)} 공지 전문 보기</summary>${paragraphs(e.about.text)}<p class="fine">출처 문구에서 서식만 정리했어요.</p></details>`
       : e.about.text ? `<div class="source-text"><h2>${esc(e.about.sourceName)} 공지 내용</h2>${paragraphs(e.about.text)}<p class="fine">출처 문구에서 서식만 정리했어요.</p></div>` : "";
     main.innerHTML = `<article class="invitation theme-${esc(coverKey(e))}">
       <a class="back" href="${esc(returnHash())}" data-return>${icon("back")}돌아가기</a>
@@ -340,7 +349,7 @@
           ${noticeBoxes(e)}
           ${sessionsPanel(e)}
           ${e.note ? `<div class="editor-note"><img src="assets/sparrow.png" width="35" height="28" alt=""><div><h2>참새가 고른 이유</h2><p>${esc(e.note)}</p></div></div>` : ""}
-          ${extraFacts(e)}
+          ${programSection(e)}
           ${about}
           <div class="detail-action">${saveButton(e, true)}</div>
           ${joinSection(e)}
@@ -625,7 +634,6 @@
     if (target && target.classList.contains("skip")) { e.preventDefault(); main.focus(); return; }
     if (!target || !main.contains(target) && !target.closest("header")) return;
     const d = target.dataset;
-    if (d.openMap !== undefined) { openMap(target); return; }
     if (d.save) {
       const id = d.save;
       if (isSaved(id)) saved = saved.filter(x => x.id !== id);

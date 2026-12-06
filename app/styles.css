@@ -299,10 +299,6 @@ h1[tabindex="-1"]:focus { outline: none; }
 .apply-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .apply-links .secondary { gap: 8px; font-size: 14px; min-height: 44px; }
 .apply-links .icon, .apply .primary .icon { width: 15px; height: 15px; }
-.extra-facts { margin: 4px 0 14px; display: grid; gap: 6px; font-size: 14px; }
-.extra-facts div { display: grid; grid-template-columns: 44px 1fr; gap: 10px; }
-.extra-facts dt { color: var(--muted); font-weight: 700; }
-.extra-facts dd { margin: 0; }
 .attribution { list-style: none; padding: 10px 0 0; margin: 0 0 12px; font-size: 12px; color: var(--muted); border-top: 1px dashed var(--line); }
 .attribution a { text-decoration: underline; text-underline-offset: 3px; display: inline-flex; min-height: 44px; align-items: center; }
 /* Business details in the built site's app footer (tools/build-site.cjs) */
@@ -385,11 +381,11 @@ body.immersive .invite-heading .kicker { margin-bottom: 2px; }
 body.immersive .invite-heading h1 { color: #fff; font-size: clamp(34px, 5vw, 52px); margin: 4px 0 8px; }
 body.immersive .host { color: rgb(255 255 255 / .72); }
 body.immersive .invite-body { background: none; padding: 14px 0 32px; }
-body.immersive .invite-logistics, body.immersive .sessions, body.immersive .extra-facts, body.immersive .source-text, body.immersive .apply, body.immersive .notice-box, body.immersive .editor-note {
+body.immersive .invite-logistics, body.immersive .sessions, body.immersive .program, body.immersive .source-text, body.immersive .apply, body.immersive .notice-box, body.immersive .editor-note {
   background: rgb(255 255 255 / .09); border: 1px solid rgb(255 255 255 / .13); border-radius: 20px; padding: 18px 20px; margin: 12px 0; color: #fff;
   -webkit-backdrop-filter: blur(24px); backdrop-filter: blur(24px); }
 body.immersive .invite-logistics { flex-direction: column; gap: 14px; }
-body.immersive .sessions h2, body.immersive .source-text h2, body.immersive .apply h2, body.immersive .extra-facts dt, body.immersive .apply-title + p { color: rgb(255 255 255 / .66); }
+body.immersive .sessions h2, body.immersive .source-text h2, body.immersive .apply h2, body.immersive .program h2, body.immersive .program dt, body.immersive .program h3, body.immersive .apply-title + p { color: rgb(255 255 255 / .66); }
 body.immersive .sessions li { border-top-color: rgb(255 255 255 / .12); }
 body.immersive .sessions li small { background: rgb(255 255 255 / .14); }
 body.immersive .source-text { border-left: 1px solid rgb(255 255 255 / .13); line-height: 1.75; }
@@ -414,7 +410,7 @@ body.immersive .editor-note h2 { color: rgb(255 255 255 / .8); }
   body.immersive .facts > div { font-size: 16px; }
 }
 @media (prefers-reduced-transparency: reduce) {
-  body.immersive .invite-logistics, body.immersive .sessions, body.immersive .extra-facts, body.immersive .source-text, body.immersive .apply, body.immersive .notice-box, body.immersive .editor-note {
+  body.immersive .invite-logistics, body.immersive .sessions, body.immersive .program, body.immersive .source-text, body.immersive .apply, body.immersive .notice-box, body.immersive .editor-note {
     -webkit-backdrop-filter: none; backdrop-filter: none; background: color-mix(in srgb, var(--tone, #24342b) 80%, #fff); }
 }
 /* Today: the links and the edition rule sit under the card's actions. */
@@ -438,19 +434,29 @@ body.immersive .editor-note h2 { color: rgb(255 255 255 / .8); }
 .where-name small { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; }
 .map { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: #e6e8df; }
 .map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.map-links { display: flex; flex-wrap: wrap; gap: 8px; }
-.map-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 100px; border: 1px solid #a7b29f; font-size: 14px; font-weight: 650; }
-.map-link .icon { width: 14px; height: 14px; }
 .join-login { margin-top: 10px; padding: 10px 12px; border-radius: 12px; background: #f3ecda; font-size: 14px; }
 body.immersive .where-name small { color: rgb(255 255 255 / .66); }
 body.immersive .map { background: rgb(255 255 255 / .08); box-shadow: 0 0 0 1px rgb(255 255 255 / .12); }
-body.immersive .map-link { background: rgb(255 255 255 / .1); border-color: rgb(255 255 255 / .28); color: #fff; }
-body.immersive .map-link:hover { background: rgb(255 255 255 / .18); }
 body.immersive .join-login { background: rgb(255 206 140 / .14); color: #fff; }
 .invite-logistics .where, .invite-logistics .when-line { align-self: stretch; }
-.map-open { position: absolute; inset: 0; width: 100%; display: grid; place-content: center; justify-items: center; gap: 4px; border: 0; background: transparent; font-size: 15px; font-weight: 700; }
-.map-open small { font-size: 12px; font-weight: 500; color: var(--muted); }
-.map-open:hover { background: rgb(0 0 0 / .04); }
-body.immersive .map-open { color: #fff; }
-body.immersive .map-open small { color: rgb(255 255 255 / .66); }
-body.immersive .map-open:hover { background: rgb(255 255 255 / .06); }
+.curated-note { margin-top: 12px; font-size: 12px; color: var(--muted); }
+body.immersive .curated-note { color: rgb(255 255 255 / .62); }
+
+/* The programme card: the source's labelled lines and content list. */
+.program { margin: 12px 0; }
+.program h2 { font-size: 13px; color: var(--muted); font-weight: 700; margin-bottom: 10px; }
+.program-rows { display: grid; gap: 10px; font-size: 15px; line-height: 1.55; }
+.program-rows div { display: grid; grid-template-columns: 72px 1fr; gap: 12px; }
+.program-rows dt { color: var(--muted); font-weight: 700; font-size: 14px; }
+.program-rows dd { margin: 0; grid-column: 2; overflow-wrap: anywhere; }
+.program-rows dd + dd { margin-top: 2px; }
+.program h3 { margin: 18px 0 8px; font-size: 13px; color: var(--muted); font-weight: 700; }
+.program-steps { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 15px; line-height: 1.55; }
+.program-steps > li { padding: 10px 12px; border-radius: 12px; background: rgb(0 0 0 / .04); }
+.program-steps ul { margin: 4px 0 0; padding-left: 16px; list-style: disc; font-size: 14px; opacity: .85; }
+.program .fine { margin-top: 12px; font-size: 12px; color: var(--muted); }
+.program .fine a { text-decoration: underline; }
+body.immersive .program-steps > li { background: rgb(255 255 255 / .08); }
+body.immersive .program .fine { color: rgb(255 255 255 / .6); }
+details.source-text summary { cursor: pointer; font-size: 14px; font-weight: 700; min-height: 32px; display: flex; align-items: center; }
+details.source-text[open] summary { margin-bottom: 8px; }

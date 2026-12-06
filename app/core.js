@@ -69,7 +69,7 @@
     if (!price || price.kind === "unknown") return "요금은 출처에서 확인";
     if (price.kind === "free") return "무료";
     if (price.amount == null) return price.see === "facts" ? "유료 · 요금은 상세에" : "유료 · 요금은 출처에서 확인";
-    return won(price.amount);
+    return price.unit ? `${won(price.amount)} · ${price.unit}` : won(price.amount);
   }
   // Price as shown on a row or tag: a disputed organiser price says so.
   const priceText = event => priceLabel(event.price) + (event.priceDisputed ? " · 출처마다 다름" : "");
