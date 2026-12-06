@@ -308,3 +308,123 @@ h1[tabindex="-1"]:focus { outline: none; }
 /* Business details in the built site's app footer (tools/build-site.cjs) */
 .foot { flex-wrap: wrap; }
 .foot .biz { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 4px 0 0; font-size: 11px; }
+
+/* ---------- Invitations (2026-12-06): the event's own image, a stage in its colour, glass panels ---------- */
+.backdrop { display: none; }
+.results img.thumb { width: 76px; height: 76px; border-radius: 14px; object-fit: cover; background: #e7e8df; }
+.kicker { font-size: 14px; font-weight: 700; letter-spacing: .01em; color: #52644c; margin-bottom: 6px; }
+.more-sessions { margin: -10px 0 18px; font-size: 14px; font-weight: 650; color: #52644c; }
+.card-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.sessions { margin: 14px 0; }
+.sessions h2 { font-size: 13px; font-weight: 700; color: var(--muted); }
+.sessions h2 small { margin-left: 4px; font-weight: 600; }
+.sessions ul { list-style: none; margin: 8px 0 0; padding: 0; }
+.sessions li { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 6px 0; border-top: 1px solid var(--line); font-size: 15px; }
+.sessions li small { font-size: 12px; font-weight: 650; padding: 2px 8px; border-radius: 10px; background: #e7eedb; white-space: nowrap; }
+.sessions li.past { opacity: .55; }
+.session-link { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 100px; border: 1px solid #a7b29f; font-size: 14px; font-weight: 650; white-space: nowrap; }
+.session-link .icon { width: 14px; height: 14px; }
+.image-credit { margin: 4px 0 10px; font-size: 12px; color: var(--muted); }
+.source-text p + p { margin-top: 8px; }
+
+/* The stage: a blurred copy of the invitation's image under a veil of its tone. */
+body.immersive { background: var(--tone, #24342b); color: #fff; }
+body.immersive .backdrop { display: block; position: fixed; inset: 0; z-index: -1; overflow: hidden; background: var(--tone, #24342b); }
+body.immersive .backdrop img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.3); filter: blur(56px) saturate(1.25) brightness(.72); }
+body.immersive .backdrop::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--tone, #24342b) 52%, transparent), color-mix(in srgb, var(--tone, #24342b) 86%, transparent) 62%, var(--tone, #24342b)); }
+body.immersive :focus-visible { outline-color: #fff; }
+body.immersive .masthead { border-bottom-color: rgb(255 255 255 / .14); }
+body.immersive .brand, body.immersive nav a, body.immersive .back { color: #fff; }
+body.immersive nav a:hover, body.immersive nav a[aria-current] { background: rgb(255 255 255 / .12); }
+body.immersive #save-count { background: #fff; color: #1d241f; }
+body.immersive .icon { filter: invert(1); opacity: .92; }
+body.immersive .foot { border-top-color: rgb(255 255 255 / .14); color: rgb(255 255 255 / .62); }
+body.immersive .muted, body.immersive .reviewed, body.immersive .image-credit { color: rgb(255 255 255 / .62); }
+
+/* Buttons on the stage */
+body.immersive .primary { background: #fff; color: #17201b; border-color: #fff; }
+body.immersive .primary .icon { filter: none; }
+body.immersive .primary:hover { background: #ecefe9; }
+body.immersive .secondary, body.immersive .session-link { background: rgb(255 255 255 / .1); border-color: rgb(255 255 255 / .28); color: #fff; }
+body.immersive .secondary:hover, body.immersive .session-link:hover { background: rgb(255 255 255 / .18); }
+body.immersive .circle, body.immersive .save-action { border-color: rgb(255 255 255 / .32); background: rgb(255 255 255 / .08); }
+body.immersive .circle[href]:hover, body.immersive .save-action:hover { background: rgb(255 255 255 / .18); border-color: rgb(255 255 255 / .5); }
+body.immersive .save-action[aria-pressed=true] { background: #fff; }
+body.immersive .save-action[aria-pressed=true] .icon { filter: none; }
+body.immersive .category { background: rgb(255 255 255 / .16); color: #fff; }
+body.immersive .fee { color: rgb(255 255 255 / .82); }
+body.immersive .chip-status { background: rgb(255 255 255 / .16); color: #fff; }
+body.immersive .s-cancelled { background: rgb(255 120 96 / .3); }
+body.immersive .s-changed { background: rgb(255 196 110 / .28); }
+body.immersive .s-closed, body.immersive .s-past, body.immersive .s-stale, body.immersive .s-unknown { background: rgb(255 255 255 / .1); color: rgb(255 255 255 / .8); }
+
+/* Today: the invitation card on the stage */
+body.immersive .issue-date, body.immersive .fraction, body.immersive .edition-rule, body.immersive .issue-links { color: rgb(255 255 255 / .72); }
+body.immersive .fraction b, body.immersive .issue-links .brief-entry, body.immersive .issue-links a:hover { color: #fff; }
+body.immersive .issue-links a { text-decoration-color: rgb(255 255 255 / .4); }
+body.immersive .line-mark { background: #fff; }
+body.immersive .title-dot { color: rgb(255 255 255 / .55); }
+body.immersive .feature.invite-card { grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; border: none; background: none; box-shadow: none; overflow: visible; }
+body.immersive .invite-card .feature-image { aspect-ratio: 4 / 5; min-height: 0; border-radius: 28px; box-shadow: 0 30px 70px rgb(0 0 0 / .42), 0 0 0 1px rgb(255 255 255 / .08); }
+body.immersive .invite-card .feature-copy { padding: 0; }
+body.immersive .invite-card .event-title { color: #fff; margin: 0 0 18px; max-width: 11em; font-size: clamp(36px, 4vw, 60px); }
+body.immersive .kicker, body.immersive .more-sessions { color: rgb(255 255 255 / .74); }
+body.immersive .editor-line { color: rgb(255 255 255 / .82); }
+body.immersive .feature-copy .facts { border-top-color: rgb(255 255 255 / .16); margin: 18px 0 14px; }
+body.immersive .facts > div { font-size: 17px; }
+body.immersive .feature-copy .card-meta { margin-bottom: 26px; }
+
+/* Detail: image, title, then glass panels */
+body.immersive .invite-shell { width: min(100%, 600px); border: none; background: none; box-shadow: none; overflow: visible; }
+body.immersive .invite-cover { display: block; min-height: 0; aspect-ratio: 4 / 5; background: rgb(255 255 255 / .06); border-radius: 28px; overflow: hidden; box-shadow: 0 30px 70px rgb(0 0 0 / .42), 0 0 0 1px rgb(255 255 255 / .08); }
+body.immersive .invite-cover::after { content: none; }
+body.immersive .invite-cover .poster { position: static; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+body.immersive .invite-heading { padding: 30px 4px 6px; text-align: center; }
+body.immersive .invite-heading .kicker { margin-bottom: 2px; }
+body.immersive .invite-heading h1 { color: #fff; font-size: clamp(34px, 5vw, 52px); margin: 4px 0 8px; }
+body.immersive .host { color: rgb(255 255 255 / .72); }
+body.immersive .invite-body { background: none; padding: 14px 0 32px; }
+body.immersive .invite-logistics, body.immersive .sessions, body.immersive .extra-facts, body.immersive .source-text, body.immersive .apply, body.immersive .notice-box, body.immersive .editor-note {
+  background: rgb(255 255 255 / .09); border: 1px solid rgb(255 255 255 / .13); border-radius: 20px; padding: 18px 20px; margin: 12px 0; color: #fff;
+  -webkit-backdrop-filter: blur(24px); backdrop-filter: blur(24px); }
+body.immersive .invite-logistics { flex-direction: column; gap: 14px; }
+body.immersive .sessions h2, body.immersive .source-text h2, body.immersive .apply h2, body.immersive .extra-facts dt, body.immersive .apply-title + p { color: rgb(255 255 255 / .66); }
+body.immersive .sessions li { border-top-color: rgb(255 255 255 / .12); }
+body.immersive .sessions li small { background: rgb(255 255 255 / .14); }
+body.immersive .source-text { border-left: 1px solid rgb(255 255 255 / .13); line-height: 1.75; }
+body.immersive .notice-box { background: rgb(255 206 140 / .14); border-color: rgb(255 206 140 / .3); }
+body.immersive .notice-box.warn { background: rgb(255 130 110 / .16); border-color: rgb(255 130 110 / .32); }
+body.immersive .notice-box small { color: rgb(255 255 255 / .66); }
+body.immersive .apply-cancelled .apply-title, body.immersive .apply-closed .apply-title { color: #ffc4b4; }
+body.immersive .apply-method { border-color: rgb(255 255 255 / .3); color: rgb(255 255 255 / .7); }
+body.immersive .source-fold { border-top-color: rgb(255 255 255 / .16); }
+body.immersive .source-entry { background: rgb(255 255 255 / .07); }
+body.immersive .source-entry .tier { background: rgb(255 255 255 / .14); }
+body.immersive .source-entry .anchor { background: #fff; color: #17201b; }
+body.immersive .attribution { color: rgb(255 255 255 / .62); border-top-color: rgb(255 255 255 / .2); }
+body.immersive .reviewed { border-top-color: rgb(255 255 255 / .16); }
+body.immersive .editor-note h2 { color: rgb(255 255 255 / .8); }
+@media (max-width: 780px) {
+  body.immersive .feature.invite-card { grid-template-columns: 1fr; gap: 22px; }
+  body.immersive .invite-card .feature-image { aspect-ratio: 4 / 5; border-radius: 22px; }
+  body.immersive .invite-card .event-title { font-size: clamp(30px, 7.4vw, 40px); margin-bottom: 12px; }
+  body.immersive .invite-cover { border-radius: 22px; }
+  body.immersive .invite-heading { padding-top: 22px; }
+  body.immersive .facts > div { font-size: 16px; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  body.immersive .invite-logistics, body.immersive .sessions, body.immersive .extra-facts, body.immersive .source-text, body.immersive .apply, body.immersive .notice-box, body.immersive .editor-note {
+    -webkit-backdrop-filter: none; backdrop-filter: none; background: color-mix(in srgb, var(--tone, #24342b) 80%, #fff); }
+}
+/* Today: the links and the edition rule sit under the card's actions. */
+.edition-links { margin-top: 26px; }
+.edition-links .issue-links { margin: 0 0 6px; }
+.edition-links .edition-rule { margin: 0; }
+/* Detail on wide screens: the image stays in view on the left, the invitation reads on the right. */
+@media (min-width: 1000px) {
+  body.immersive .invitation .invite-shell { width: 100%; display: grid; grid-template-columns: minmax(0, 460px) minmax(0, 1fr); column-gap: clamp(40px, 5vw, 72px); align-items: start; }
+  body.immersive .invite-cover { position: sticky; top: 24px; grid-row: 1 / span 2; }
+  body.immersive .invite-heading { text-align: left; padding: 8px 0 6px; }
+  body.immersive .invite-body { padding-top: 8px; }
+}

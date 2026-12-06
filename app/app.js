@@ -70,7 +70,33 @@
   const statusChip = e => `<span class="chip-status ${statusClass(e)}">${esc(C.statusLabel(e))}</span>`;
   const topic = e => C.topicLabel(snapshot, e.topic);
   const coverKey = e => e.cover.src.replace(/^.*\//, "").replace(/\.\w+$/, "");
-  const poster = (e, cls = "poster") => `<img class="${cls}" src="${esc(e.cover.src)}" alt="${esc(e.cover.alt)}" width="1152" height="912">`;
+  // The event's own image (cropped for the app at build time) when there is one; otherwise its drawn cover.
+  const poster = (e, cls = "poster") => e.photo
+    ? `<img class="${cls} photo" src="${esc(e.photo.card)}" alt="${esc(`${e.title} 행사 이미지`)}" width="720" height="900">`
+    : `<img class="${cls} drawn" src="${esc(e.cover.src)}" alt="${esc(e.cover.alt)}" width="1152" height="912">`;
+  const thumb = e => e.photo
+    ? `<img class="thumb" src="${esc(e.photo.thumb)}" alt="" width="76" height="76" loading="lazy">`
+    : `<img class="thumb drawn" src="${esc(e.cover.src)}" alt="" width="76" height="76" loading="lazy">`;
+  const titleOf = e => e.displayTitle || e.title;
+  const kicker = e => e.kicker ? `<p class="kicker">${esc(e.kicker)}</p>` : "";
+  // The stage: the page takes the colour of the invitation shown (a blurred copy of its image and its tone).
+  const stage = document.querySelector(".backdrop");
+  let backdrop = null; // created on first use, so the page never holds an image without a source
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+  const PAPER = themeColor ? themeColor.content : "#f8f7f1";
+  function setStage(e) {
+    const on = !!e;
+    document.body.classList.toggle("immersive", on);
+    if (on) {
+      const tone = (e.photo && e.photo.tone) || "#24342b";
+      document.documentElement.style.setProperty("--tone", tone);
+      const src = e.photo ? e.photo.card : e.cover.src;
+      if (!backdrop && stage) { backdrop = document.createElement("img"); backdrop.alt = ""; stage.append(backdrop); }
+      if (backdrop && backdrop.getAttribute("src") !== src) backdrop.setAttribute("src", src);
+      if (themeColor) themeColor.content = tone;
+    } else if (themeColor) themeColor.content = PAPER;
+  }
+  const sessionCount = e => (e.sessions || []).filter(s => !s.past).length;
   const placeLine = e => e.mode === "online" ? "온라인" : `${esc(C.placeLabel(e))}${e.venue ? `<span class="middot">·</span>${esc(e.venue)}` : ""}`;
   const facts = e => `<div class="facts">
       <div>${icon("calendar")}<span>${esc(C.whenLabel(e))}</span></div>
@@ -80,7 +106,7 @@
     ? `<button class="primary" type="button" data-save="${esc(e.id)}" aria-pressed="${isSaved(e.id)}">${icon(isSaved(e.id) ? "saved" : "bookmark")}${isSaved(e.id) ? "보관 해제" : "초대장 보관"}</button>`
     : `<button class="save-action" type="button" data-save="${esc(e.id)}" aria-pressed="${isSaved(e.id)}" aria-label="${isSaved(e.id) ? "보관 해제" : "초대장 보관"}">${icon(isSaved(e.id) ? "saved" : "bookmark")}</button>`;
   function row(e, extra = "") {
-    return `<a href="#invite/${encodeURIComponent(e.id)}" data-event="${esc(e.id)}"><img src="${esc(e.cover.src)}" alt="" width="76" height="66">
+    return `<a href="#invite/${encodeURIComponent(e.id)}" data-event="${esc(e.id)}">${thumb(e)}
       <span><strong>${esc(e.title)}</strong><small>${esc(C.whenLabel(e))} · ${esc(C.placeLabel(e))} · ${esc(C.priceText(e))}</small>${extra}</span>
       ${statusChip(e)}</a>`;
   }
@@ -95,7 +121,8 @@
     const briefLink = briefCount === null ? `<a href="#brief">내 관심사로 고르기</a>`
       : `<a href="#brief" class="brief-entry">내 브리핑 ${briefCount}건</a>`;
     const rule = snapshot.editionKind === "rules" ? `<p class="edition-rule">${esc(C.editionRuleText(snapshot))}</p>` : "";
-    const links = `<p class="issue-links">${briefLink}<a href="#today/list">목록으로 보기</a></p>${rule}`;
+    // Council decision (option B): the briefing entry comes before the first card. The rule text follows the card.
+    const links = `<p class="issue-links">${briefLink}<a href="#today/list">목록으로 보기</a></p>`;
     if (!picks.length) {
       main.innerHTML = `<section class="discovery">${head("", 0)}<div class="empty"><h2>이번 호에 발행된 초대장이 없어요</h2>
         <p>검색으로 다른 행사를 둘러보세요.</p><a class="primary" href="#search">행사 검색${icon("arrow")}</a></div></section>`;
@@ -126,15 +153,19 @@
       return "오늘의 초대장 끝";
     }
     const e = picks[index];
+    setStage(e);
+    const more = sessionCount(e) > 1 ? `<p class="more-sessions">이 행사는 ${sessionCount(e)}회 열려요</p>` : "";
     main.innerHTML = `<section class="discovery" aria-labelledby="home-title">${head(position)}${links}
-      <article class="feature">
+      <article class="feature invite-card">
         <a class="feature-image" href="#invite/${encodeURIComponent(e.id)}" data-event="${esc(e.id)}" aria-label="${esc(e.title)} 초대장 열기">${poster(e)}</a>
         <div class="feature-copy">
-          ${tags(e)}
-          <h2 class="event-title">${esc(e.title)}</h2>
+          ${kicker(e)}
+          <h2 class="event-title">${esc(titleOf(e))}</h2>
           ${e.note ? `<p class="editor-line">${esc(e.note)}</p>` : ""}
-          ${facts(e)}
+          ${facts(e)}${more}
+          <div class="card-meta">${tags(e)}${statusChip(e)}</div>
           <div class="actions"><a class="primary" href="#invite/${encodeURIComponent(e.id)}" data-event="${esc(e.id)}">초대장 열기${icon("arrow")}</a>${saveButton(e)}</div>
+          ${rule ? `<div class="edition-links">${rule}</div>` : ""}
         </div>
       </article></section>`;
     return "오늘의 초대장";
@@ -181,7 +212,8 @@
     // Links stay visible whatever the state, so a reader can always check the source.
     const links = [
       e.sourceUrl && e.sourceUrl !== a.url ? `<a class="secondary" href="${esc(e.sourceUrl)}" target="_blank" rel="noopener noreferrer">출처에서 보기 · ${esc(hostOf(e.sourceUrl))}${icon("external")}</a>` : "",
-      e.relatedUrl ? `<a class="secondary" href="${esc(e.relatedUrl)}" target="_blank" rel="noopener noreferrer">출처가 연결한 페이지 · ${esc(hostOf(e.relatedUrl))}${icon("external")}</a>` : ""
+      e.relatedUrl ? `<a class="secondary" href="${esc(e.relatedUrl)}" target="_blank" rel="noopener noreferrer">출처가 연결한 페이지 · ${esc(hostOf(e.relatedUrl))}${icon("external")}</a>` : "",
+      ...(e.alsoListed || []).map(x => `<a class="secondary" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.sourceName)}에서 보기 · ${esc(hostOf(x.url))}${icon("external")}</a>`)
     ].filter(Boolean).join("");
     return `<section class="apply apply-${esc(a.kind)}" aria-labelledby="apply-title"><h2 id="apply-title">신청</h2>
       <p class="apply-title">${esc(a.title)}</p><p>${esc(a.detail)}</p>${a.kind === "example" ? method : ""}${action}${links ? `<div class="apply-links">${links}</div>` : ""}</section>`;
@@ -207,6 +239,19 @@
         <p>${esc(p.title)}</p><p class="muted">${p.start ? esc(C.dayLabel(p.start)) + " " + esc(p.start.slice(11, 16)) : "시간 미확인"} · ${esc(p.priceText || "금액 표기 없음")} · ${esc(p.statusText || "상태 표기 없음")}</p>
       </li>`).join("")}</ul></details>${attribution(e)}`;
   }
+  // Sessions of the same programme (one source), soonest first; past sessions stay listed but dimmed.
+  function sessionsPanel(e) {
+    if (!e.sessions || e.sessions.length < 2) return "";
+    const LABEL = { past: "지난 회차", official: "신청 가능", closed: "마감", "no-application": "신청 없이 참여", cancelled: "취소" };
+    const items = e.sessions.map(s => {
+      const a = C.sessionApplication(e, s, snapshot.demo);
+      const state = LABEL[a.kind] || "";
+      const link = a.kind === "official"
+        ? `<a class="session-link" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">신청${icon("external")}</a>` : "";
+      return `<li class="${s.past ? "past" : ""}"><span>${esc(C.whenLabel(s))}</span>${state ? `<small>${esc(state)}</small>` : ""}${link}</li>`;
+    }).join("");
+    return `<section class="sessions" aria-labelledby="sessions-title"><h2 id="sessions-title">일정 <small>${e.sessions.length}회</small></h2><ul>${items}</ul></section>`;
+  }
   function renderDetail(id) {
     const e = events.get(C.resolveId(snapshot, id));
     if (!e) {
@@ -217,23 +262,28 @@
         <a class="primary" href="#search">행사 검색${icon("arrow")}</a></div></section>`;
       return "초대장을 찾을 수 없어요";
     }
+    setStage(e);
+    const paragraphs = text => String(text).split("\n").map(line => `<p>${esc(line)}</p>`).join("");
     const about = e.about.kind === "editorial" ? `<p class="about">${esc(e.about.text)}</p>`
       : e.about.kind === "withheld" ? `<div class="source-text"><h2>${esc(e.about.sourceName)} 공지 내용</h2><p class="muted">이 공지의 설명은 검토가 끝날 때까지 보여드리지 않아요.</p></div>`
-      : e.about.text ? `<div class="source-text"><h2>${esc(e.about.sourceName)} 공지 내용</h2><p>${esc(e.about.text)}</p><p class="fine">출처 문구에서 서식만 정리했어요.</p></div>` : "";
+      : e.about.text ? `<div class="source-text"><h2>${esc(e.about.sourceName)} 공지 내용</h2>${paragraphs(e.about.text)}<p class="fine">출처 문구에서 서식만 정리했어요.</p></div>` : "";
     main.innerHTML = `<article class="invitation theme-${esc(coverKey(e))}">
       <a class="back" href="${esc(returnHash())}" data-return>${icon("back")}돌아가기</a>
       <div class="invite-shell">
-        <div class="invite-cover">${poster(e)}<div class="invite-heading">${tags(e)}
-          <h1 tabindex="-1">${esc(e.title)}</h1><p class="host">${e.host ? `${esc(e.host)} 주최` : "주최 정보는 출처에서 확인"}${snapshot.demo ? " · 가상 행사" : ""}</p></div></div>
+        <div class="invite-cover">${poster(e)}</div>
+        <div class="invite-heading">${kicker(e)}
+          <h1 tabindex="-1">${esc(titleOf(e))}</h1><p class="host">${e.host ? `${esc(e.host)} 주최` : "주최 정보는 출처에서 확인"}${snapshot.demo ? " · 가상 행사" : ""}</p></div>
         <div class="invite-body">
-          <div class="invite-logistics">${facts(e)}${statusChip(e)}</div>
+          <div class="invite-logistics">${facts(e)}<div class="card-meta">${tags(e)}${statusChip(e)}</div></div>
           ${noticeBoxes(e)}
+          ${sessionsPanel(e)}
           ${e.note ? `<div class="editor-note"><img src="assets/sparrow.png" width="35" height="28" alt=""><div><h2>참새가 고른 이유</h2><p>${esc(e.note)}</p></div></div>` : ""}
           ${extraFacts(e)}
           ${about}
           <div class="detail-action">${saveButton(e, true)}</div>
           ${applySection(e)}
           ${provenance(e)}
+          ${e.photo ? `<p class="image-credit">이미지: ${esc(e.photo.credit)} 제공 이미지를 화면 크기에 맞게 잘라 썼어요.</p>` : ""}
           <p class="reviewed">마지막 확인 <time datetime="${esc(e.lastCheckedAt)}">${esc(C.stampLabel(e.lastCheckedAt))} (한국시간)</time> · ${esc(C.ageLabel(e.lastCheckedAt, snapshot.asOf))}</p>
         </div>
       </div></article>`;
@@ -471,6 +521,7 @@
   function render(mode) {
     const { view, arg, query } = route();
     let title;
+    setStage(null);
     if (view === "invite") title = renderDetail(arg);
     else if (view === "search") title = renderSearch(query);
     else if (view === "saved") title = renderSaved();

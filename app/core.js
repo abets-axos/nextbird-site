@@ -39,15 +39,17 @@
   // event is running on a given day: a period can hold separate sessions. An operating period says so.
   function whenLabel(event) {
     const day = dayLabel(event.start);
+    // A period that crosses a year names both years.
+    const years = event.endDate && event.endDate.slice(0, 4) !== firstDay(event).slice(0, 4);
+    const startYear = years ? `${firstDay(event).slice(0, 4)}년 ` : "";
+    const endYear = years ? `${event.endDate.slice(0, 4)}년 ` : "";
     if (!event.timeKnown && event.endDate && event.endDate !== firstDay(event)) {
-      const endYear = event.endDate.slice(0, 4) !== firstDay(event).slice(0, 4) ? `${event.endDate.slice(0, 4)}년 ` : "";
-      return `${event.periodKind === "operating" ? "운영 기간 " : ""}${day} – ${endYear}${dayLabel(event.endDate)}`;
+      return `${event.periodKind === "operating" ? "운영 기간 " : ""}${startYear}${day} – ${endYear}${dayLabel(event.endDate)}`;
     }
     if (!event.timeKnown) return `${day} · 시간 미확인`;
     const disputed = event.startDisputed ? " · 시각 확인 필요" : "";
     if (!event.end && event.endDate && event.endDate !== firstDay(event)) {
-      const endYear = event.endDate.slice(0, 4) !== firstDay(event).slice(0, 4) ? `${event.endDate.slice(0, 4)}년 ` : "";
-      return `${day} ${clock(event.start)} – ${endYear}${dayLabel(event.endDate)}${disputed}`;
+      return `${startYear}${day} ${clock(event.start)} – ${endYear}${dayLabel(event.endDate)}${disputed}`;
     }
     if (!event.end) return `${day} · ${clock(event.start)}${disputed}`;
     const sameDay = event.end.slice(0, 10) === event.start.slice(0, 10);
@@ -106,6 +108,13 @@
     if (demo) return { kind: "example", title: "신청 경로 예시", method, detail: "가상 행사라 실제 신청 링크가 없어요." };
     if (event.application.url && event.application.verified) return { kind: "official", title: "공식 신청", method, url: event.application.url, detail: "주최 측 신청 페이지로 이동해요." };
     return { kind: "unknown", title: "신청 확인 불가", detail: "확인된 공식 신청 주소가 없어요." };
+  }
+
+  // A session is judged by the same rules as its event (cancellation, staleness, conflicts), with its own dates
+  // and its own application.
+  function sessionApplication(event, session, demo) {
+    return applicationState({ ...event, start: session.start, end: session.end, endDate: session.endDate, past: session.past,
+      application: { ...event.application, ...session.application } }, demo);
   }
 
   const APPLICATION_WORDS = { open: "접수 중", closed: "마감", not_required: "신청 없이 참여", unknown: "미확인" };
@@ -313,7 +322,7 @@
 
   return {
     SCHEMA, BRIEF_DAYS, BRIEF_LIMIT, dow, addDays, dayLabel, whenLabel, editionRuleText, stampLabel, ageLabel, priceLabel, priceText, isFree, placeLabel,
-    statusLabel, isActive, isSuggestible, firstDay, lastDay, topicLabel, applicationState, changeSummary, parseCriteria, serializeCriteria, cleanCriteria,
+    statusLabel, isActive, sessionApplication, isSuggestible, firstDay, lastDay, topicLabel, applicationState, changeSummary, parseCriteria, serializeCriteria, cleanCriteria,
     conditionCount, dateRange, search, cleanPrefs, hasPrefs, brief, resolveId, savedView, validateSnapshot
   };
 });
