@@ -63,10 +63,10 @@
   const picks = snapshot.edition.picks.map(id => events.get(id)).filter(Boolean);
   const today = snapshot.today;
 
-  const GONE_REASON = { revoked: "출처가 게시를 철회했어요", hidden: "출처가 표시를 허락하지 않아요", removed: "출처에서 내려갔어요", missing: "더 이상 찾을 수 없어요" };
+  const GONE_REASON = { curating: "행사 정보를 다시 확인하고 있어요", revoked: "출처가 게시를 철회했어요", hidden: "출처가 표시를 허락하지 않아요", removed: "출처에서 내려갔어요", missing: "더 이상 찾을 수 없어요" };
 
   // ---------- small pieces ----------
-  const statusClass = e => ({ "취소": "s-cancelled", "지난 행사": "s-past", "마감": "s-closed", "시간 변경": "s-changed", "확인 필요": "s-stale", "신청 확인 불가": "s-unknown" })[C.statusLabel(e)] || "s-open";
+  const statusClass = e => ({ "취소": "s-cancelled", "지난 행사": "s-past", "마감": "s-closed", "시간 변경": "s-changed", "확인 필요": "s-stale", "신청 확인 불가": "s-unknown", "접수 예정": "s-unknown" })[C.statusLabel(e)] || "s-open";
   const statusChip = e => `<span class="chip-status ${statusClass(e)}">${esc(C.statusLabel(e))}</span>`;
   const topic = e => C.topicLabel(snapshot, e.topic);
   const coverKey = e => e.cover.src.replace(/^.*\//, "").replace(/\.\w+$/, "");
@@ -184,7 +184,7 @@
     if (priceConflict) {
       const values = priceConflict.values.map(v => `${esc(names.get(v.sourceId) || v.sourceId)} ${esc(C.priceLabel(v.value))}`).join(" · ");
       out.push(`<div class="notice-box"><h2>출처마다 금액이 달라요</h2><p>${values}</p><p>${e.price.kind === "unknown"
-        ? "어느 쪽이 맞는지 확인하지 못해 금액 미확인으로 두었어요." : "주최 측 공지의 금액을 따랐어요."}</p></div>`);
+        ? "어느 쪽이 맞는지 확인하지 못해 요금은 출처에서 확인하도록 두었어요." : "주최 측 공지의 금액을 따랐어요."}</p></div>`);
     }
     const statusConflict = e.conflicts.find(c => c.field === "status");
     if (statusConflict) {
@@ -193,7 +193,7 @@
     }
     const startConflict = e.conflicts.find(c => c.field === "start");
     if (startConflict) {
-      const values = startConflict.values.map(v => `${esc(names.get(v.sourceId) || v.sourceId)} ${v.value ? esc(C.dayLabel(v.value, false) + " " + v.value.slice(11, 16)) : "시간 미확인"}`).join(" · ");
+      const values = startConflict.values.map(v => `${esc(names.get(v.sourceId) || v.sourceId)} ${v.value ? esc(C.dayLabel(v.value, false) + " " + v.value.slice(11, 16)) : "시간 표기 없음"}`).join(" · ");
       const chosen = `${esc(names.get(e.anchorSource) || e.anchorSource)} 공지(${esc(C.stampLabel(e.anchorCheckedAt))} 확인)`;
       out.push(`<div class="notice-box${e.startDisputed ? " warn" : ""}"><h2>출처마다 시작 시각이 달라요</h2><p>${values}</p><p>${e.startDisputed
         ? `${chosen}의 시각을 표시했지만 주최 측 확인이 없어 확정하지 않았어요. 신청 전에 출처를 확인해 주세요.`
@@ -236,9 +236,71 @@
       <p>여러 출처의 공지를 같은 회차로 묶었어요. 일정·가격·상태는 ‘기준’ 표시가 된 공지를 따릅니다.</p>
       <ul class="source-list">${e.provenance.map(p => `<li class="source-entry">
         <p><strong>${esc(p.sourceName)}</strong> <span class="tier">${esc(TIER[p.tier] || "")}</span>${p.anchor ? ` <span class="tier anchor">기준</span>` : ""}<small>${esc(C.stampLabel(p.capturedAt))} 확인</small></p>
-        <p>${esc(p.title)}</p><p class="muted">${p.start ? esc(C.dayLabel(p.start)) + " " + esc(p.start.slice(11, 16)) : "시간 미확인"} · ${esc(p.priceText || "금액 표기 없음")} · ${esc(p.statusText || "상태 표기 없음")}</p>
+        <p>${esc(p.title)}</p><p class="muted">${esc([p.start ? `${C.dayLabel(p.start)} ${p.start.slice(11, 16)}` : p.date ? C.dayLabel(p.date) : "", p.priceText, p.statusText === "주최측확인" ? "" : p.statusText].filter(Boolean).join(" · "))}</p>
       </li>`).join("")}</ul></details>${attribution(e)}`;
   }
+  // The place: venue and district, a map of the spot (OpenStreetMap, loaded only when it scrolls into view),
+  // and the map apps Korean readers use, opened at the source's coordinates.
+  function whereCard(e) {
+    if (e.mode === "online") return "";
+    const name = e.venue || C.placeLabel(e);
+    const g = e.geo;
+    const box = g ? [g.lng - 0.004, g.lat - 0.0025, g.lng + 0.004, g.lat + 0.0025].map(n => n.toFixed(5)).join(",") : "";
+    // The map comes from OpenStreetMap only when the reader asks for it: until then nothing leaves the page.
+    const map = g ? `<div class="map" data-map-src="https://www.openstreetmap.org/export/embed.html?bbox=${box}&amp;layer=mapnik&amp;marker=${g.lat},${g.lng}" data-map-title="${esc(name)} 위치 지도">
+        <button class="map-open" type="button" data-open-map>${icon("pin")}<span>지도 열기</span><small>OpenStreetMap에서 지도를 불러와요</small></button></div>` : "";
+    const link = (href, label) => `<a class="map-link" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${label}${icon("external")}</a>`;
+    const links = g ? [
+      link(`https://map.kakao.com/link/map/${encodeURIComponent(name)},${g.lat},${g.lng}`, "카카오맵"),
+      link(`https://map.naver.com/p/search/${encodeURIComponent(`${name} ${e.region || ""}`.trim())}`, "네이버 지도"),
+      link(`https://map.kakao.com/link/to/${encodeURIComponent(name)},${g.lat},${g.lng}`, "길찾기")
+    ].join("") : "";
+    return `<section class="where" aria-labelledby="where-title"><h2 id="where-title" class="sr-only">장소</h2>
+      <p class="where-name">${icon("pin")}<span><strong>${esc(name)}</strong><small>${esc(C.placeLabel(e))}</small></span></p>
+      ${map}${links ? `<div class="map-links">${links}</div>` : ""}</section>`;
+  }
+
+  function openMap(button) {
+    const box = button.closest(".map");
+    if (!box || box.querySelector("iframe")) return;
+    const frame = document.createElement("iframe");
+    frame.title = box.dataset.mapTitle || "위치 지도";
+    frame.referrerPolicy = "no-referrer";
+    frame.setAttribute("sandbox", "allow-scripts allow-same-origin allow-popups");
+    frame.src = box.dataset.mapSrc;
+    box.replaceChildren(frame);
+    frame.focus();
+  }
+
+  // How to take part, from what the build found (real data). The demo keeps the older application panel.
+  function joinSection(e) {
+    const j = e.join;
+    if (!j) return applySection(e);
+    const a = C.applicationState(e, snapshot.demo);
+    const host = j.url ? hostOf(j.url) : "";
+    const go = (label) => j.url ? `<a class="primary" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer">${label} · ${esc(host)}${icon("external")}</a>` : "";
+    let title, detail, action = "";
+    const reception = (e.facts.find(([label]) => label === "접수") || [])[1];
+    if (j.kind === "official") {
+      title = `${j.label}에서 신청`;
+      detail = a.kind === "official" ? `지금 접수 중이에요${reception ? ` · 접수 ${reception}` : ""}.`
+        : a.kind === "closed" ? "접수가 마감됐어요." : a.kind === "cancelled" ? "취소된 행사예요." : a.kind === "past" ? "끝난 행사예요."
+        : `접수 기간 ${reception || ""}`.trim() + ".";
+      if (a.kind === "official") action = go("신청하러 가기");
+    } else if (j.kind === "ticket") { title = `${j.label}에서 예매`; detail = "예매처에서 날짜와 좌석을 고르고 결제해요."; action = go("예매하러 가기"); }
+    else if (j.kind === "form") { title = `${j.label}로 신청`; detail = "신청서에 이름과 연락처 같은 기본 정보를 적어요."; action = go("신청서 열기"); }
+    else if (j.kind === "apply") { title = "주최 측 사전 신청"; detail = "행사 안내에 사전 신청이 필요하다고 적혀 있어요."; action = go("신청 안내 보기"); }
+    else { title = "신청 없이 참여"; detail = "행사 안내에 따로 신청하지 않아도 된다고 적혀 있어요. 시간에 맞춰 가면 돼요."; }
+    const login = j.login === true ? `<p class="join-login"><span>${j.kind === "official" ? "서울시 통합회원 로그인이 필요하고, 일부 예약은 휴대폰 본인인증도 해요." : `${esc(j.label)} 로그인이 필요해요.`}</span></p>` : "";
+    const links = [
+      e.sourceUrl && e.sourceUrl !== j.url ? `<a class="secondary" href="${esc(e.sourceUrl)}" target="_blank" rel="noopener noreferrer">행사 안내 · ${esc(hostOf(e.sourceUrl))}${icon("external")}</a>` : "",
+      e.relatedUrl && e.relatedUrl !== j.url ? `<a class="secondary" href="${esc(e.relatedUrl)}" target="_blank" rel="noopener noreferrer">주최 측 페이지 · ${esc(hostOf(e.relatedUrl))}${icon("external")}</a>` : "",
+      ...(e.alsoListed || []).map(x => `<a class="secondary" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.sourceName)}에서 보기 · ${esc(hostOf(x.url))}${icon("external")}</a>`)
+    ].filter(Boolean).join("");
+    return `<section class="apply join-${esc(j.kind)}" aria-labelledby="apply-title"><h2 id="apply-title">참여 방법</h2>
+      <p class="apply-title">${esc(title)}</p><p>${esc(detail)}</p>${login}${action}${links ? `<div class="apply-links">${links}</div>` : ""}</section>`;
+  }
+
   // Sessions of the same programme (one source), soonest first; past sessions stay listed but dimmed.
   function sessionsPanel(e) {
     if (!e.sessions || e.sessions.length < 2) return "";
@@ -272,16 +334,16 @@
       <div class="invite-shell">
         <div class="invite-cover">${poster(e)}</div>
         <div class="invite-heading">${kicker(e)}
-          <h1 tabindex="-1">${esc(titleOf(e))}</h1><p class="host">${e.host ? `${esc(e.host)} 주최` : "주최 정보는 출처에서 확인"}${snapshot.demo ? " · 가상 행사" : ""}</p></div>
+          <h1 tabindex="-1">${esc(titleOf(e))}</h1>${(e.host && e.host !== e.kicker) || snapshot.demo ? `<p class="host">${e.host && e.host !== e.kicker ? `${esc(e.host)} 주최` : ""}${snapshot.demo ? `${e.host && e.host !== e.kicker ? " · " : ""}가상 행사` : ""}</p>` : ""}</div>
         <div class="invite-body">
-          <div class="invite-logistics">${facts(e)}<div class="card-meta">${tags(e)}${statusChip(e)}</div></div>
+          <div class="invite-logistics">${e.join ? `<p class="when-line">${icon("calendar")}<span>${esc(C.whenLabel(e))}</span></p>${whereCard(e)}` : facts(e)}<div class="card-meta">${tags(e)}${statusChip(e)}</div></div>
           ${noticeBoxes(e)}
           ${sessionsPanel(e)}
           ${e.note ? `<div class="editor-note"><img src="assets/sparrow.png" width="35" height="28" alt=""><div><h2>참새가 고른 이유</h2><p>${esc(e.note)}</p></div></div>` : ""}
           ${extraFacts(e)}
           ${about}
           <div class="detail-action">${saveButton(e, true)}</div>
-          ${applySection(e)}
+          ${joinSection(e)}
           ${provenance(e)}
           ${e.photo ? `<p class="image-credit">이미지: ${esc(e.photo.credit)} 제공 이미지를 화면 크기에 맞게 잘라 썼어요.</p>` : ""}
           <p class="reviewed">마지막 확인 <time datetime="${esc(e.lastCheckedAt)}">${esc(C.stampLabel(e.lastCheckedAt))} (한국시간)</time> · ${esc(C.ageLabel(e.lastCheckedAt, snapshot.asOf))}</p>
@@ -563,6 +625,7 @@
     if (target && target.classList.contains("skip")) { e.preventDefault(); main.focus(); return; }
     if (!target || !main.contains(target) && !target.closest("header")) return;
     const d = target.dataset;
+    if (d.openMap !== undefined) { openMap(target); return; }
     if (d.save) {
       const id = d.save;
       if (isSaved(id)) saved = saved.filter(x => x.id !== id);

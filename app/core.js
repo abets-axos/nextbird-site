@@ -43,10 +43,12 @@
     const years = event.endDate && event.endDate.slice(0, 4) !== firstDay(event).slice(0, 4);
     const startYear = years ? `${firstDay(event).slice(0, 4)}년 ` : "";
     const endYear = years ? `${event.endDate.slice(0, 4)}년 ` : "";
+    // Without a time the date stands alone, followed by the source's own wording for times when it gave one.
+    const note = event.timeNote ? ` · ${event.timeNote}` : "";
     if (!event.timeKnown && event.endDate && event.endDate !== firstDay(event)) {
-      return `${event.periodKind === "operating" ? "운영 기간 " : ""}${startYear}${day} – ${endYear}${dayLabel(event.endDate)}`;
+      return `${event.periodKind === "operating" ? "운영 기간 " : ""}${startYear}${day} – ${endYear}${dayLabel(event.endDate)}${note}`;
     }
-    if (!event.timeKnown) return `${day} · 시간 미확인`;
+    if (!event.timeKnown) return `${day}${note}`;
     const disputed = event.startDisputed ? " · 시각 확인 필요" : "";
     if (!event.end && event.endDate && event.endDate !== firstDay(event)) {
       return `${startYear}${day} ${clock(event.start)} – ${endYear}${dayLabel(event.endDate)}${disputed}`;
@@ -64,16 +66,16 @@
   // ---------- labels ----------
   const won = n => `${String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",")}원`;
   function priceLabel(price) {
-    if (!price || price.kind === "unknown") return "금액 미확인";
+    if (!price || price.kind === "unknown") return "요금은 출처에서 확인";
     if (price.kind === "free") return "무료";
-    if (price.amount == null) return price.see === "facts" ? "유료 · 요금은 상세에" : "유료 · 금액 미확인";
+    if (price.amount == null) return price.see === "facts" ? "유료 · 요금은 상세에" : "유료 · 요금은 출처에서 확인";
     return won(price.amount);
   }
   // Price as shown on a row or tag: a disputed organiser price says so.
   const priceText = event => priceLabel(event.price) + (event.priceDisputed ? " · 출처마다 다름" : "");
   // Only a confirmed, undisputed free price counts as free in filters and briefings.
   const isFree = event => event.price.kind === "free" && !event.priceDisputed;
-  const placeLabel = event => (event.mode === "online" ? "온라인" : event.region || "지역 미확인");
+  const placeLabel = event => (event.mode === "online" ? "온라인" : event.region || "장소는 출처에서 확인");
   const startChanged = event => event.changes.some(change => change.field === "start");
   function statusLabel(event) {
     if (event.lifecycle === "cancelled") return "취소";
@@ -81,6 +83,10 @@
     if (event.lifecycle === "ended") return "종료";
     if (event.freshness === "stale") return "확인 필요";
     const state = event.application.state;
+    // How to take part, when the build worked it out (real data): the reader sees the route, not a guess.
+    const join = event.join;
+    if (join && join.kind !== "official") return { ticket: "예매", form: "사전 신청", apply: "사전 신청", "walk-in": "자유 참여" }[join.kind] || "사전 신청";
+    if (join && state !== "open" && state !== "closed" && state !== "not_required") return "접수 예정";
     if (state === "closed") return "마감";
     if (state === "open") return startChanged(event) ? "시간 변경" : "접수 중";
     if (state === "not_required") return "신청 없이 참여";
@@ -117,19 +123,19 @@
       application: { ...event.application, ...session.application } }, demo);
   }
 
-  const APPLICATION_WORDS = { open: "접수 중", closed: "마감", not_required: "신청 없이 참여", unknown: "미확인" };
+  const APPLICATION_WORDS = { open: "접수 중", closed: "마감", not_required: "신청 없이 참여", unknown: "표기 없음" };
   function changeSummary(change) {
-    const time = v => (v ? `${dayLabel(v, false)} ${clock(v)}` : "미확인");
+    const time = v => (v ? `${dayLabel(v, false)} ${clock(v)}` : "표기 없음");
     switch (change.field) {
       case "start": {
         const sameDay = change.from && change.to && change.from.slice(0, 10) === change.to.slice(0, 10);
         return `시작 시각 변경 · ${sameDay ? clock(change.from) : time(change.from)} → ${sameDay ? clock(change.to) : time(change.to)}`;
       }
-      case "end": return `끝나는 시각 변경 · ${change.from ? clock(change.from) : "미확인"} → ${change.to ? clock(change.to) : "미확인"}`;
-      case "venue": return `장소 변경 · ${change.from || "미확인"} → ${change.to || "미확인"}`;
+      case "end": return `끝나는 시각 변경 · ${change.from ? clock(change.from) : "표기 없음"} → ${change.to ? clock(change.to) : "표기 없음"}`;
+      case "venue": return `장소 변경 · ${change.from || "표기 없음"} → ${change.to || "표기 없음"}`;
       case "price": return `참가비 변경 · ${priceLabel(change.from)} → ${priceLabel(change.to)}`;
       case "lifecycle": return change.to === "cancelled" ? "행사 취소" : "진행 상태 변경";
-      case "application": return `신청 상태 변경 · ${APPLICATION_WORDS[change.from] || "미확인"} → ${APPLICATION_WORDS[change.to] || "미확인"}`;
+      case "application": return `신청 상태 변경 · ${APPLICATION_WORDS[change.from] || "표기 없음"} → ${APPLICATION_WORDS[change.to] || "표기 없음"}`;
       default: return "내용 변경";
     }
   }
