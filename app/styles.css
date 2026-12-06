@@ -477,7 +477,8 @@ img.photo.whole, body.immersive .invite-cover img.poster.whole { background: var
 .feature-image.whole-frame .poster { position: static; height: auto; }
 body.immersive .invite-cover.whole-frame { aspect-ratio: auto; }
 body.immersive .invite-cover.whole-frame .poster { height: auto; }
-.results img.thumb.whole { height: auto; max-height: 76px; object-fit: contain; border-radius: 9px; }
+.results .thumb-slot { flex: none; display: grid; place-items: center; width: 76px; height: 76px; }
+.results .thumb-slot img.thumb.whole { width: auto; height: auto; max-width: 76px; max-height: 76px; object-fit: fill; background: none; border-radius: 9px; }
 /* A list row: the days (two lines at most), then the place and price */
 .results small.row-when { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 /* Days and hours on their own lines */

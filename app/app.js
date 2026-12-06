@@ -80,7 +80,10 @@
     ? `<img class="${cls} photo${e.photo.whole ? " whole" : ""}" src="${esc(e.photo.card)}" alt="${esc(`${e.title} 행사 이미지`)}" width="${e.photo.whole && e.photo.w ? e.photo.w : 720}" height="${e.photo.whole && e.photo.h ? e.photo.h : 900}">`
     : `<img class="${cls} drawn" src="${esc(e.cover.src)}" alt="${esc(e.cover.alt)}" width="1152" height="912">`;
   const thumb = e => e.photo
-    ? `<img class="thumb${e.photo.whole ? " whole" : ""}" src="${esc(e.photo.thumb)}" alt="" width="${e.photo.whole && e.photo.tw ? e.photo.tw : 76}" height="${e.photo.whole && e.photo.th ? e.photo.th : 76}" loading="lazy">`
+    ? e.photo.whole
+      // A whole photo keeps its own proportions inside a fixed slot, so rows stay aligned and no band shows.
+      ? `<span class="thumb-slot"><img class="thumb whole" src="${esc(e.photo.thumb)}" alt="" width="${e.photo.tw || 76}" height="${e.photo.th || 76}" loading="lazy"></span>`
+      : `<img class="thumb" src="${esc(e.photo.thumb)}" alt="" width="76" height="76" loading="lazy">`
     : `<img class="thumb drawn" src="${esc(e.cover.src)}" alt="" width="76" height="76" loading="lazy">`;
   const titleOf = e => e.displayTitle || e.title;
   const wholeFrame = e => (e.photo && e.photo.whole && e.photo.w ? " whole-frame" : "");
