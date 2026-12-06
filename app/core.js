@@ -1,0 +1,314 @@
+// Shared rules for the browser and the Node tests: labels, search, application state,
+// the finite briefing and the saved list. Pure functions over the published snapshot.
+// Every choice here is a written rule. Nothing calls a model.
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === "object" && module.exports) module.exports = api;
+  else root.NextbirdCore = api;
+})(typeof self !== "undefined" ? self : this, function () {
+  "use strict";
+  const SCHEMA = "nextbird.snapshot/0.10-mock";
+  const WEEKDAYS = "일월화수목금토";
+  const WHEN = ["all", "today", "weekend", "7d", "30d"];
+  const BRIEF_DAYS = 14;
+  const BRIEF_LIMIT = 5;
+  const cmp = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
+
+  // ---------- dates: snapshot times are KST strings, so date math works on the date part ----------
+  function ymd(value) {
+    const [y, m, d] = String(value).slice(0, 10).split("-").map(Number);
+    return { y, m, d };
+  }
+  function dow(value) {
+    const { y, m, d } = ymd(value);
+    return new Date(Date.UTC(y, m - 1, d)).getUTCDay();
+  }
+  function addDays(value, days) {
+    const { y, m, d } = ymd(value);
+    return new Date(Date.UTC(y, m - 1, d + days)).toISOString().slice(0, 10);
+  }
+  function dayLabel(value, withWeekday = true) {
+    const { m, d } = ymd(value);
+    return `${m}월 ${d}일${withWeekday ? ` (${WEEKDAYS[dow(value)]})` : ""}`;
+  }
+  const clock = value => String(value).slice(11, 16);
+  // First and last day an event occupies (periods such as exhibitions span several days).
+  const firstDay = event => event.start.slice(0, 10);
+  const lastDay = event => event.endDate || (event.end ? event.end.slice(0, 10) : firstDay(event));
+  // A date-only period shows its first and last day (the end year when it differs). It never claims the
+  // event is running on a given day: a period can hold separate sessions. An operating period says so.
+  function whenLabel(event) {
+    const day = dayLabel(event.start);
+    if (!event.timeKnown && event.endDate && event.endDate !== firstDay(event)) {
+      const endYear = event.endDate.slice(0, 4) !== firstDay(event).slice(0, 4) ? `${event.endDate.slice(0, 4)}년 ` : "";
+      return `${event.periodKind === "operating" ? "운영 기간 " : ""}${day} – ${endYear}${dayLabel(event.endDate)}`;
+    }
+    if (!event.timeKnown) return `${day} · 시간 미확인`;
+    const disputed = event.startDisputed ? " · 시각 확인 필요" : "";
+    if (!event.end) return `${day} · ${clock(event.start)}${disputed}`;
+    const sameDay = event.end.slice(0, 10) === event.start.slice(0, 10);
+    return `${day} · ${clock(event.start)}–${sameDay ? "" : `${dayLabel(event.end, false)} `}${clock(event.end)}${disputed}`;
+  }
+  const stampLabel = value => `${String(value).slice(0, 10).replaceAll("-", ".")} ${clock(value)}`;
+  function ageLabel(checkedAt, asOf) {
+    const hours = Math.max(0, Math.floor((Date.parse(asOf) - Date.parse(checkedAt)) / 3600000));
+    return hours < 24 ? `${Math.max(1, hours)}시간 전 확인` : `${Math.floor(hours / 24)}일 전 확인`;
+  }
+
+  // ---------- labels ----------
+  const won = n => `${String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",")}원`;
+  function priceLabel(price) {
+    if (!price || price.kind === "unknown") return "금액 미확인";
+    if (price.kind === "free") return "무료";
+    if (price.amount == null) return price.see === "facts" ? "유료 · 요금은 상세에" : "유료 · 금액 미확인";
+    return won(price.amount);
+  }
+  // Price as shown on a row or tag: a disputed organiser price says so.
+  const priceText = event => priceLabel(event.price) + (event.priceDisputed ? " · 출처마다 다름" : "");
+  // Only a confirmed, undisputed free price counts as free in filters and briefings.
+  const isFree = event => event.price.kind === "free" && !event.priceDisputed;
+  const placeLabel = event => (event.mode === "online" ? "온라인" : event.region || "지역 미확인");
+  const startChanged = event => event.changes.some(change => change.field === "start");
+  function statusLabel(event) {
+    if (event.lifecycle === "cancelled") return "취소";
+    if (event.past) return "지난 행사";
+    if (event.lifecycle === "ended") return "종료";
+    if (event.freshness === "stale") return "확인 필요";
+    const state = event.application.state;
+    if (state === "closed") return "마감";
+    if (state === "open") return startChanged(event) ? "시간 변경" : "접수 중";
+    if (state === "not_required") return "신청 없이 참여";
+    if (state === "see_source") return "주최 측 확인";
+    return "신청 확인 불가";
+  }
+  const isActive = event => event.lifecycle === "scheduled" && !event.past && event.freshness !== "stale" &&
+    (event.application.state === "open" || event.application.state === "not_required");
+  // Can be suggested (briefing): active, or listed by a source that leaves applications to the organiser.
+  const isSuggestible = event => isActive(event) || (event.lifecycle === "scheduled" && !event.past &&
+    event.freshness !== "stale" && event.application.state === "see_source");
+  const topicLabel = (snapshot, id) => (snapshot.topics.find(t => t.id === id) || { label: "그 밖의 행사" }).label;
+
+  // Application section. The first matching state wins; saving is always a separate action.
+  function applicationState(event, demo) {
+    const method = event.application.method;
+    if (event.lifecycle === "cancelled") return { kind: "cancelled", title: "취소된 행사예요", detail: "주최 측이 이 회차를 취소했어요. 신청할 수 없어요." };
+    if (event.past) return { kind: "past", title: "지난 행사예요", detail: "이미 끝난 행사라 신청할 수 없어요." };
+    if (event.lifecycle === "ended") return { kind: "past", title: "종료된 행사예요", detail: "출처에 행사가 끝났다고 나와 있어요. 신청할 수 없어요." };
+    if (event.application.state === "closed") return { kind: "closed", title: "신청 마감", detail: "출처에 신청이 마감됐다고 나와 있어요." };
+    if (event.freshness === "stale") return { kind: "unknown", title: "신청 확인 불가", detail: "마지막 확인이 오래돼서 지금 신청할 수 있는지 장담할 수 없어요." };
+    if (event.application.state === "not_required") return { kind: "no-application", title: "신청 없이 참여", detail: "출처에 따로 신청하지 않아도 된다고 나와 있어요." };
+    if (event.application.state === "see_source") return { kind: "see-source", title: "신청·예매는 주최 측에서 확인해요", detail: "이 출처는 신청 가능 여부를 알려주지 않아요. 아래 링크에서 확인해 주세요." };
+    if (event.application.state !== "open") return { kind: "unknown", title: "신청 확인 불가", detail: "출처에서 지금 신청할 수 있는지 확인하지 못했어요." };
+    if (demo) return { kind: "example", title: "신청 경로 예시", method, detail: "가상 행사라 실제 신청 링크가 없어요." };
+    if (event.application.url && event.application.verified) return { kind: "official", title: "공식 신청", method, url: event.application.url, detail: "주최 측 신청 페이지로 이동해요." };
+    return { kind: "unknown", title: "신청 확인 불가", detail: "확인된 공식 신청 주소가 없어요." };
+  }
+
+  const APPLICATION_WORDS = { open: "접수 중", closed: "마감", not_required: "신청 없이 참여", unknown: "미확인" };
+  function changeSummary(change) {
+    const time = v => (v ? `${dayLabel(v, false)} ${clock(v)}` : "미확인");
+    switch (change.field) {
+      case "start": {
+        const sameDay = change.from && change.to && change.from.slice(0, 10) === change.to.slice(0, 10);
+        return `시작 시각 변경 · ${sameDay ? clock(change.from) : time(change.from)} → ${sameDay ? clock(change.to) : time(change.to)}`;
+      }
+      case "end": return `끝나는 시각 변경 · ${change.from ? clock(change.from) : "미확인"} → ${change.to ? clock(change.to) : "미확인"}`;
+      case "venue": return `장소 변경 · ${change.from || "미확인"} → ${change.to || "미확인"}`;
+      case "price": return `참가비 변경 · ${priceLabel(change.from)} → ${priceLabel(change.to)}`;
+      case "lifecycle": return change.to === "cancelled" ? "행사 취소" : "진행 상태 변경";
+      case "application": return `신청 상태 변경 · ${APPLICATION_WORDS[change.from] || "미확인"} → ${APPLICATION_WORDS[change.to] || "미확인"}`;
+      default: return "내용 변경";
+    }
+  }
+
+  // ---------- search ----------
+  function parseCriteria(query) {
+    const params = new URLSearchParams(query || "");
+    const list = value => [...new Set(String(value || "").split(",").map(s => s.trim()).filter(Boolean))];
+    const date = params.get("date") || "";
+    return {
+      q: (params.get("q") || "").slice(0, 100),
+      when: WHEN.includes(params.get("when")) ? params.get("when") : "all",
+      date: /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : "",
+      where: list(params.get("where")),
+      topic: list(params.get("topic")),
+      free: params.get("fee") === "free",
+      open: params.get("open") === "1",
+      past: params.get("past") === "1"
+    };
+  }
+  // Fixed key order and defaults left out, so equal conditions always give the same address.
+  function serializeCriteria(c) {
+    const params = new URLSearchParams();
+    if (c.q) params.set("q", c.q);
+    if (c.date) params.set("date", c.date);
+    else if (c.when && c.when !== "all") params.set("when", c.when);
+    if (c.where && c.where.length) params.set("where", c.where.join(","));
+    if (c.topic && c.topic.length) params.set("topic", c.topic.join(","));
+    if (c.free) params.set("fee", "free");
+    if (c.open) params.set("open", "1");
+    if (c.past) params.set("past", "1");
+    return params.toString();
+  }
+  function cleanCriteria(c, snapshot) {
+    const places = new Set(["온라인", ...snapshot.regions]);
+    const topics = new Set(snapshot.topics.map(t => t.id));
+    return { ...c, where: c.where.filter(p => places.has(p)), topic: c.topic.filter(t => topics.has(t)) };
+  }
+  const conditionCount = c => (c.date || c.when !== "all" ? 1 : 0) + c.where.length + c.topic.length + (c.free ? 1 : 0) + (c.open ? 1 : 0) + (c.past ? 1 : 0);
+  function dateRange(c, today) {
+    if (c.date) return [c.date, c.date];
+    switch (c.when) {
+      case "today": return [today, today];
+      case "weekend": {
+        const day = dow(today);
+        if (day === 6) return [today, addDays(today, 1)];
+        if (day === 0) return [today, today];
+        const saturday = addDays(today, 6 - day);
+        return [saturday, addDays(saturday, 1)];
+      }
+      case "7d": return [today, addDays(today, 6)];
+      case "30d": return [today, addDays(today, 29)];
+      default: return null;
+    }
+  }
+  function search(snapshot, criteria) {
+    const c = cleanCriteria(criteria, snapshot);
+    const words = c.q.normalize("NFC").toLowerCase().split(/\s+/).filter(Boolean);
+    const range = dateRange(c, snapshot.today);
+    let unknownPriceExcluded = 0;
+    const rank = e => (e.past ? 2 : e.lifecycle !== "scheduled" ? 1 : 0);
+    const items = snapshot.events.filter(e => {
+      if (e.past && !c.past) return false;
+      if (range && (lastDay(e) < range[0] || firstDay(e) > range[1])) return false;
+      if (c.where.length && !c.where.includes(placeLabel(e))) return false;
+      if (c.topic.length && !c.topic.includes(e.topic)) return false;
+      if (c.open && !isActive(e)) return false;
+      if (words.length) {
+        const text = [e.title, topicLabel(snapshot, e.topic), placeLabel(e), e.venue, e.host, priceText(e), statusLabel(e)]
+          .join(" ").normalize("NFC").toLowerCase();
+        if (!words.every(word => text.includes(word))) return false;
+      }
+      if (c.free && !isFree(e)) {
+        if (e.price.kind === "unknown" || e.price.amount == null || e.priceDisputed) unknownPriceExcluded++;
+        return false;
+      }
+      return true;
+    }).sort((a, b) => rank(a) - rank(b) || cmp(a.start, b.start) || cmp(a.id, b.id));
+    return { criteria: c, items, unknownPriceExcluded };
+  }
+
+  // ---------- interests and the finite briefing ----------
+  function cleanPrefs(prefs, snapshot) {
+    const p = prefs || {};
+    const topics = new Set(snapshot.topics.map(t => t.id));
+    const regions = new Set(snapshot.regions);
+    const list = (value, valid, max) => [...new Set(Array.isArray(value) ? value : [])].filter(v => valid.has(v)).slice(0, max);
+    return {
+      topics: list(p.topics, topics, 3),
+      regions: list(p.regions, regions, 2),
+      online: p.online === true,
+      time: p.time === "weeknight" || p.time === "weekend" ? p.time : "",
+      freeOnly: p.freeOnly === true
+    };
+  }
+  const hasPrefs = p => p.topics.length > 0 || p.regions.length > 0 || p.online;
+  /**
+   * Up to five upcoming events that match every chosen setting. Never padded with
+   * non-matches. Order: start time, then editorial picks, then id. At most one
+   * session per series and two per source.
+   */
+  function brief(snapshot, prefsIn) {
+    const p = cleanPrefs(prefsIn, snapshot);
+    const until = addDays(snapshot.today, BRIEF_DAYS - 1);
+    if (!hasPrefs(p)) return { prefs: p, ready: false, items: [], matched: 0, until };
+    // Same order as the rule-based edition: events starting from today first (nearest start), then events
+    // whose period has already begun (nearest end); on the same day a confirmed open application first.
+    const started = e => firstDay(e) < snapshot.today;
+    const dayKey = e => (started(e) ? lastDay(e) : firstDay(e));
+    const picks = new Set(snapshot.edition.picks);
+    const editableSources = new Set(snapshot.sources.filter(s => s.editable).map(s => s.id));
+    const matches = snapshot.events.filter(e => {
+      if (!isSuggestible(e) || e.startDisputed) return false;
+      // Rights not yet reviewed for derived use (변경 금지 등): searchable, but not recommended.
+      if (!editableSources.has(e.anchorSource)) return false;
+      const day = firstDay(e) < snapshot.today ? snapshot.today : firstDay(e);
+      if (lastDay(e) < snapshot.today || firstDay(e) > until) return false;
+      if (p.topics.length && !p.topics.includes(e.topic)) return false;
+      if ((p.regions.length || p.online) && !((e.mode === "online" && p.online) || (e.mode === "offline" && p.regions.includes(e.region)))) return false;
+      const weekday = dow(day);
+      if (p.time === "weeknight" && (!e.timeKnown || weekday === 0 || weekday === 6 || Number(e.start.slice(11, 13)) < 18)) return false;
+      if (p.time === "weekend" && !touchesWeekend(day, lastDay(e) < until ? lastDay(e) : until)) return false;
+      if (p.freeOnly && !isFree(e)) return false;
+      return true;
+    }).sort((a, b) => Number(started(a)) - Number(started(b)) || cmp(dayKey(a), dayKey(b)) ||
+      Number(b.application.state === "open") - Number(a.application.state === "open") ||
+      cmp(a.start, b.start) || Number(picks.has(b.id)) - Number(picks.has(a.id)) || cmp(a.id, b.id));
+    const items = [];
+    const series = new Set();
+    const perSource = new Map();
+    for (const e of matches) {
+      if (items.length >= BRIEF_LIMIT) break;
+      if (series.has(e.series) || (perSource.get(e.anchorSource) || 0) >= 2) continue;
+      series.add(e.series);
+      perSource.set(e.anchorSource, (perSource.get(e.anchorSource) || 0) + 1);
+      const reasons = [];
+      if (p.topics.length) reasons.push(`관심사 ‘${topicLabel(snapshot, e.topic)}’`);
+      if (p.regions.length || p.online) reasons.push(e.mode === "online" ? "온라인" : `지역 ‘${e.region}’`);
+      if (p.time) reasons.push(p.time === "weeknight" ? "평일 저녁" : "주말");
+      if (p.freeOnly) reasons.push("무료");
+      if (picks.has(e.id)) reasons.push(snapshot.editionKind === "rules" ? "오늘의 초대장" : "옆집참새 편집");
+      items.push({ event: e, reasons });
+    }
+    return { prefs: p, ready: true, items, matched: matches.length, until };
+  }
+
+  // How a rule-based edition was chosen, in the words the app and the landing page both show.
+  function editionRuleText(snapshot) {
+    return `앞으로 ${snapshot.editionWindowDays}일 안에 시작하는 행사 중 분야마다 하나씩, 시작일이 가까운 순으로 골랐어요. ` +
+      "자리가 남으면 이미 기간이 시작된 행사 중 끝나는 날이 가까운 것으로 채워요. 같은 날이면 접수 중으로 확인된 행사를 앞에 놓아요. 편집자가 쓴 글은 없어요.";
+  }
+  function touchesWeekend(from, to) {
+    for (let d = from, i = 0; d <= to && i < 7; d = addDays(d, 1), i++) if (dow(d) === 0 || dow(d) === 6) return true;
+    return false;
+  }
+
+  // ---------- saved list ----------
+  function resolveId(snapshot, id) {
+    let current = id;
+    for (let i = 0; i < 8 && snapshot.aliases && snapshot.aliases[current]; i++) current = snapshot.aliases[current];
+    return current;
+  }
+  function savedView(snapshot, entries) {
+    const byId = new Map(snapshot.events.map(e => [e.id, e]));
+    const tombstones = new Map(snapshot.tombstones.map(t => [t.id, t]));
+    const upcoming = [], past = [], gone = [], seen = new Set();
+    for (const entry of entries) {
+      const id = resolveId(snapshot, entry.id);
+      if (seen.has(id)) continue;
+      seen.add(id);
+      const event = byId.get(id);
+      if (!event) {
+        gone.push({ id: entry.id, reason: tombstones.has(id) ? tombstones.get(id).reason : "missing" });
+        continue;
+      }
+      const savedMs = Date.parse(entry.savedAt);
+      const changesAfterSave = Number.isNaN(savedMs) ? [] : event.changes.filter(change => Date.parse(change.at) > savedMs);
+      (event.past ? past : upcoming).push({ event, savedAt: entry.savedAt, changesAfterSave });
+    }
+    upcoming.sort((a, b) => cmp(a.event.start, b.event.start));
+    past.sort((a, b) => cmp(b.event.start, a.event.start));
+    return { upcoming, past, gone };
+  }
+
+  function validateSnapshot(s) {
+    return !!s && s.schema === SCHEMA && typeof s.today === "string" && Array.isArray(s.events) &&
+      !!s.edition && Array.isArray(s.edition.picks) && Array.isArray(s.topics) && Array.isArray(s.regions) && Array.isArray(s.tombstones);
+  }
+
+  return {
+    SCHEMA, BRIEF_DAYS, BRIEF_LIMIT, dow, addDays, dayLabel, whenLabel, editionRuleText, stampLabel, ageLabel, priceLabel, priceText, isFree, placeLabel,
+    statusLabel, isActive, isSuggestible, firstDay, lastDay, topicLabel, applicationState, changeSummary, parseCriteria, serializeCriteria, cleanCriteria,
+    conditionCount, dateRange, search, cleanPrefs, hasPrefs, brief, resolveId, savedView, validateSnapshot
+  };
+});
