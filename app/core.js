@@ -85,7 +85,10 @@
     const state = event.application.state;
     // How to take part, when the build worked it out (real data): the reader sees the route, not a guess.
     const join = event.join;
-    if (join && join.kind !== "official") return { ticket: "예매", form: "사전 신청", apply: "사전 신청", "walk-in": "자유 참여" }[join.kind] || "사전 신청";
+    // An editor's walk-in route says what the source says (for example free viewing), not "no application at all".
+    if (join && join.kind === "walk-in" && join.curated) return event.price && event.price.kind === "free" ? "무료 관람" : "현장 참여";
+    if (join && join.kind === "ticket" && event.price && event.price.kind === "free") return "사전 예약";
+    if (join && join.kind !== "official") return { ticket: "예매", form: "사전 신청", apply: "사전 신청", "walk-in": "자유 참여", "on-site": "현장 접수" }[join.kind] || "사전 신청";
     if (join && state !== "open" && state !== "closed" && state !== "not_required") return "접수 예정";
     if (state === "closed") return "마감";
     if (state === "open") return startChanged(event) ? "시간 변경" : "접수 중";

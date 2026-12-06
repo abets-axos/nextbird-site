@@ -4,12 +4,12 @@ window.NEXTBIRD_SNAPSHOT = {
  "demo": false,
  "editionKind": "rules",
  "editionWindowDays": 14,
- "collectedAt": "2026-12-06T19:25:14+09:00",
- "asOf": "2026-12-06T20:30:18+09:00",
+ "collectedAt": "2026-12-06T22:08:54+09:00",
+ "asOf": "2026-12-06T22:08:57+09:00",
  "today": "2026-12-06",
  "tz": "Asia/Seoul",
  "staleAfterDays": 7,
- "inputsHash": "5f6ac29cdc19f30b",
+ "inputsHash": "7e3799410b4848ea",
  "sources": [
   {
    "id": "seoul-culture",
@@ -34,6 +34,22 @@ window.NEXTBIRD_SNAPSHOT = {
    "editable": true,
    "attribution": "Dev-Event(brave-people, GitHub)의 개발자 행사 목록에서 제목·일시·분류·주최·링크만 가져옴",
    "licenseUrl": "https://github.com/brave-people/Dev-Event"
+  },
+  {
+   "id": "kto-festival",
+   "name": "한국관광공사 행사·축제 정보",
+   "tier": "public",
+   "editable": true,
+   "attribution": "한국관광공사, 국문 관광정보 서비스(공공데이터포털), 이용허락범위 제한 없음. 사진은 공공누리 제3유형(출처표시·변경금지)",
+   "licenseUrl": "https://www.data.go.kr/data/15101578/openapi.do"
+  },
+  {
+   "id": "kcisa-culture",
+   "name": "한국문화정보원 문화정보",
+   "tier": "public",
+   "editable": true,
+   "attribution": "한국문화정보원, 한눈에보는문화정보(공공데이터포털), 이용허락범위 제한 없음",
+   "licenseUrl": "https://www.data.go.kr/data/15138937/openapi.do"
   }
  ],
  "topics": [
@@ -110,6 +126,7 @@ window.NEXTBIRD_SNAPSHOT = {
  "edition": {
   "date": "2026-12-06",
   "picks": [
+   "ev-8590922311",
    "ev-1f2b2a8290",
    "ev-1306abe1f6",
    "ev-ad6faca150",
@@ -161,7 +178,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=SVC_IMG_FILE_215147",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S181203132442183927",
    "relatedUrl": null,
@@ -277,6 +295,138 @@ window.NEXTBIRD_SNAPSHOT = {
    }
   },
   {
+   "id": "ev-322427df15",
+   "title": "페인터즈",
+   "kicker": null,
+   "displayTitle": "페인터즈",
+   "topic": "festival",
+   "start": "2022-11-01T00:00:00+09:00",
+   "end": null,
+   "endDate": "2026-12-31",
+   "timeKnown": false,
+   "timeNote": "14:00 / 17:00 / 20:00※ 공연 스케줄은 기획사 사정에 의해 변경 가능성 있음",
+   "join": {
+    "kind": "ticket",
+    "label": "페인터즈 공식 예매",
+    "url": "https://ticket.thepainters.co.kr/channels/L2NoYW5uZWxzLzIwMDc3/E00003/events/BKET232O95JE9YVRULE0-ULW98",
+    "login": null,
+    "curated": true
+   },
+   "curated": {
+    "at": "2026-12-06T21:48:08+09:00",
+    "exclude": false,
+    "fields": [
+     "join"
+    ]
+   },
+   "geo": {
+    "lat": 37.56817,
+    "lng": 126.96998
+   },
+   "mode": "offline",
+   "region": "서울 중구",
+   "venue": "페인터즈 광화문 전용관",
+   "host": "㈜펜타토닉",
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-06T22:08:47+09:00",
+   "price": {
+    "kind": "paid",
+    "amount": null,
+    "see": "facts"
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "see_source",
+    "method": null,
+    "url": null,
+    "verified": false
+   },
+   "sessions": [],
+   "alsoListed": [],
+   "image": {
+    "url": "https://tong.visitkorea.or.kr/cms/resource/01/4060301_image2_1.png",
+    "sourceId": "kto-festival",
+    "mode": "whole"
+   },
+   "sourceUrl": null,
+   "relatedUrl": "https://www.thepainters.co.kr/",
+   "facts": [
+    [
+     "대상",
+     "전 연령"
+    ],
+    [
+     "요금",
+     "- VIP석 70,000원- R석 60,000원- S석 50,000원"
+    ],
+    [
+     "문의",
+     "02-766-7848"
+    ],
+    [
+     "소요 시간",
+     "75분"
+    ]
+   ],
+   "periodKind": null,
+   "alsoOnline": false,
+   "program": null,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-06T22:08:47+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "5054b4204307",
+   "anchorSource": "kto-festival",
+   "editorial": false,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "text": "[행사소개] 페인터즈는 관객과 소통하는 주요 매개가 춤과 연기, 미술이라는 점에서 독창성을 가지고 있다. 여기에 새로운 영상 기법인 프로젝션 맵핑까지 더해져 관객에게 다채로운 시각 경험을 선사한다. 무대에서 선보이는 주요 장면으로는 빛으로 조각하는 라이트 카빙, 4개의 화판에 담아내는 액션페인팅, 반전의 묘미가 돋보이는 더스트 드로잉, 놀라운 속도로 그려나가는 스피드 드로잉,물 위에 그려지는 마블링, 빛으로 담아내는 야광드로잉 등이 있다.\n[행사내용] - 주요 프로그램 : 라이브 드로잉 / K-POP 퍼포먼스 / 미디어 아트 융합 작품 공연 등\n- 주요 프로그램 : 라이브 드로잉 / K-POP 퍼포먼스 / 미디어 아트 융합 작품 공연 등",
+    "sourceName": "한국관광공사 행사·축제 정보"
+   },
+   "cover": {
+    "src": "assets/covers/festival.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "kto-festival",
+     "sourceName": "한국관광공사 행사·축제 정보",
+     "tier": "public",
+     "key": "kto-festival/t3481597",
+     "capturedAt": "2026-12-06T22:08:47+09:00",
+     "title": "페인터즈",
+     "start": null,
+     "date": "2022-11-01",
+     "priceText": "유료",
+     "statusText": "주최측확인",
+     "anchor": true
+    },
+    {
+     "sourceId": "kto-festival",
+     "sourceName": "한국관광공사 행사·축제 정보",
+     "tier": "public",
+     "key": "kto-festival/t3481597",
+     "capturedAt": "2026-12-06T21:17:19+09:00",
+     "title": "페인터즈",
+     "start": null,
+     "date": "2022-11-01",
+     "priceText": "유료",
+     "statusText": "주최측확인",
+     "anchor": false
+    }
+   ],
+   "photo": {
+    "card": "media/967ff49f1a3226a76a94-0d005993d7-v1-w-card.jpg",
+    "thumb": "media/967ff49f1a3226a76a94-0d005993d7-v1-w-thumb.jpg",
+    "tone": "#3d4147",
+    "credit": "한국관광공사 행사·축제 정보",
+    "whole": true
+   }
+  },
+  {
    "id": "ev-6696a10600",
    "title": "중랑구디지털상담소",
    "kicker": null,
@@ -320,7 +470,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1711429007319DU8XEY27QDP78LVDMX8L6761Z",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230816103447664444",
    "relatedUrl": null,
@@ -471,7 +622,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1717742238665RFKPCSL37HD2PGISFH7R9QTBT",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S240607152152531185",
    "relatedUrl": null,
@@ -646,7 +798,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1717740460082DQZ2I7HIZ8LIOIUSZU1VP0RO7",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S240607145943269835",
    "relatedUrl": null,
@@ -821,7 +974,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1717739761181BC7P6ULR2ZSUU3849W9623RZI",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S240607144250707220",
    "relatedUrl": null,
@@ -996,7 +1150,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1749451160807JS5I3OOZP83E8UCOX5TKL739G",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S231020172159310591",
    "relatedUrl": null,
@@ -1147,7 +1302,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1763013087863RCZZJQVXVTB6MTA36YBNIGD17",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251113145022939566",
    "relatedUrl": null,
@@ -1322,7 +1478,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17665508565752SNE49UAG0NEKTVPGYS6DLMNR",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251224131709674675",
    "relatedUrl": null,
@@ -1481,7 +1638,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17358865818994MEYOZSH1430C228XINGT5D5G",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S250103153915708411",
    "relatedUrl": null,
@@ -1589,6 +1747,138 @@ window.NEXTBIRD_SNAPSHOT = {
    }
   },
   {
+   "id": "ev-70862c4cc5",
+   "title": "DDP 건축투어",
+   "kicker": null,
+   "displayTitle": "DDP 건축투어",
+   "topic": "festival",
+   "start": "2026-01-01T00:00:00+09:00",
+   "end": null,
+   "endDate": "2026-12-31",
+   "timeKnown": false,
+   "timeNote": "- 1회차: 10:30(한국어)- 2회차: 14:30(영어)- 3회차: 16:00(한국어)※ 루프탑투어 운영기간 중 2회 운영하므로 자세한 시…",
+   "join": {
+    "kind": "on-site",
+    "label": "현장 접수(잔여석, 투어 시작 10분 전부터)",
+    "url": null,
+    "login": null,
+    "curated": true
+   },
+   "curated": {
+    "at": "2026-12-06T21:53:18+09:00",
+    "exclude": false,
+    "fields": [
+     "join"
+    ]
+   },
+   "geo": {
+    "lat": 37.56605,
+    "lng": 127.00955
+   },
+   "mode": "offline",
+   "region": "서울 중구",
+   "venue": "동대문디자인플라자(DDP)",
+   "host": "서울특별시",
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-06T22:08:39+09:00",
+   "price": {
+    "kind": "paid",
+    "amount": null,
+    "see": "facts"
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "see_source",
+    "method": null,
+    "url": null,
+    "verified": false
+   },
+   "sessions": [],
+   "alsoListed": [],
+   "image": {
+    "url": "https://tong.visitkorea.or.kr/cms/resource/09/4046009_image2_1.png",
+    "sourceId": "kto-festival",
+    "mode": "whole"
+   },
+   "sourceUrl": null,
+   "relatedUrl": "https://ddp.or.kr/",
+   "facts": [
+    [
+     "대상",
+     "만 13세(중학생) 이상 ※ 13세 미만의 경우 보호자 동행 필수"
+    ],
+    [
+     "요금",
+     "- 일반 10,000원- 국가유공자 / 군인 / 장애인 / 청소년 단체 8,000원- 어린이 5,000원"
+    ],
+    [
+     "문의",
+     "02-2153-0310, 0311 (12:00~13:00 점심시간)"
+    ],
+    [
+     "소요 시간",
+     "60분"
+    ]
+   ],
+   "periodKind": null,
+   "alsoOnline": false,
+   "program": null,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-06T22:08:39+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "f23c7a41c292",
+   "anchorSource": "kto-festival",
+   "editorial": false,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "text": "[행사소개] 동대문디자인플라자(DDP)에서 꿈꾸고(Dream), 만들고(Design), 누리는(Play) 공간을 중심으로 ‘DDP 건축투어’를 진행한다. 자하 하디드가 설계한 건축물을 중심으로 DDP가 자리한 동대문 일대의 역사와 의미를 해설사와 함께 살펴보는 프로그램이다.\n운영 일정은 화요일부터 일요일까지 상시 운영되며, 매주 월요일과 신정, 설, 추석 당일에는 휴무이다. 운영 시간은 1회차 10:30(한국어), 2회차 13:30(영어), 3회차 15:30(한국어)이다. 투어 장소는 DDP 뮤지엄 1층 투어데스크이며, 소요 시간은 약 60분이다. 참여 대상은 만 13세(중학생) 이상으로, 13세 미만의 경우 보호자 동행이 필수이다.\n참여 방법은 온라인 예약과 현장 접수가 가능하다. 온라인 예약은 DDP 홈페이지(https://ddp.or.kr/?menuno=797)를 통해 진행하며, 현장 접수는 잔여석에 한해 투어 시작 10분 전부터 가능하다.\n[행사내용] ▼ DDP 건축투어 동선 구성(정규 코스 60분 기준)\n1. 투어데스크: ddp 부지의 역사와 건축가 자하 하디드에 대해 소개한다.\n2. 어울림광장: 유구전시장을 포함한 역사적 배경 설명, 공중에 떠 있는 독특한 건축 구조와 스페이스 프레임 구조에 대해 설명한다.\n3. 팔거리: 동대문과 주변 지역 연결 및 공간의 활용도를 설명한다.\n4. 이간수문: 조선시대 청계천의 수문 복원에 대해 설명한다.\n5. 한양도성/조명탑: 성벽의 역사와 역할 설명, 동대문운동장의 역사적 조명탑과 기념관을 설명한다.\n6. 외장패널: DDP 외관의 알루미늄 패널과 제작 과정을 설명한다.\n7. 잔디언덕: 다육식물과 친환경적 요소를 설명한다.\n8. 디자인랩: 어린이 공간 디자인 놀이터와 내부 구조를 설명한다.\n9. 조형계단: 나선형 조형 계단의 디자인과 기술을 설명한다.\n10. 디자인둘레길: 둘레길의 구조와 활용을 설명한다.\n11. 미래로: 과거와 현재를 연결하는 다리임을 설명한다.\n12. 투어데스크 : 투어 종료 및 안내한다.\n[참가 안내]\n- 투어는 지정된 회차에만 운영되며, 투어 중 합류는 불가능함 사전 취소 없이 불참 시 차후 예약에 제한이 있으며 투어 시작 시 리시버와 헤드폰을 지급 및 영어 투어는 외국인 또는 외국인을 동반하는 내국인에 한해 신청 가능함\n▼ DDP 건축투어 동선 구성(정규 코스 60분 기준)\n…",
+    "sourceName": "한국관광공사 행사·축제 정보"
+   },
+   "cover": {
+    "src": "assets/covers/festival.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "kto-festival",
+     "sourceName": "한국관광공사 행사·축제 정보",
+     "tier": "public",
+     "key": "kto-festival/t3473295",
+     "capturedAt": "2026-12-06T22:08:39+09:00",
+     "title": "DDP 건축투어",
+     "start": null,
+     "date": "2026-01-01",
+     "priceText": "유료",
+     "statusText": "주최측확인",
+     "anchor": true
+    },
+    {
+     "sourceId": "kto-festival",
+     "sourceName": "한국관광공사 행사·축제 정보",
+     "tier": "public",
+     "key": "kto-festival/t3473295",
+     "capturedAt": "2026-12-06T21:17:14+09:00",
+     "title": "DDP 건축투어",
+     "start": null,
+     "date": "2026-01-01",
+     "priceText": "유료",
+     "statusText": "주최측확인",
+     "anchor": false
+    }
+   ],
+   "photo": {
+    "card": "media/cfdd53303943e6b67cbb-5665c391c8-v1-w-card.jpg",
+    "thumb": "media/cfdd53303943e6b67cbb-5665c391c8-v1-w-thumb.jpg",
+    "tone": "#2e5255",
+    "credit": "한국관광공사 행사·축제 정보",
+    "whole": true
+   }
+  },
+  {
    "id": "ev-624f5f1977",
    "title": "성북구보건소 심폐소생술 교육 (80분)",
    "kicker": null,
@@ -1632,7 +1922,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1739186224931JMLQB1YUHZ7YYWQVFRS75DSDE",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S240704111150040674",
    "relatedUrl": null,
@@ -1791,7 +2082,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1722841614570VYVUJZ2LATGVID56XS7MMMHCK",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S240805160654612059",
    "relatedUrl": null,
@@ -1942,7 +2234,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1767859271354VX2QSG8DOQ1VMNUXTGIHR4S85",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S250605185735074262",
    "relatedUrl": null,
@@ -2085,7 +2378,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17725974417807UGP2D3JWAU9P073QQ36AU2PJ",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260304130746999535",
    "relatedUrl": null,
@@ -2247,7 +2541,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=dabb8b336d274f21be1328303901fd47\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=157017\u0026menuNo=200008",
    "relatedUrl": "https://www.sfac.or.kr/asa/edu/view.do?eduMstSeq=36695",
@@ -2381,7 +2676,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1776906369545I15ZQ71C6BEOPNI1NXQBV9RXH",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260423100150413637",
    "relatedUrl": null,
@@ -2540,7 +2836,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=415b27406ee0410a96615f543202602b\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=158165\u0026menuNo=200008",
    "relatedUrl": "https://booking.naver.com/booking/12/bizes/1669303",
@@ -2671,7 +2968,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17539382837331OBNLKXT4UQNJKY99GNBARXE8",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S250731140445129467",
    "relatedUrl": null,
@@ -2829,7 +3127,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=736866d212704b19a1e505035abbedaa\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159340\u0026menuNo=200011",
    "relatedUrl": "https://botanicpark.seoul.go.kr/front/lookaround/exhibit_view31.do",
@@ -2956,7 +3255,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1787189269220RXZUL21L2U3UEIW1V7CJNPRFU",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260424135839671424",
    "relatedUrl": null,
@@ -3131,7 +3431,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1788940638549ZS0B1L8MVF0YA9A0BHAEWCV4B",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260909165201790436",
    "relatedUrl": null,
@@ -3262,7 +3563,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1790519302096BGDW8KU7W3Z7U4YTTNUD6XUI6",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260927232104670812",
    "relatedUrl": null,
@@ -3417,7 +3719,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1790138853913JMTV99KV28MB21MEAQUX6PMCN",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260923134546425679",
    "relatedUrl": null,
@@ -3580,7 +3883,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1791266789712ENYPAHO3IWAQF72PXM31DWK7W",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261006150514811238",
    "relatedUrl": null,
@@ -3739,7 +4043,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=179126637748178P5IQ3RKUOEOPQGZBTFGEAHX",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261006145836706561",
    "relatedUrl": null,
@@ -3898,7 +4203,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17912574358122BZYAS34QUKCQSZUKJ7I6YMHO",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261006122838747024",
    "relatedUrl": null,
@@ -4057,7 +4363,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=179125821197762W5M96EJGJVTPY5ZKDEAF7M6",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261006124056718083",
    "relatedUrl": null,
@@ -4216,7 +4523,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1791265595523MTXXGTU9ZWQZ1HBLJ9W8YVJEA",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261006142933644972",
    "relatedUrl": null,
@@ -4375,7 +4683,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1791261778787O3GITGCPJFJVGDJEBUV72U7HQ",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261006132933468792",
    "relatedUrl": null,
@@ -4534,7 +4843,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1791856229790KAY6W6I3T8IURBWMSYF5HTFM5",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261013104809822247",
    "relatedUrl": null,
@@ -4693,7 +5003,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1792317653455KTSNQZWNEMB4AEJVFCW92DGRS",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261018190055002887",
    "relatedUrl": null,
@@ -4847,7 +5158,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17928057587731MUV2SV7M2R55HZMKXGT7KFSE",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261024103358770720",
    "relatedUrl": null,
@@ -5012,7 +5324,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794204017924XL1VTGBJDCZQ2SCDW148F8FSI",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261109150022261315",
    "relatedUrl": null,
@@ -5173,7 +5486,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794038101405HVADW5WQEXGSUPR1RVH4IASK4",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261107164740322241",
    "relatedUrl": null,
@@ -5347,7 +5661,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=1061776594f6466e8b7fbf68fc5b379a\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160216\u0026menuNo=200013",
    "relatedUrl": "https://www.seoulfilmcenter.com/evnt/view.do?evntSn=2611090001\u0026key=2508270012\u0026pageIndex=1\u0026sw=\u0026sc_sttsCd=\u0026sc_wDateS=\u0026sc_wDateE=",
@@ -5474,7 +5789,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794381463860TMHEBWB2SN8X6RW58V9SLLKBD",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261109140548424901",
    "relatedUrl": null,
@@ -5649,7 +5965,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=a31e7658d4524478a7af619e917d2ac5\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160146\u0026menuNo=200011",
    "relatedUrl": "https://booking.naver.com/booking/12/bizes/695630",
@@ -5776,7 +6093,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795004159957I9CEARW95ULIT5RG5LGIFE0SD",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261117161357239439",
    "relatedUrl": null,
@@ -5923,7 +6241,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17950532977619KEGNVDPNBT4PAPC6RNSKLNGJ",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261119105409235644",
    "relatedUrl": null,
@@ -6074,7 +6393,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794708433552IGM6TC1F1JGX21R9V5XNOTOIR",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261115102750586463",
    "relatedUrl": null,
@@ -6233,7 +6553,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794987953295MZMJ7LY1WWGMKMG3KFK64CWJT",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261118164457493480",
    "relatedUrl": null,
@@ -6364,7 +6685,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795136629972I6QWJZDWLVB03OMXFTNXZUAQ1",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261120100310146977",
    "relatedUrl": null,
@@ -6495,7 +6817,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794709546848J24QN0NGX5TJZHXJP4V2GK019",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261115111016522816",
    "relatedUrl": null,
@@ -6646,7 +6969,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795137412506EM412Z9LZAOGJ9LZ6TKFW2BPT",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261119144937518348",
    "relatedUrl": null,
@@ -6796,7 +7120,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1782433357667ZVE2SZRW6CVBA0H2TPMT8N1YV",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260123134318852685",
    "relatedUrl": null,
@@ -6951,7 +7276,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795399924853LANSI6OAL4GVWJYUEALNS9MV4",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261123110137974224",
    "relatedUrl": null,
@@ -7120,7 +7446,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795505949145Z9AJA9PU6M08G71MRAVHDD5JH",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261124162329934640",
    "relatedUrl": null,
@@ -7275,7 +7602,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795406569384YATMNQRMMN868H7L1YSQGCT65",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261123130101786768",
    "relatedUrl": null,
@@ -7442,7 +7770,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795751905020WT4OEU5CWBMA2MRIBE9XDZVV4",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261123130846634529",
    "relatedUrl": null,
@@ -7589,7 +7918,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795492473674RKIU3OMA2XPTM0HHVG3Q2TATT",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261124093150069119",
    "relatedUrl": null,
@@ -7771,7 +8101,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17955907807900I9NKF87WMHJQZQ7FPQCZKM5Q",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261125161046843794",
    "relatedUrl": null,
@@ -7914,7 +8245,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17957415553945BZN3528EB9REF1AYOLSJY4ZW",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261127094256947273",
    "relatedUrl": null,
@@ -8060,7 +8392,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795849463172OBL0VN7U4DBQZ91I32YWTLWN4",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261128155611574187",
    "relatedUrl": null,
@@ -8223,7 +8556,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17960012843964TG31XCOHUD5ELXLMYC1BMHRQ",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261130092938380491",
    "relatedUrl": null,
@@ -8354,7 +8688,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796013357798VUN63Y4B7PUDX1NH73JYKWMAV",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261130132830877566",
    "relatedUrl": null,
@@ -8517,7 +8852,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17960032317547DGEAYEOBFUVCDCWELVPZHMDC",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261130103557661809",
    "relatedUrl": null,
@@ -8680,7 +9016,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796101519002HVVKEKDS533S2VQNTX1JSDT5R",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261201140519973949",
    "relatedUrl": null,
@@ -8842,7 +9179,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=bbbb8bdc08be4674818c864340efa4c8\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160314\u0026menuNo=200008",
    "relatedUrl": "https://www.ntck.or.kr/ko/performance/info/257339",
@@ -8969,7 +9307,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796081658565146YO1HHRS4B86S9N52W21G6M",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261201083234223229",
    "relatedUrl": null,
@@ -9122,7 +9461,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796199987540C0R49WN6HUSH70719C5SWAZB1",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202172208369894",
    "relatedUrl": null,
@@ -9277,7 +9617,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17944707159056MJ8R9IZ33IVZBC87WAG283HN",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261112170357812142",
    "relatedUrl": null,
@@ -9432,7 +9773,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17961981152938D9OTM5YAYX5ZQNDBRHRXUOB4",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202162825205313",
    "relatedUrl": null,
@@ -9595,7 +9937,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17961795565935EGPXEYIB3P1RUU3OSILMB4SH",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202114339016280",
    "relatedUrl": null,
@@ -9746,7 +10089,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796173682524064YMKVSZ1D0RQDHTNS74U1IV",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202100543025752",
    "relatedUrl": null,
@@ -9899,7 +10243,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17961952013756PKK7GPFQYUTT6H19927B73SY",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202105621398056",
    "relatedUrl": null,
@@ -10050,7 +10395,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796198390864N4JWHEX3FJNBTZ14SJ2OY6L5R",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202164028665770",
    "relatedUrl": null,
@@ -10220,7 +10566,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=671b02959ea34b3fbc13b87f6ef94cf3\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160227\u0026menuNo=200008",
    "relatedUrl": "https://nol.yanolja.com/ticket/products/26016328",
@@ -10357,7 +10704,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796198164170Z28OIKFP109AE00ZV0EZKTKCG",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202164754173542",
    "relatedUrl": null,
@@ -10524,7 +10872,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796365789760JR4ZNHEY2T17OFNQ4QV1Y7L8H",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261204152733550681",
    "relatedUrl": null,
@@ -10655,7 +11004,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796383699828SS0ZCZGDNWVI7UOI1C9WQ2M34",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261203203335152759",
    "relatedUrl": null,
@@ -10839,7 +11189,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796366340573QYHEUXKSEMFGNLSTOQFGNN59L",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261204153616182584",
    "relatedUrl": null,
@@ -10976,7 +11327,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796364098696A3CDYHWZCSQRNEV2GFJYQFHHP",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261204141827888125",
    "relatedUrl": null,
@@ -11141,7 +11493,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17963698729985DI54CP50ASGPPIKSER7OGD44",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261204162936277102",
    "relatedUrl": null,
@@ -11317,7 +11670,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796365257047ZMC6MWKCHE1HFEX09UJOBR0TZ",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261204151741064792",
    "relatedUrl": null,
@@ -11455,7 +11809,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=179617554795307F591JFM2LGU9EFFBZ1P69MH",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202103650534650",
    "relatedUrl": null,
@@ -11614,7 +11969,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796431313403S3WWWPUA4N3QTKJ8F6J9YL078",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261205094007570681",
    "relatedUrl": null,
@@ -11745,7 +12101,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17964477991360VQMO1EHHZ9051N3PD2NYKK9Z",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261205141428349058",
    "relatedUrl": null,
@@ -11876,7 +12233,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796428413885PUS81HSCU8Y2QVP01GGLEH3OI",
-    "sourceId": "seoul-education"
+    "sourceId": "seoul-education",
+    "mode": "crop"
    },
    "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261204154455153068",
    "relatedUrl": null,
@@ -12014,7 +12372,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=ffd9d9d096b746d1a47e0176bc62dabb\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160369\u0026menuNo=200008",
    "relatedUrl": "https://museum.yongsan.go.kr/edus/view?id=920",
@@ -12092,6 +12451,129 @@ window.NEXTBIRD_SNAPSHOT = {
    ]
   },
   {
+   "id": "ev-8590922311",
+   "title": "서울한국춤페스티벌",
+   "kicker": null,
+   "displayTitle": "서울한국춤페스티벌",
+   "topic": "festival",
+   "start": "2026-12-07T00:00:00+09:00",
+   "end": null,
+   "endDate": "2026-12-08",
+   "timeKnown": false,
+   "timeNote": "11:00~20:30",
+   "join": {
+    "kind": "ticket",
+    "label": "공연 사전예약(네이버 예약)",
+    "url": "https://m.place.naver.com/place/1987027341/ticket?entry=ple",
+    "login": null,
+    "curated": true
+   },
+   "curated": {
+    "at": "2026-12-06T21:53:18+09:00",
+    "exclude": false,
+    "fields": [
+     "join"
+    ]
+   },
+   "geo": {
+    "lat": 37.55954,
+    "lng": 126.99474
+   },
+   "mode": "offline",
+   "region": "서울 중구",
+   "venue": "서울남산국악당, 남산골한옥마을 천우각 일대",
+   "host": "서울특별시 문화본부 문화예술과",
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-06T22:08:18+09:00",
+   "price": {
+    "kind": "free",
+    "amount": 0
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "see_source",
+    "method": null,
+    "url": null,
+    "verified": false
+   },
+   "sessions": [],
+   "alsoListed": [],
+   "image": {
+    "url": "https://tong.visitkorea.or.kr/cms/resource/40/4178040_image2_1.JPG",
+    "sourceId": "kto-festival",
+    "mode": "whole"
+   },
+   "sourceUrl": null,
+   "relatedUrl": "https://www.moveseoul.kr/",
+   "facts": [
+    [
+     "요금",
+     "무료"
+    ],
+    [
+     "문의",
+     "1800-4746"
+    ]
+   ],
+   "periodKind": null,
+   "alsoOnline": false,
+   "program": null,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-06T22:08:18+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "dc894c6b068b",
+   "anchorSource": "kto-festival",
+   "editorial": true,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "text": "[행사소개] 2026 서울 한국춤 페스티벌은 전통에서 컨템포러리까지 한국춤의 흐름을 시민과 함께 즐기는 서울형 한국춤 축제로, 12월 7일부터 8일까지 서울남산국악당과 천우각 일대에서 개최된다.방문객들은 공연·전시·체험·원데이클래스 등의 프로그램을 통해 한국춤의 어제와 오늘, 그리고 내일을 한자리에서 만날 수 있다. 중견 무용수들의 깊이 있는 무대로 전통춤의 계보를 잇는 개막공연 〈잇는 춤〉, 새내기 춤꾼부터 동시대 창작무대까지 만나는 〈다음 춤〉, 시민의 참여로 완성하는 〈함께 춤〉, 신무용 100년의 발자취를 전시와 도슨트\u0026공연으로 조명하는 〈보는 춤〉 네 개의 프로그램으로 구성된다. 다채로운 프로그램들을 통해 방문객은 보고 배우고 직접 따라 추며 한국춤의 흥과 아름다움을 가까이에서 경험할 수 있다.\n[행사내용] 1. 잇는 춤(개막공연)\n- ‘잇는 춤’은 중견 무용수들의 깊이 있는 춤사위를 통해 전통춤에 깃든 정신과 풍류, 한국춤의 다채로운 멋과 예술적 가치를 조명하는 무대이다.\n2. 다음 춤(창작공연)\n- 다음 춤은 대학 무용 전공자들의 전통춤 공연 〈춤·새〉와 전통의 선 위에 오늘의 감각과 창의적인 해석을 더한 창작공연 〈춤·씬〉으로 진행된다.\n3. 함께 춤(시민참여프로그램)\n- 함께 춤에서는 기본무, 부채춤, 탈춤 등 한국 전통춤의 다양한 춤사위를 직접 배워보는 원데이 클래스 〈시민 춤방〉과, 한국춤 동호인들의 무대 전통 부채·전통 머리 장식·미니 국악기 만들기, 무용 소품 체험 등 한국춤의 문화를 체험하는 상설체험이 운영된다.\n4. 보는 춤(전시·도슨트\u0026공연)\n- 보는 춤은 신무용 1세대부터 2세대까지의 흐름을 사진·영상·문헌으로 소개하는 아카이브 전시와, 해설과 함께 신무용 작품 실연을 감상하는 도슨트\u0026공연 프로그램으로 구성된다.\n5. 부대행사(먹거리·플리마켓)\n- 부대행사로는 옛 추억을 떠올리게 하는 간식을 맛볼 수 있는 레트로 먹거리와, 전통공예품과 수공예 소품을 전시·판매하는 플리마켓이 운영된다.\n1. 잇는 춤(개막공연)\n- ‘잇는 춤’은 중견 무용수들의 깊이 있는 춤사위를 통해 전통춤에 깃든 정신과 풍류, 한국춤의 다채로운 멋과 예술적 가치를 조명하는 무대이다.\n2. 다음 춤(창작공연)\n- 다음 춤은 대학 무용 전공자들의 전통춤 공연 〈춤·새〉와 전통의 선 위에 오늘의 감각과 창의적인 해석을 더한 창작공연 〈춤·씬〉으로 진행된다.\n3. 함께 춤(시민참여프로그램)\n…",
+    "sourceName": "한국관광공사 행사·축제 정보"
+   },
+   "cover": {
+    "src": "assets/covers/festival.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "kto-festival",
+     "sourceName": "한국관광공사 행사·축제 정보",
+     "tier": "public",
+     "key": "kto-festival/t4178037",
+     "capturedAt": "2026-12-06T22:08:18+09:00",
+     "title": "서울한국춤페스티벌",
+     "start": null,
+     "date": "2026-12-07",
+     "priceText": "무료",
+     "statusText": "주최측확인",
+     "anchor": true
+    },
+    {
+     "sourceId": "kto-festival",
+     "sourceName": "한국관광공사 행사·축제 정보",
+     "tier": "public",
+     "key": "kto-festival/t4178037",
+     "capturedAt": "2026-12-06T21:17:00+09:00",
+     "title": "서울한국춤페스티벌",
+     "start": null,
+     "date": "2026-12-07",
+     "priceText": "무료",
+     "statusText": "주최측확인",
+     "anchor": false
+    }
+   ],
+   "photo": {
+    "card": "media/13f244a4341ed01dacc2-ceb4ff4c3e-v1-w-card.jpg",
+    "thumb": "media/13f244a4341ed01dacc2-ceb4ff4c3e-v1-w-thumb.jpg",
+    "tone": "#323141",
+    "credit": "한국관광공사 행사·축제 정보",
+    "whole": true
+   }
+  },
+  {
    "id": "ev-1f2b2a8290",
    "title": "강은실 바이올린독주회",
    "kicker": null,
@@ -12135,7 +12617,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=e4994518ed884a51bdde1dc7074a7ed3\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160291\u0026menuNo=200008",
    "relatedUrl": "https://nol.yanolja.com/ticket/products/26016929",
@@ -12266,7 +12749,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=645b4f4ab8f94a448250f1a5981f0ad7\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160287\u0026menuNo=200008",
    "relatedUrl": "https://booking.naver.com/booking/12/bizes/1767016?startDateTime=2026-12-10T00%3A00%3A00%2B09%3A00",
@@ -12302,6 +12786,19 @@ window.NEXTBIRD_SNAPSHOT = {
     "alt": ""
    },
    "provenance": [
+    {
+     "sourceId": "kcisa-culture",
+     "sourceName": "한국문화정보원 문화정보",
+     "tier": "public",
+     "key": "kcisa-culture/k409101",
+     "capturedAt": "2026-12-06T21:20:26+09:00",
+     "title": "2026 이민하 피리 독주회",
+     "start": null,
+     "date": "2026-12-10",
+     "priceText": "",
+     "statusText": "주최측확인",
+     "anchor": false
+    },
     {
      "sourceId": "seoul-culture",
      "sourceName": "서울시 문화행사 정보",
@@ -12401,7 +12898,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=715ecb56bcd44d808eb0067705837fe0\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160330\u0026menuNo=200011",
    "relatedUrl": "https://lib.seoul.go.kr/lecture/applyDetail/7641",
@@ -12535,7 +13033,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=1bb8ff0e6661438984618b8ce73aa6b7\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160393\u0026menuNo=200008",
    "relatedUrl": "https://nol.yanolja.com/ticket/products/26016471",
@@ -12623,6 +13122,252 @@ window.NEXTBIRD_SNAPSHOT = {
    }
   },
   {
+   "id": "ev-b5b8b40a66",
+   "title": "서울라이트 광화문",
+   "kicker": null,
+   "displayTitle": "서울라이트 광화문",
+   "topic": "festival",
+   "start": "2026-12-11T00:00:00+09:00",
+   "end": null,
+   "endDate": "2027-01-10",
+   "timeKnown": false,
+   "timeNote": "18:00 ~ 23:00",
+   "join": {
+    "kind": "walk-in",
+    "label": "모든 프로그램 무료 관람",
+    "url": null,
+    "login": null,
+    "curated": true
+   },
+   "curated": {
+    "at": "2026-12-06T21:48:08+09:00",
+    "exclude": false,
+    "fields": [
+     "join"
+    ]
+   },
+   "geo": {
+    "lat": 37.57162,
+    "lng": 126.97679
+   },
+   "mode": "offline",
+   "region": "서울 종로",
+   "venue": "광화문광장 일대",
+   "host": "서울특별시",
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-06T22:08:13+09:00",
+   "price": {
+    "kind": "free",
+    "amount": 0
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "see_source",
+    "method": null,
+    "url": null,
+    "verified": false
+   },
+   "sessions": [],
+   "alsoListed": [],
+   "image": {
+    "url": "https://tong.visitkorea.or.kr/cms/resource/13/4184213_image2_1.jpg",
+    "sourceId": "kto-festival",
+    "mode": "whole"
+   },
+   "sourceUrl": null,
+   "relatedUrl": "https://seoullightgwanghwamun.com/",
+   "facts": [
+    [
+     "요금",
+     "무료"
+    ],
+    [
+     "문의",
+     "02-2133-1936"
+    ]
+   ],
+   "periodKind": null,
+   "alsoOnline": false,
+   "program": null,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-06T22:08:13+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "2c21fac4ec2a",
+   "anchorSource": "kto-festival",
+   "editorial": false,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "text": "[행사소개] 서울라이트 광화문은 서울특별시가 광화문광장 일대에서 개최하는 겨울 미디어아트 축제로, 2026년 5회째를 맞는다. 올해 주제는 '윤슬 : 시간의 수면(Yunseul : Shimmer of Time)'이다. 윤슬은 햇빛이나 달빛에 비치어 반짝이는 잔물결을 뜻하는 순우리말이며, 축제는 광화문과 서울에 쌓인 과거·현재·미래와 상상의 시간이 하나의 수면 위에서 반짝이며 섞이는 모습을 빛으로 표현한다. 광화문 미디어파사드에서는 시그니처 작품과 국내 작가 4인의 작품, 몬테네그로 출신 미디어 아티스트 필립 로카(Filip Roca)의 스페셜 작품, 총 6개 작품이 상영되며, 광화문 좌우 궁장과 월대에는 미디어파사드와 연동되는 연출 조명이 더해진다. 세종대왕 동상 북측부터 광화문까지 이어지는 광장에는 게이트, 빛의 터널, 바닥 라이팅, 포토존으로 구성된 빛 조형물 4점이 설치되며, 빛의 발원, 물길, 여울, 구름으로 이루어지며 환상적인 빛 경험을 즐길 수 있다. 이 밖에 세종문화회관 외벽 미디어파사드 시민 공모전 '모두의 도전', 해치마당 미디어월 참여형 인터렉티브 게임 프로그램 '모두의 소원', 광화문과 함께하는 2027 신년 카운트다운이 진행된다. 광화문 미디어파사드는 2027년 1월 3일까지, 광화문광장 빛 조형물은 2027년 1월 10일까지 운영되며, 모든 프로그램은 무료로 관람할 수 있다.\n[행사내용] 1. 광화문 미디어파사드\n- 〈빛의 교대〉(포바이포), 〈마주치는 시간〉(로와정), 〈하늘-땅-사람〉(홍승혜), 〈데이터 궤적〉(장진승), 〈임계의 낙원〉(람한), 〈INCIDENCE〉(필립 로카)\n2. 광화문광장 빛 조형물\n- 빛의 발원, 빛의 물길, 빛의 여울, 빛의 구름\n3. 시민참여 프로그램\n- 모두의 도전(세종문화회관 외벽 미디어파사드), 모두의 소원(해치마당 미디어월)\n4. 2027 광화문 신년 카운트다운\n- 2026. 12. 31. 22:45 ~ 2027. 1. 1. 00:30 (1시간 45분)\n1. 광화문 미디어파사드\n- 〈빛의 교대〉(포바이포), 〈마주치는 시간〉(로와정), 〈하늘-땅-사람〉(홍승혜), 〈데이터 궤적〉(장진승), 〈임계의 낙원〉(람한), 〈INCIDENCE〉(필립 로카)\n2. 광화문광장 빛 조형물\n- 빛의 발원, 빛의 물길, 빛의 여울, 빛의 구름\n3. 시민참여 프로그램\n- 모두의 도전(세종문화회관 외벽 미디어파사드), 모두의 소원(해치마당 미디어월)\n…",
+    "sourceName": "한국관광공사 행사·축제 정보"
+   },
+   "cover": {
+    "src": "assets/covers/festival.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "kto-festival",
+     "sourceName": "한국관광공사 행사·축제 정보",
+     "tier": "public",
+     "key": "kto-festival/t3073454",
+     "capturedAt": "2026-12-06T22:08:13+09:00",
+     "title": "서울라이트 광화문",
+     "start": null,
+     "date": "2026-12-11",
+     "priceText": "무료",
+     "statusText": "주최측확인",
+     "anchor": true
+    },
+    {
+     "sourceId": "kto-festival",
+     "sourceName": "한국관광공사 행사·축제 정보",
+     "tier": "public",
+     "key": "kto-festival/t3073454",
+     "capturedAt": "2026-12-06T21:16:56+09:00",
+     "title": "서울라이트 광화문",
+     "start": null,
+     "date": "2026-12-11",
+     "priceText": "무료",
+     "statusText": "주최측확인",
+     "anchor": false
+    }
+   ],
+   "photo": {
+    "card": "media/c1377213c5fcdb4c2d2d-a0ee979bb8-v1-w-card.jpg",
+    "thumb": "media/c1377213c5fcdb4c2d2d-a0ee979bb8-v1-w-thumb.jpg",
+    "tone": "#2f2932",
+    "credit": "한국관광공사 행사·축제 정보",
+    "whole": true
+   }
+  },
+  {
+   "id": "ev-fe33a3694e",
+   "title": "청계천의 빛",
+   "kicker": null,
+   "displayTitle": "청계천의 빛",
+   "topic": "festival",
+   "start": "2026-12-11T00:00:00+09:00",
+   "end": null,
+   "endDate": "2026-12-31",
+   "timeKnown": false,
+   "timeNote": "18:00~22:00",
+   "join": {
+    "kind": "walk-in",
+    "label": "누구나 무료 관람",
+    "url": null,
+    "login": null,
+    "curated": true
+   },
+   "curated": {
+    "at": "2026-12-06T21:48:08+09:00",
+    "exclude": false,
+    "fields": [
+     "join"
+    ]
+   },
+   "geo": {
+    "lat": 37.56908,
+    "lng": 126.9776
+   },
+   "mode": "offline",
+   "region": "서울 중구",
+   "venue": "서울특별시 중구 청계천 청계광장 일대",
+   "host": "경향신문사",
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-06T22:08:28+09:00",
+   "price": {
+    "kind": "free",
+    "amount": 0
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "see_source",
+    "method": null,
+    "url": null,
+    "verified": false
+   },
+   "sessions": [],
+   "alsoListed": [],
+   "image": {
+    "url": "https://tong.visitkorea.or.kr/cms/resource/70/4152170_image2_1.jpg",
+    "sourceId": "kto-festival",
+    "mode": "whole"
+   },
+   "sourceUrl": null,
+   "relatedUrl": null,
+   "facts": [
+    [
+     "요금",
+     "무료"
+    ],
+    [
+     "문의",
+     "02-904-1159"
+    ]
+   ],
+   "periodKind": null,
+   "alsoOnline": false,
+   "program": null,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-06T22:08:28+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "cd0fb2d33dd0",
+   "anchorSource": "kto-festival",
+   "editorial": false,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "text": "[행사소개] 2015년 서울의 겨울밤을 처음 밝힌 '청계천의 빛'이 열두 번째 겨울을 맞아 12월 11일부터 31일까지 21일간 서울 청계광장에서 펼쳐진다. 올해는 '내일을 밝히는 꿈(Light Up Tomorrow)'을 주제로, 시민들의 꿈과 희망을 빛으로 이야기하는 스토리텔링형 축제로 새롭게 선보인다. 매년 많은 사랑을 받아온 이색 트리와 포토존, 꿈빛기차(꼬마기차) 탑승 체험에 더해, 올해는 발달장애 어린이 작가들이 그린 꿈 그림과 시민들이 보내온 꿈 메시지를 담은 영상을 대형 전광판으로 상영한다. 축제는 매일 오후 6시부터 10시까지 청계광장을 밝히며, 누구나 무료로 관람할 수 있다.\n[행사내용] - 첫번째 빛 The First Glow : 점등식 26. 12. 12\n- 꿈빛 광장 Dreamlight Square : 대형 트리 및 LED 조형물, 포토존 전시\n- 꿈빛 기차 Dreamlight Train : 꼬마기차 탑승체험 프로그램\n- 빛나는 나의 꿈 Shining Dreams : 시민들의 꿈과 소망이 담긴 메시지 상영\n- 꿈을 그리는 캔버스 Dream Canvas : 발달장애 어린이 작가들의 '꿈' 과 '빛'을 주제로 한 미술작품 상영\n- 첫번째 빛 The First Glow : 점등식 26. 12. 12\n- 꿈빛 광장 Dreamlight Square : 대형 트리 및 LED 조형물, 포토존 전시\n- 꿈빛 기차 Dreamlight Train : 꼬마기차 탑승체험 프로그램\n- 빛나는 나의 꿈 Shining Dreams : 시민들의 꿈과 소망이 담긴 메시지 상영\n- 꿈을 그리는 캔버스 Dream Canvas : 발달장애 어린이 작가들의 '꿈' 과 '빛'을 주제로 한 미술작품 상영",
+    "sourceName": "한국관광공사 행사·축제 정보"
+   },
+   "cover": {
+    "src": "assets/covers/festival.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "kto-festival",
+     "sourceName": "한국관광공사 행사·축제 정보",
+     "tier": "public",
+     "key": "kto-festival/t2785797",
+     "capturedAt": "2026-12-06T22:08:28+09:00",
+     "title": "청계천의 빛",
+     "start": null,
+     "date": "2026-12-11",
+     "priceText": "무료",
+     "statusText": "주최측확인",
+     "anchor": true
+    },
+    {
+     "sourceId": "kto-festival",
+     "sourceName": "한국관광공사 행사·축제 정보",
+     "tier": "public",
+     "key": "kto-festival/t2785797",
+     "capturedAt": "2026-12-06T21:17:06+09:00",
+     "title": "청계천의 빛",
+     "start": null,
+     "date": "2026-12-11",
+     "priceText": "무료",
+     "statusText": "주최측확인",
+     "anchor": false
+    }
+   ],
+   "photo": {
+    "card": "media/1e5974c38a1264570713-bbaf23aacb-v1-w-card.jpg",
+    "thumb": "media/1e5974c38a1264570713-bbaf23aacb-v1-w-thumb.jpg",
+    "tone": "#322a2e",
+    "credit": "한국관광공사 행사·축제 정보",
+    "whole": true
+   }
+  },
+  {
    "id": "ev-2f26797c2c",
    "title": "카로스 타악기 앙상블 109회 정기연주회 [크리스마스 이야기]",
    "kicker": null,
@@ -12667,7 +13412,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=fcf38cf9d95548f086059aff7ec8b058\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160203\u0026menuNo=200008",
    "relatedUrl": "https://nol.yanolja.com/ticket/products/26015553",
@@ -12805,7 +13551,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=abc8b8b50c194c53825af3312c13efa4\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160388\u0026menuNo=200008",
    "relatedUrl": "https://booking.naver.com/booking/12/bizes/1761941",
@@ -12936,7 +13683,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=ac0ceb1190214c51aecffa95f1c42f69\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160424\u0026menuNo=200008",
    "relatedUrl": "https://booking.naver.com/booking/12/bizes/1785037",
@@ -13070,7 +13818,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=724733d0632645aa9d254bc9f539b4af\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160241\u0026menuNo=200008",
    "relatedUrl": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37779\u0026menuNo=1200007",
@@ -13208,7 +13957,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=b3a4567e88bf41158455f606db4d9f58\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160350\u0026menuNo=200008",
    "relatedUrl": "https://nol.yanolja.com/ticket/products/26016544",
@@ -13339,7 +14089,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=ce49df97de6046638e869d291fc34168\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160224\u0026menuNo=200008",
    "relatedUrl": "https://ticket.yes24.com/Perf/61138",
@@ -13474,7 +14225,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=61644780b439412a9e47ebf4dac8d452\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160419\u0026menuNo=200008",
    "relatedUrl": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37726\u0026menuNo=200320#none",
@@ -13606,7 +14358,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=90a8f805c54847ef9d5e88f6eeeefc2e\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160195\u0026menuNo=200008",
    "relatedUrl": "https://nol.yanolja.com/ticket/products/26016385",
@@ -13738,7 +14491,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=c3b1cd1b03ca43d4b6110e4e130f3338\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160304\u0026menuNo=200008",
    "relatedUrl": "https://www.ticketlink.co.kr/product/66419",
@@ -13878,7 +14632,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=240d3af5e0784667b2f880ce619fa34b\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160340\u0026menuNo=200008",
    "relatedUrl": "https://www.sdfac.or.kr/kor/sdfac/performance/plan_view.do?p_idx=1701",
@@ -14017,7 +14772,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=9781faed8c93410ea4a8f3ce40467fec\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160364\u0026menuNo=200011",
    "relatedUrl": "https://lib.seoul.go.kr/lecture/applyDetail/7642",
@@ -14144,7 +14900,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=62e8dc4b20c54aee8de5e79ca7684907\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160429\u0026menuNo=200008",
    "relatedUrl": "https://booking.naver.com/booking/5/bizes/1757782/items/8287101",
@@ -14278,7 +15035,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=4e8ee42ee3794743909752142536763f\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160240\u0026menuNo=200008",
    "relatedUrl": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37781\u0026menuNo=1200007",
@@ -14318,6 +15076,19 @@ window.NEXTBIRD_SNAPSHOT = {
     "alt": ""
    },
    "provenance": [
+    {
+     "sourceId": "kcisa-culture",
+     "sourceName": "한국문화정보원 문화정보",
+     "tier": "public",
+     "key": "kcisa-culture/k408773",
+     "capturedAt": "2026-12-06T21:21:23+09:00",
+     "title": "[꿈의숲아트센터] 2026 꿈의숲 시즌콘서트 : Winter Blossom_신인류",
+     "start": null,
+     "date": "2026-12-19",
+     "priceText": "유료",
+     "statusText": "주최측확인",
+     "anchor": false
+    },
     {
      "sourceId": "seoul-culture",
      "sourceName": "서울시 문화행사 정보",
@@ -14410,7 +15181,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=4458fc8328b74881bb85181edbc22957\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160305\u0026menuNo=200008",
    "relatedUrl": "https://nol.yanolja.com/ticket/products/26016679",
@@ -14450,6 +15222,19 @@ window.NEXTBIRD_SNAPSHOT = {
     "alt": ""
    },
    "provenance": [
+    {
+     "sourceId": "kcisa-culture",
+     "sourceName": "한국문화정보원 문화정보",
+     "tier": "public",
+     "key": "kcisa-culture/k409134",
+     "capturedAt": "2026-12-06T21:21:33+09:00",
+     "title": "〈첩첩산맥 : 소리의 지형도〉",
+     "start": null,
+     "date": "2026-12-22",
+     "priceText": "",
+     "statusText": "주최측확인",
+     "anchor": false
+    },
     {
      "sourceId": "seoul-culture",
      "sourceName": "서울시 문화행사 정보",
@@ -14542,7 +15327,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=ae89ba10b5c64459b3e2fe3942048f84\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=158691\u0026menuNo=200008",
    "relatedUrl": "https://tickets.interpark.com/goods/26010060",
@@ -14582,6 +15368,19 @@ window.NEXTBIRD_SNAPSHOT = {
     "alt": ""
    },
    "provenance": [
+    {
+     "sourceId": "kcisa-culture",
+     "sourceName": "한국문화정보원 문화정보",
+     "tier": "public",
+     "key": "kcisa-culture/k389079",
+     "capturedAt": "2026-12-06T21:21:35+09:00",
+     "title": "[서울] 2026 카즈미 타테이시 트리오 내한공연-지브리, 재즈를 만나다",
+     "start": null,
+     "date": "2026-12-22",
+     "priceText": "유료",
+     "statusText": "주최측확인",
+     "anchor": false
+    },
     {
      "sourceId": "seoul-culture",
      "sourceName": "서울시 문화행사 정보",
@@ -14674,7 +15473,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=401a984b98ff4af8a57122219ee0d591\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=158770\u0026menuNo=200008",
    "relatedUrl": "https://tickets.interpark.com/goods/26010350",
@@ -14714,6 +15514,19 @@ window.NEXTBIRD_SNAPSHOT = {
     "alt": ""
    },
    "provenance": [
+    {
+     "sourceId": "kcisa-culture",
+     "sourceName": "한국문화정보원 문화정보",
+     "tier": "public",
+     "key": "kcisa-culture/k389966",
+     "capturedAt": "2026-12-06T21:21:41+09:00",
+     "title": "[서울] 2026 카즈미 타테이시 트리오 내한공연-크리스마스, 재즈를 만나다",
+     "start": null,
+     "date": "2026-12-24",
+     "priceText": "유료",
+     "statusText": "주최측확인",
+     "anchor": false
+    },
     {
      "sourceId": "seoul-culture",
      "sourceName": "서울시 문화행사 정보",
@@ -14805,7 +15618,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=ed5b05f91a044208884f4ac2585d3452\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160348\u0026menuNo=200008",
    "relatedUrl": "https://ticket.yes24.com/perf/61332",
@@ -14960,7 +15774,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=82e85949a4e24c15bfc9647f7712c63c\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160306\u0026menuNo=200008",
    "relatedUrl": "https://nol.yanolja.com/ticket/products/26015280",
@@ -15099,7 +15914,8 @@ window.NEXTBIRD_SNAPSHOT = {
    "alsoListed": [],
    "image": {
     "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=ec2dc46c23404497a55e4e7e8f884546\u0026thumb=Y",
-    "sourceId": "seoul-culture"
+    "sourceId": "seoul-culture",
+    "mode": "crop"
    },
    "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160302\u0026menuNo=200008",
    "relatedUrl": "https://whisperoftheheart-filmconcert.com/kr/",
@@ -15263,6 +16079,1730 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-a26043e3d4",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-28bcd4c341",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5320bf1292",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-4aea2c2984",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-79d717efce",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-9da21e73bd",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-2ec7cdb473",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3b1557fb36",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-2dbda2ef06",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-248d1e1a0e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-fdcacdea50",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-420a916f04",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-34a4ca982b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ab205fe40a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-bedc091e5f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5a155d19f1",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-cdea3e381a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-f1e1a8cc6b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-96c7c167c2",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a420de22fa",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a0483f7b81",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-f81ff6efd8",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1a4639330f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5d02411102",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-82663a36c2",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-82fa8a56cf",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-e6847f3060",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ebd39fb2be",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-eb89d888db",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-65bc53782d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3d5115c154",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8b99e330c5",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8d57fd379d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-400fe72755",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-0bb7a643c2",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ea1df96c7c",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d423e00a81",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-73f4c03f7f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5ab2265c45",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-fd89d96a94",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-554f886ab6",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a68d34b952",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-fe482cf158",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-607d20d7c8",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1a2a175d9b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-e8eb680034",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a0e35d4102",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ffc24b55c8",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-05a30c93d0",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b4fd876a81",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-9e97fa81ab",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b1eee15c69",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8f5243acd1",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-253c96b4f5",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-332f21f842",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1df0bb7a7a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c66c24143f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c6c6572c8e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ac50ef87a3",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b523d847dd",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-0cd9bacd54",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-83083b64dd",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-67eb708d5e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-54f7a78a94",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-10dfb72d02",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-9511bb3552",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c3b0c52d24",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3824624230",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-634d1d003d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-7e46e1853a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-499d916718",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5e179f3b77",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-945d0d299b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-84ae66d69f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-fbb829e0a2",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1085f72528",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3f0d33f3d4",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-456909a01c",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-88b48e0e2d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-79b4fccf0a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-418c60c865",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3d5ce25e0a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6459da603e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-89cc373820",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-9612943566",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3372fbe4e9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-2b65ca19c9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-98af3729e2",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-4d5bd8c306",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3ea3bec940",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5d0f96a736",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-e5f77e3ffa",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a65db4bed3",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-7fccae029b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a12f25b942",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-46f4feb614",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a8c2489a6f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6dd3d280e9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-abc5b96287",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ad3b1d0d55",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-510842d4f1",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8053cea439",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c62554331a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-71fe16dba3",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-48d4214045",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-9fd88b7ffe",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-836e7c1cdf",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ba5482f43e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b4ffe8fc1e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-aff93630ca",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-30b1258abd",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-9a77de6efa",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b2562ac3ed",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5466e41918",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-289767e147",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d92bb848f3",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-42725206a4",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ab174cbf12",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-00dff6c973",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-4e12abd575",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-803585d653",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c9b3f759fd",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-111180cb34",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1596acfab5",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-e3f6d84f04",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5b97dfeba6",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-f9e2086078",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1f895bea89",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-08032d11da",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-479d0987e8",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-96343ef43a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-e976d586d0",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-923bff416d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d5e1abb526",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5d98246ba7",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-cc3e947e3f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-36b194f19e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-7941e9fc18",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a2e1b86860",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-eea1c9bd77",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ce706e34bb",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-dfce909a58",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-0a04d5bd0f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3ddafe5d07",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-468b53b8a9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-eba8951658",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-080c4ccbd6",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-0fc5fc05c4",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c536dc0b1d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c49a22456e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-291e0ef028",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-bd6c8291fe",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d4d7407a39",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1669ee0312",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-2cec1b7582",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b152f8a15e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-89a615165f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6304f98422",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-47e4b0f96f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-aebff851a0",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6c4c47bfa2",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-354fe045b3",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-96896bc3a6",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-601636538e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c75b0db640",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-10783f4b35",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-83428bf42b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d528b56193",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a231a9fb67",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ff371366e4",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-521e52ad6a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b6b0198dbc",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b74628cfcd",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-37b96ec53c",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-e814f25928",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-020710f590",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-38a730ba4b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-9ba1ccd362",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c3557a159d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-f7200c3be8",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d3548b654e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-2c1a017930",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d7a5542a4b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8a22f77283",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-444ef5dcd6",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3f9d566743",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6c63509ba4",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-effc27685c",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-7633ed2865",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c6c9bcd3bb",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-392792d9ca",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-0b52ffe5c8",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-f308c8081b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-728ef7f478",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-32aa1289c8",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-22b23c1b1c",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6db9cb811e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-60a59f12a2",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-28fb10335b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a090634ee2",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-12c8674998",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-72bb4d59f8",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-cd0f79efb7",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-7794c74e29",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-7d89643259",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a4f6222033",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-72e3ced19a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a031e73ac7",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-f87b0ac517",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-47e455a278",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ec473b1c04",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-9220370725",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d6df4ff1e7",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-dfe8df8613",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-7d03932ab8",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-fec05095de",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3e0c92b865",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-42e2b51c5f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-15f38c0df6",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8800649362",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-e01d32bcb4",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-fb5cb7bb93",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-07b6f1ccf2",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-14e3ac67af",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-4018bc7f0d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3fbe040207",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-af3e5a8da5",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-92ed10430d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-40607deda9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-0ddb839416",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-df4d081bb5",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ba3f01d757",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c69c0c9b5a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-120e792f12",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6d1cdd904c",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6d83002505",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-2bfce58ff3",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-7f0fdbf569",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8b6bb1945f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5f48e9af82",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-86e09af9f9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ae44a02402",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-75137cdcf9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-94be6e573f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-18d238fd4d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-da9bdfab83",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-69d7e25ffd",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6fd852f4e6",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1b27c75615",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-fbb1feb92c",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-106bde81fb",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1f2feca1b2",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6a5c159298",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c70ffbf28e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3d1e8a768f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-4f2b619af0",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-4f226ab890",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-45720bed77",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3d8c451836",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-cab55eb502",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-e40de669d1",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-79bfff1b36",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-340541731b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-927ca7974e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8e693dbb6a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-eab2a4c359",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-9c5d9d7f55",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3beb0ff224",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-32f481eb73",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b77e9b0af2",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-f6df3a5d3f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-373a848fc8",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ec60a62e77",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8652b2089b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-54151f72f2",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-19974e4bff",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ecfeb5ca92",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-28236d83b9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-fb1223c6fb",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a56d710482",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-44586647a9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-15f8d3f12a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-41d86e4b0a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a48826df93",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-9479c9aa5c",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-47a7cc93a3",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-878aa11dc1",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-fb3e5e74a3",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b04ba58e27",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-9b76344451",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3e1362b7fb",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-4e42127fce",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-dd2572b374",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6f87597e02",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5a3817a09f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-4efb2a3cf9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-7b7c261a6a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-711eade06a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-54c227abf9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d03f2679dd",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a8bc110a82",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-7df58edaf8",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-bc440bf2da",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d7a59731c4",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5097421750",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ffffecfa29",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-47710eb5ec",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d8e7c2cabe",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-362206e0a6",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-0916a0ab96",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-f34c54bb4e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-efc9a645f8",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8642a1e796",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3150809817",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-7417b5f8a6",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3b7857d6b1",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-cd17bd67f5",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a1e1f14d51",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d6556c53e7",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6c97cc9290",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-999e166b7f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-228f23c15d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-2e503dd737",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8cdfb7e0f8",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-e8ec5fdef1",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b649db0ccf",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-9edda08f85",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d41313f283",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-acb15d25eb",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-3c26530894",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-078a8afe93",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ef64b30f02",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6e6cf48cb4",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d8e6a17a02",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-abf83b3f77",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-44de1659e0",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ebbd6a9e3a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b57c2d0f0b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-248653e7ec",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-caf4ebf432",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-47d37424af",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-7ea47e7b91",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-536560e1ca",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c5e25c0b8d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-253e234185",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d6bc4dc192",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-2839df3660",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c25e60cc38",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d6b47ae8c3",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-43a6ce3044",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1299e3789b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6d716a99ad",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-40d05119f4",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c46af41bf9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-307fbd2b60",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-cef35fd6a9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1475dd99cf",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1bdb0b3c78",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-95b52c78da",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-48f2e93735",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-4936972fa0",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8cc44da67d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-41586d8759",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-da94180047",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-19d511bf25",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6e983fd489",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-526c30f52b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-bee99de504",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-658a497e43",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ea0351830e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-03598163f6",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-80e1239932",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-9a0af445ba",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-f9597c8142",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-4080de8623",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-746d5d1d13",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-74eb925e02",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-2c96516571",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-39da8df255",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-bb6b92464e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-883de2699d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-4e1eea0b8d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-fb9a0cb5d5",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-e00087e5ce",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-f3ed7e636f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-4c2521c60c",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c4da8a26f0",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-20430bf667",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-967dc04868",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-dfcb0bf626",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-94a5ac794d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-f3e61de3f9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a81060e6e0",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-dbeae85c1d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c84b9a859d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-96fb7d9582",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b99d6dd1a4",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d052cdb289",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-878a7e1df9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1b0936003f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8b81a98ef3",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8cb92e58ee",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5ddd65a1e2",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-694239dbed",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8ca23741b6",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ef9d8c3837",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-371c1d267f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a1254c26fa",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ca4f65944c",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-aa3c3a13d9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c45b174285",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8eb1d8e2a1",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ab5563f820",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a82246035b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-df4240df55",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-7d1618b629",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-923e5db598",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-901f051fea",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-65dd84cfb6",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c693895e0a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1b892df684",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6c0023cfad",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-f327a37c21",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-bce3dfc135",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-7dc543100d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-51d5912a66",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-f51e5c6178",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1e3a2b9d97",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-fdcc4c05ff",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-de200a9ea7",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-579b3bc6cc",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-81155905cd",
    "reason": "curating"
   },
   {
@@ -15506,10 +18046,6 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
-   "id": "ev-9fd88b7ffe",
-   "reason": "curating"
-  },
-  {
    "id": "ev-db67bbb92e",
    "reason": "curating"
   },
@@ -15527,10 +18063,6 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-a739878b68",
-   "reason": "curating"
-  },
-  {
-   "id": "ev-c62554331a",
    "reason": "curating"
   },
   {
@@ -15562,14 +18094,6 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
-   "id": "ev-e3f6d84f04",
-   "reason": "curating"
-  },
-  {
-   "id": "ev-1596acfab5",
-   "reason": "curating"
-  },
-  {
    "id": "ev-49cef9d58c",
    "reason": "curating"
   },
@@ -15587,10 +18111,6 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-ca5d0d0cb4",
-   "reason": "curating"
-  },
-  {
-   "id": "ev-3fbe040207",
    "reason": "curating"
   },
   {
@@ -15682,10 +18202,6 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
-   "id": "ev-fec05095de",
-   "reason": "curating"
-  },
-  {
    "id": "ev-99dc0acec1",
    "reason": "curating"
   },
@@ -15750,10 +18266,6 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
-   "id": "ev-3e1362b7fb",
-   "reason": "curating"
-  },
-  {
    "id": "ev-eca00a2775",
    "reason": "curating"
   },
@@ -15794,10 +18306,6 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
-   "id": "ev-a48826df93",
-   "reason": "curating"
-  },
-  {
    "id": "ev-f7f255be54",
    "reason": "curating"
   },
@@ -15823,10 +18331,6 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-1cdd992a3e",
-   "reason": "curating"
-  },
-  {
-   "id": "ev-9479c9aa5c",
    "reason": "curating"
   },
   {
@@ -15858,19 +18362,11 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
-   "id": "ev-ffffecfa29",
-   "reason": "curating"
-  },
-  {
    "id": "ev-b197026463",
    "reason": "curating"
   },
   {
    "id": "ev-711d09deb2",
-   "reason": "curating"
-  },
-  {
-   "id": "ev-7df58edaf8",
    "reason": "curating"
   },
   {
@@ -16026,38 +18522,6 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
-   "id": "ev-8cc44da67d",
-   "reason": "curating"
-  },
-  {
-   "id": "ev-307fbd2b60",
-   "reason": "curating"
-  },
-  {
-   "id": "ev-cef35fd6a9",
-   "reason": "curating"
-  },
-  {
-   "id": "ev-41586d8759",
-   "reason": "curating"
-  },
-  {
-   "id": "ev-1475dd99cf",
-   "reason": "curating"
-  },
-  {
-   "id": "ev-1bdb0b3c78",
-   "reason": "curating"
-  },
-  {
-   "id": "ev-19d511bf25",
-   "reason": "curating"
-  },
-  {
-   "id": "ev-95b52c78da",
-   "reason": "curating"
-  },
-  {
    "id": "ev-c4a6313361",
    "reason": "curating"
   },
@@ -16127,10 +18591,6 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-a75def38d8",
-   "reason": "curating"
-  },
-  {
-   "id": "ev-883de2699d",
    "reason": "curating"
   },
   {

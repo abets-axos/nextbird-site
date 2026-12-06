@@ -74,11 +74,12 @@
   const topic = e => C.topicLabel(snapshot, e.topic);
   const coverKey = e => e.cover.src.replace(/^.*\//, "").replace(/\.\w+$/, "");
   // The event's own image (cropped for the app at build time) when there is one; otherwise its drawn cover.
+  // A photo licensed without changes (photo.whole) is shown whole on its tone: never cropped or blurred.
   const poster = (e, cls = "poster") => e.photo
-    ? `<img class="${cls} photo" src="${esc(e.photo.card)}" alt="${esc(`${e.title} 행사 이미지`)}" width="720" height="900">`
+    ? `<img class="${cls} photo${e.photo.whole ? " whole" : ""}" src="${esc(e.photo.card)}" alt="${esc(`${e.title} 행사 이미지`)}" width="720" height="900">`
     : `<img class="${cls} drawn" src="${esc(e.cover.src)}" alt="${esc(e.cover.alt)}" width="1152" height="912">`;
   const thumb = e => e.photo
-    ? `<img class="thumb" src="${esc(e.photo.thumb)}" alt="" width="76" height="76" loading="lazy">`
+    ? `<img class="thumb${e.photo.whole ? " whole" : ""}" src="${esc(e.photo.thumb)}" alt="" width="76" height="76" loading="lazy">`
     : `<img class="thumb drawn" src="${esc(e.cover.src)}" alt="" width="76" height="76" loading="lazy">`;
   const titleOf = e => e.displayTitle || e.title;
   const kicker = e => e.kicker ? `<p class="kicker">${esc(e.kicker)}</p>` : "";
@@ -93,9 +94,11 @@
     if (on) {
       const tone = (e.photo && e.photo.tone) || "#24342b";
       document.documentElement.style.setProperty("--tone", tone);
-      const src = e.photo ? e.photo.card : e.cover.src;
+      // The blurred backdrop uses the photo only when the photo may be changed; otherwise the tone alone.
+      const src = e.photo && !e.photo.whole ? e.photo.card : e.photo ? "" : e.cover.src;
       if (!backdrop && stage) { backdrop = document.createElement("img"); backdrop.alt = ""; stage.append(backdrop); }
-      if (backdrop && backdrop.getAttribute("src") !== src) backdrop.setAttribute("src", src);
+      if (backdrop && src) { if (backdrop.getAttribute("src") !== src) backdrop.setAttribute("src", src); backdrop.hidden = false; }
+      else if (backdrop) { backdrop.removeAttribute("src"); backdrop.hidden = true; }
       if (themeColor) themeColor.content = tone;
     } else if (themeColor) themeColor.content = PAPER;
   }
@@ -296,9 +299,15 @@
         : a.kind === "closed" ? "접수가 마감됐어요." : a.kind === "cancelled" ? "취소된 행사예요." : a.kind === "past" ? "끝난 행사예요."
         : `접수 기간 ${reception || ""}`.trim() + ".";
       if (a.kind === "official") action = go("신청하러 가기");
-    } else if (j.kind === "ticket") { title = `${j.label}에서 예매`; detail = "예매처에서 날짜와 좌석을 고르고 결제해요."; action = go("예매하러 가기"); }
+    } else if (j.kind === "ticket" && e.price && e.price.kind === "free") {
+      // A free event's booking page: what it is for and what is left are on that page, so nothing more is said here.
+      title = j.label; detail = "예약 페이지에서 회차와 남은 자리를 확인해요."; action = go("예약 페이지 열기");
+    } else if (j.kind === "ticket") { title = `${j.label}에서 예매`; detail = "예매처에서 회차와 남은 자리를 확인해요."; action = go("예매하러 가기"); }
     else if (j.kind === "form") { title = `${j.label}로 신청`; detail = "신청서에 이름과 연락처 같은 기본 정보를 적어요."; action = go("신청서 열기"); }
     else if (j.kind === "apply") { title = "주최 측 사전 신청"; detail = "행사 안내에 사전 신청이 필요하다고 적혀 있어요."; action = go("신청 안내 보기"); }
+    else if (j.kind === "on-site") { title = j.label; detail = "행사 안내에 적힌 현장 접수 방법이에요. 조건은 위에 적힌 대로예요."; }
+    // An editor's walk-in route is shown in its own words (the source's condition, such as free viewing).
+    else if (j.curated) { title = j.label; detail = "행사 안내에 적힌 참여 방법이에요."; }
     else { title = "신청 없이 참여"; detail = "행사 안내에 따로 신청하지 않아도 된다고 적혀 있어요. 시간에 맞춰 가면 돼요."; }
     const login = j.login === true ? `<p class="join-login"><span>${j.kind === "official" ? "서울시 통합회원 로그인이 필요하고, 일부 예약은 휴대폰 본인인증도 해요." : `${esc(j.label)} 로그인이 필요해요.`}</span></p>` : "";
     const links = [
@@ -360,7 +369,7 @@
           ${archived ? "" : `<div class="detail-action">${saveButton(e, true)}</div>`}
           ${archived ? closedNotice(e) : joinSection(e)}
           ${provenance(e)}
-          ${e.photo ? `<p class="image-credit">이미지: ${esc(e.photo.credit)} 제공 이미지를 화면 크기에 맞게 잘라 썼어요.</p>` : ""}
+          ${e.photo ? `<p class="image-credit">${e.photo.whole ? `이미지: ${esc(e.photo.credit)} 제공(공공누리 제3유형). 자르거나 바꾸지 않고 크기만 줄였어요.` : `이미지: ${esc(e.photo.credit)} 제공 이미지를 화면 크기에 맞게 잘라 썼어요.`}</p>` : ""}
           <p class="reviewed">마지막 확인 <time datetime="${esc(e.lastCheckedAt)}">${esc(C.stampLabel(e.lastCheckedAt))} (한국시간)</time> · ${esc(C.ageLabel(e.lastCheckedAt, snapshot.asOf))}</p>
         </div>
       </div></article>`;

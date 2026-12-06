@@ -468,3 +468,10 @@ details.source-text[open] summary { margin-bottom: 8px; }
 .closed-link a { display: inline-flex; align-items: center; gap: 6px; text-decoration: underline; text-underline-offset: 3px; }
 .closed-link .icon { width: 14px; height: 14px; }
 .closed-note .secondary { margin-top: 12px; }
+
+/* Photos licensed without changes (KOGL type 3): shown whole on their tone, never cropped. */
+img.photo.whole, img.thumb.whole,
+body.immersive .invite-cover img.poster.whole, .results img.thumb.whole { object-fit: contain; object-position: center; }
+img.photo.whole, body.immersive .invite-cover img.poster.whole { background: var(--tone, #24342b); }
+.feature-image:hover img.poster.whole { transform: none; }
+.thumb.whole { background: rgb(0 0 0 / .06); }

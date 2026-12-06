@@ -150,3 +150,4 @@ h1 { margin-top: 16px; font: 800 clamp(36px, 5vw, 72px)/1.14 var(--serif); lette
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; }
 }
+.cards img.photo.whole { object-fit: contain; background: #e9e6dc; }
