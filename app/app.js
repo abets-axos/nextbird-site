@@ -60,6 +60,9 @@
     : `마지막 수집 ${stamp(snapshot.collectedAt || snapshot.asOf)} · 출처: ${snapshot.sources.map(s => s.name).join(", ")}`;
   const sourceById = new Map(snapshot.sources.map(s => [s.id, s]));
   const events = new Map(snapshot.events.map(e => [e.id, e]));
+  // Closed events (real data): kept as a record on their own page, newest first; never in today, search or briefs.
+  const closedEvents = ((window.NEXTBIRD_CLOSED && window.NEXTBIRD_CLOSED.events) || []).filter(e => e && e.id && e.archive && !events.has(e.id));
+  const closedById = new Map(closedEvents.map(e => [e.id, e]));
   const picks = snapshot.edition.picks.map(id => events.get(id)).filter(Boolean);
   const today = snapshot.today;
 
@@ -148,7 +151,7 @@
         <article class="feature end-card"><div><img src="assets/sparrow.png" alt="" width="70" height="51">
           <h2>오늘 초대장을 모두 봤어요</h2>
           <p>이번 호는 ${picks.length}장이 전부예요. 더 둘러보려면 검색을, 다시 보고 싶은 행사는 보관함을 열어 보세요.</p>
-          <div class="actions"><a class="primary" href="#search">행사 검색${icon("arrow")}</a><a class="secondary" href="#saved">보관함 보기</a><a class="secondary" href="#brief">${briefCount === null ? "내 관심사로 고르기" : `내 브리핑 ${briefCount}건`}</a></div>
+          <div class="actions"><a class="primary" href="#search">행사 검색${icon("arrow")}</a><a class="secondary" href="#saved">보관함 보기</a><a class="secondary" href="#brief">${briefCount === null ? "내 관심사로 고르기" : `내 브리핑 ${briefCount}건`}</a>${closedEvents.length ? `<a class="secondary" href="#closed">마감된 행사 ${closedEvents.length}건</a>` : ""}</div>
         </div></article></section>`;
       return "오늘의 초대장 끝";
     }
@@ -324,7 +327,8 @@
     return `<section class="sessions" aria-labelledby="sessions-title"><h2 id="sessions-title">일정 <small>${e.sessions.length}회</small></h2><ul>${items}</ul></section>`;
   }
   function renderDetail(id) {
-    const e = events.get(C.resolveId(snapshot, id));
+    const e = events.get(C.resolveId(snapshot, id)) || closedById.get(id);
+    const archived = !!(e && e.archive);
     if (!e) {
       const gone = snapshot.tombstones.find(t => t.id === C.resolveId(snapshot, id));
       main.innerHTML = `<section class="collection"><a class="back" href="${esc(returnHash())}" data-return>${icon("back")}돌아가기</a>
@@ -353,8 +357,8 @@
           ${e.note ? `<div class="editor-note"><img src="assets/sparrow.png" width="35" height="28" alt=""><div><h2>참새가 고른 이유</h2><p>${esc(e.note)}</p></div></div>` : ""}
           ${programSection(e)}
           ${about}
-          <div class="detail-action">${saveButton(e, true)}</div>
-          ${joinSection(e)}
+          ${archived ? "" : `<div class="detail-action">${saveButton(e, true)}</div>`}
+          ${archived ? closedNotice(e) : joinSection(e)}
           ${provenance(e)}
           ${e.photo ? `<p class="image-credit">이미지: ${esc(e.photo.credit)} 제공 이미지를 화면 크기에 맞게 잘라 썼어요.</p>` : ""}
           <p class="reviewed">마지막 확인 <time datetime="${esc(e.lastCheckedAt)}">${esc(C.stampLabel(e.lastCheckedAt))} (한국시간)</time> · ${esc(C.ageLabel(e.lastCheckedAt, snapshot.asOf))}</p>
@@ -430,6 +434,7 @@
       <div class="active-chips" id="active-chips"></div>
       <h2 class="list-count" id="result-count" tabindex="-1" aria-live="polite"></h2>
       <p class="excluded" id="excluded"></p>
+      ${closedEvents.length ? `<p class="closed-link"><a href="#closed">신청이 마감된 행사 ${closedEvents.length}건은 따로 모아 뒀어요${icon("arrow")}</a></p>` : ""}
       <div id="results"></div></section>`;
     updateSearch(false);
     let typing = null;
@@ -495,6 +500,31 @@
         `<li>${esc(GONE_REASON[g.reason] || GONE_REASON.missing)}</li>`).join("")}</ul>
         <button class="text-button" type="button" data-clear-gone>목록에서 지우기</button></div>` : ""}</section>`;
     return "보관함";
+  }
+
+  // ---------- closed events: a record that only grows ----------
+  const closedDay = v => `${C.dayLabel(v)}`;
+  function closedNotice(e) {
+    return `<section class="apply closed-note" aria-labelledby="apply-title"><h2 id="apply-title">참여 방법</h2>
+      <p class="apply-title">신청이 마감된 행사예요</p>
+      <p>옆집참새가 ${esc(closedDay(e.archive.firstClosedAt))}에 마감을 확인했어요. 이 화면은 그때 확인한 내용을 기록으로 남긴 거예요.</p>
+      <a class="secondary" href="#closed">마감된 행사 모두 보기${icon("arrow")}</a></section>`;
+  }
+  function renderClosed() {
+    const groups = new Map();
+    for (const e of closedEvents) {
+      const month = e.archive.firstClosedAt.slice(0, 7);
+      if (!groups.has(month)) groups.set(month, []);
+      groups.get(month).push(e);
+    }
+    const closedRow = e => `<li>${row(e, `<em class="row-closed">${esc(closedDay(e.archive.firstClosedAt))} 마감 확인${e.past ? " · 지난 행사" : ""}</em>`)}</li>`;
+    main.innerHTML = `<section class="collection closed-page"><a class="back" href="#today">${icon("back")}오늘의 초대장</a>
+      <h1 tabindex="-1">마감된 행사</h1>
+      <p class="lede">신청이 마감돼 오늘의 초대장과 검색에서 빠진 행사를 모아 둬요. 마감을 확인한 날 그대로의 정보예요.</p>
+      ${closedEvents.length ? `<p class="list-count">${closedEvents.length}건</p>${[...groups].map(([month, list]) =>
+        `<h2 class="section-title">${Number(month.slice(0, 4))}년 ${Number(month.slice(5, 7))}월에 마감 확인</h2><ul class="results">${list.map(closedRow).join("")}</ul>`).join("")}`
+        : `<div class="empty"><p>아직 마감된 행사가 없어요.</p></div>`}</section>`;
+    return "마감된 행사";
   }
 
   // ---------- interests and the finite briefing ----------
@@ -589,7 +619,7 @@
   }
   function returnHash() {
     const from = history.state && history.state.from;
-    return typeof from === "string" && /^#(today|saved|search|brief)(\/|\?|$)/.test(from) ? from : "#today";
+    return typeof from === "string" && /^#(today|saved|search|brief|closed)(\/|\?|$)/.test(from) ? from : "#today";
   }
   function render(mode) {
     const { view, arg, query } = route();
@@ -599,6 +629,7 @@
     else if (view === "search") title = renderSearch(query);
     else if (view === "saved") title = renderSaved();
     else if (view === "brief") title = renderBrief(arg);
+    else if (view === "closed") title = renderClosed();
     else title = renderToday(arg);
     document.title = `${title} · 옆집참새`;
     lastHash = location.hash;

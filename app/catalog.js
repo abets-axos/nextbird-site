@@ -5,11 +5,11 @@ window.NEXTBIRD_SNAPSHOT = {
  "editionKind": "rules",
  "editionWindowDays": 14,
  "collectedAt": "2026-12-06T19:25:14+09:00",
- "asOf": "2026-12-06T20:16:05+09:00",
+ "asOf": "2026-12-06T20:30:18+09:00",
  "today": "2026-12-06",
  "tz": "Asia/Seoul",
  "staleAfterDays": 7,
- "inputsHash": "7bc37b77e65a2e2f",
+ "inputsHash": "5f6ac29cdc19f30b",
  "sources": [
   {
    "id": "seoul-culture",

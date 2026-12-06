@@ -460,3 +460,11 @@ body.immersive .program-steps > li { background: rgb(255 255 255 / .08); }
 body.immersive .program .fine { color: rgb(255 255 255 / .6); }
 details.source-text summary { cursor: pointer; font-size: 14px; font-weight: 700; min-height: 32px; display: flex; align-items: center; }
 details.source-text[open] summary { margin-bottom: 8px; }
+
+/* Closed events: a record page and a note on the archived invitation. */
+.closed-page .lede { color: var(--muted); margin: 4px 0 16px; font-size: 15px; line-height: 1.6; }
+.row-closed { display: block; margin-top: 2px; font-style: normal; font-size: 12px; color: var(--muted); }
+.closed-link { margin: 6px 0 12px; font-size: 14px; }
+.closed-link a { display: inline-flex; align-items: center; gap: 6px; text-decoration: underline; text-underline-offset: 3px; }
+.closed-link .icon { width: 14px; height: 14px; }
+.closed-note .secondary { margin-top: 12px; }
