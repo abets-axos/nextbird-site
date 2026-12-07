@@ -79,8 +79,8 @@ h1 { line-height: 1.18; }
 .primary:active { transform: translateY(1px); }
 .save-action { width: 48px; height: 48px; }
 .save-action[aria-pressed=true] { background: #e9eddd; }
-.foot { border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 42px; padding: 20px 0 30px; color: var(--muted); font-size: 12px; }
-.foot span:first-child { display: inline-flex; gap: 7px; align-items: center; }
+.foot { border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 32px; padding: 14px 0 18px; color: var(--muted); font-size: 12px; }
+.foot > span:first-child { display: inline-flex; gap: 7px; align-items: center; }
 .foot span[lang] { font: 700 10px/1 var(--sans); letter-spacing: .18em; white-space: nowrap; flex-shrink: 0; }
 .demo-dot { width: 7px; height: 7px; border-radius: 50%; background: #a57550; }
 .back { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 600; }
@@ -165,7 +165,7 @@ summary::-webkit-details-marker { display: none; }
   .editor-line { font-size: 16px; line-height: 1.6; max-width: none; }
   .feature-copy .facts { margin: 15px 0; padding-top: 14px; gap: 5px; }
   .actions .primary { flex: 1; }
-  .foot { margin-top: 27px; padding: 16px 0 22px; }
+  .foot { margin-top: 22px; padding: 12px 0 16px; }
   .invitation { padding-top: 7px; }
   .invite-shell { border-radius: 19px; }
   .invite-cover { min-height: 310px; }
@@ -291,9 +291,15 @@ h1[tabindex="-1"]:focus { outline: none; }
 .apply-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .apply-links .secondary { gap: 8px; font-size: 14px; min-height: 44px; }
 .apply-links .icon, .apply .primary .icon { width: 15px; height: 15px; }
-/* Business details in the built site's app footer (tools/build-site.cjs) */
-.foot { flex-wrap: wrap; }
-.foot .biz { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 4px 0 0; font-size: 11px; }
+/* Business details in the built site's app footer (tools/build-site.cjs): one slim line across, beside the
+   wordmark, wrapping only on a narrow screen; the privacy policy link last, in bold (Founder, 2026-12-07). */
+.foot { flex-wrap: wrap; align-items: baseline; }
+.foot .biz { order: -1; flex: 1 1 0; min-width: 0; display: flex; flex-wrap: wrap; margin: 0 0 0 -17px; clip-path: inset(0 0 0 17px); font-size: 11px; line-height: 1.6; }
+.foot .biz > * { position: relative; margin-left: 17px; }
+.foot .biz > *::before { content: ""; position: absolute; left: -9px; top: 50%; width: 1px; height: 8px; margin-top: -4px; background: currentColor; opacity: .4; }
+.foot .biz .policy { color: var(--ink); font-weight: 700; text-decoration: none; }
+.foot .biz .policy:hover { text-decoration: underline; text-underline-offset: 3px; }
+body.immersive .foot .biz .policy { color: #fff; }
 
 /* ---------- Invitations (2026-12-06): the event's own image, a stage in its colour, glass panels ---------- */
 .backdrop { display: none; }
@@ -371,11 +377,11 @@ body.immersive .invite-heading .kicker { margin-bottom: 2px; }
 body.immersive .invite-heading h1 { color: #fff; font-size: clamp(34px, 5vw, 52px); margin: 4px 0 8px; }
 body.immersive .host { color: rgb(255 255 255 / .72); }
 body.immersive .invite-body { background: none; padding: 14px 0 32px; }
-body.immersive .invite-logistics, body.immersive .sessions, body.immersive .program, body.immersive .digest-intro, body.immersive .digest-notes, body.immersive .source-text, body.immersive .apply, body.immersive .notice-box, body.immersive .editor-note {
+body.immersive .invite-logistics, body.immersive .sessions, body.immersive .program, body.immersive .digest-intro, body.immersive .digest-works, body.immersive .digest-notes, body.immersive .source-text, body.immersive .apply, body.immersive .notice-box, body.immersive .editor-note {
   background: rgb(255 255 255 / .09); border: 1px solid rgb(255 255 255 / .13); border-radius: 20px; padding: 18px 20px; margin: 12px 0; color: #fff;
   -webkit-backdrop-filter: blur(24px); backdrop-filter: blur(24px); }
 body.immersive .invite-logistics { flex-direction: column; gap: 14px; }
-body.immersive .sessions h2, body.immersive .source-text h2, body.immersive .apply h2, body.immersive .program h2, body.immersive .digest-intro h2, body.immersive .digest-notes h2, body.immersive .program dt, body.immersive .program h3, body.immersive .apply-title + p { color: rgb(255 255 255 / .66); }
+body.immersive .sessions h2, body.immersive .source-text h2, body.immersive .apply h2, body.immersive .program h2, body.immersive .digest-intro h2, body.immersive .digest-works h2, body.immersive .digest-notes h2, body.immersive .program dt, body.immersive .program h3, body.immersive .apply-title + p { color: rgb(255 255 255 / .66); }
 body.immersive .sessions li { border-top-color: rgb(255 255 255 / .12); }
 body.immersive .sessions li small { background: rgb(255 255 255 / .14); }
 body.immersive .source-text { border-left: 1px solid rgb(255 255 255 / .13); line-height: 1.75; }
@@ -395,7 +401,7 @@ body.immersive .editor-note h2 { color: rgb(255 255 255 / .8); }
   body.immersive .facts > div { font-size: 16px; }
 }
 @media (prefers-reduced-transparency: reduce) {
-  body.immersive .invite-logistics, body.immersive .sessions, body.immersive .program, body.immersive .digest-intro, body.immersive .digest-notes, body.immersive .source-text, body.immersive .apply, body.immersive .notice-box, body.immersive .editor-note {
+  body.immersive .invite-logistics, body.immersive .sessions, body.immersive .program, body.immersive .digest-intro, body.immersive .digest-works, body.immersive .digest-notes, body.immersive .source-text, body.immersive .apply, body.immersive .notice-box, body.immersive .editor-note {
     -webkit-backdrop-filter: none; backdrop-filter: none; background: color-mix(in srgb, var(--tone, #24342b) 80%, #fff); }
 }
 /* Detail on wide screens: the image stays in view on the left, the invitation reads on the right. */
@@ -424,11 +430,12 @@ body.immersive .join-login { background: rgb(255 206 140 / .14); color: #fff; }
 body.immersive .curated-note { color: rgb(255 255 255 / .62); }
 
 /* The programme card: the source's labelled lines and content list. */
-.program, .digest-intro, .digest-notes { margin: 12px 0; }
-.program h2, .digest-intro h2, .digest-notes h2 { font-size: 13px; color: var(--muted); font-weight: 700; margin-bottom: 10px; }
+.program, .digest-intro, .digest-works, .digest-notes { margin: 12px 0; }
+.program h2, .digest-intro h2, .digest-works h2, .digest-notes h2 { font-size: 13px; color: var(--muted); font-weight: 700; margin-bottom: 10px; }
 /* The notice, refined: its opening sentences and a few cautions in the source's words (app.js noticeDigest). */
 .digest-intro p { margin: 0; font-size: 15px; line-height: 1.75; }
 .digest-notes ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 15px; line-height: 1.6; }
+.digest-works ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 15px; line-height: 1.6; }
 .digest-more { margin: 10px 0 0; font-size: 14px; font-weight: 700; }
 .digest-more a { text-decoration: underline; text-underline-offset: 3px; }
 .digest > .fine { margin: 4px 0 14px; font-size: 12px; color: var(--muted); }

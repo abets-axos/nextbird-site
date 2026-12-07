@@ -5,11 +5,11 @@ window.NEXTBIRD_SNAPSHOT = {
  "editionKind": "rules",
  "editionWindowDays": 14,
  "collectedAt": "2026-12-07T08:15:30+09:00",
- "asOf": "2026-12-07T13:38:05+09:00",
+ "asOf": "2026-12-07T14:56:47+09:00",
  "today": "2026-12-07",
  "tz": "Asia/Seoul",
  "staleAfterDays": 7,
- "inputsHash": "bd0fd7686c2dbad8",
+ "inputsHash": "bc370085e83be281",
  "sources": [
   {
    "id": "seoul-culture",
@@ -13182,9 +13182,16 @@ window.NEXTBIRD_SNAPSHOT = {
    "note": null,
    "about": {
     "kind": "source",
-    "intro": [
-     "Clara Schumann 3 Romances, Op.22, Franz Schubert Sonata in A mino,rPablo de Sarasate Introduction et Tarentelle, Op.43 D.385,Camille Saint-Saens Violin Sonata No.1 in D minor, Op.75"
-    ],
+    "intro": [],
+    "works": {
+     "label": "연주 곡목",
+     "items": [
+      "Clara Schumann 3 Romances, Op.22",
+      "Franz Schubert Sonata in A minor",
+      "Pablo de Sarasate Introduction et Tarentelle, Op.43 D.385",
+      "Camille Saint-Saens Violin Sonata No.1 in D minor, Op.75"
+     ]
+    },
     "notes": [],
     "more": false,
     "sourceName": "서울시 문화행사 정보",

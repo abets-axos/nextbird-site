@@ -56,8 +56,12 @@
 
   const footNote = document.querySelector(".foot span");
   const stamp = iso => `${C.dayLabel(iso, false)} ${iso.slice(11, 16)}`;
-  if (footNote) footNote.lastChild.textContent = snapshot.demo ? `가상 행사로 만든 미리보기 · ${stamp(snapshot.asOf)} 기준`
-    : `마지막 수집 ${stamp(snapshot.collectedAt || snapshot.asOf)} · 출처: ${snapshot.sources.map(s => s.name).join(", ")}`;
+  // Real data: no collection time or source list under any page (Founder, 2026-12-07). Each event's page keeps its
+  // own credit line and check time; the main page keeps the one licence credit. The fictional demo keeps its label.
+  if (footNote) {
+    if (snapshot.demo) footNote.lastChild.textContent = `가상 행사로 만든 미리보기 · ${stamp(snapshot.asOf)} 기준`;
+    else footNote.hidden = true;
+  }
   const sourceById = new Map(snapshot.sources.map(s => [s.id, s]));
   const events = new Map(snapshot.events.map(e => [e.id, e]));
   // Closed events (real data): kept as a record on their own page, newest first; never in today, search or briefs.
@@ -76,14 +80,16 @@
   // The event's own image (cropped for the app at build time) when there is one; otherwise its drawn cover.
   // A photo licensed without changes (photo.whole) is never cropped or blurred: its frame takes the photo's own
   // proportions (photo.w x photo.h), so the photo fills it edge to edge.
+  // Each photo names the list it came from (data-credit), so a page of photos can credit them (render()).
+  const creditOf = e => e.photo && e.photo.credit ? ` data-credit="${esc(e.photo.credit)}"` : "";
   const poster = (e, cls = "poster") => e.photo
-    ? `<img class="${cls} photo${e.photo.whole ? " whole" : ""}" src="${esc(e.photo.card)}" alt="${esc(`${e.title} 행사 이미지`)}" width="${e.photo.whole && e.photo.w ? e.photo.w : 720}" height="${e.photo.whole && e.photo.h ? e.photo.h : 900}">`
+    ? `<img class="${cls} photo${e.photo.whole ? " whole" : ""}" src="${esc(e.photo.card)}" alt="${esc(`${e.title} 행사 이미지`)}" width="${e.photo.whole && e.photo.w ? e.photo.w : 720}" height="${e.photo.whole && e.photo.h ? e.photo.h : 900}"${creditOf(e)}>`
     : `<img class="${cls} drawn" src="${esc(e.cover.src)}" alt="${esc(e.cover.alt)}" width="1152" height="912">`;
   const thumb = e => e.photo
     ? e.photo.whole
       // A whole photo keeps its own proportions inside a fixed slot, so rows stay aligned and no band shows.
-      ? `<span class="thumb-slot"><img class="thumb whole" src="${esc(e.photo.thumb)}" alt="" width="${e.photo.tw || 76}" height="${e.photo.th || 76}" loading="lazy"></span>`
-      : `<img class="thumb" src="${esc(e.photo.thumb)}" alt="" width="76" height="76" loading="lazy">`
+      ? `<span class="thumb-slot"><img class="thumb whole" src="${esc(e.photo.thumb)}" alt="" width="${e.photo.tw || 76}" height="${e.photo.th || 76}" loading="lazy"${creditOf(e)}></span>`
+      : `<img class="thumb" src="${esc(e.photo.thumb)}" alt="" width="76" height="76" loading="lazy"${creditOf(e)}>`
     : `<img class="thumb drawn" src="${esc(e.cover.src)}" alt="" width="76" height="76" loading="lazy">`;
   const titleOf = e => e.displayTitle || e.title;
   const wholeFrame = e => (e.photo && e.photo.whole && e.photo.w ? " whole-frame" : "");
@@ -285,6 +291,8 @@
     const a = e.about || {};
     const intro = a.kind === "source" && Array.isArray(a.intro) ? a.intro : [];
     const notes = a.kind === "source" && Array.isArray(a.notes) ? a.notes : [];
+    // A concert that lists its works instead of describing itself: the works as a list, never as an introduction.
+    const works = a.kind === "source" && a.works && Array.isArray(a.works.items) && a.works.items.length ? a.works : null;
     // The notice the digest was read from (another list's notice when the anchor had no text).
     const noticeUrl = a.kind === "source" ? a.url || null : null;
     const more = a.kind === "source" && a.more
@@ -292,16 +300,20 @@
     const program = programSection(e);
     const parts = [
       intro.length ? `<section class="digest-intro" aria-labelledby="intro-title"><h2 id="intro-title">행사 소개</h2><p>${intro.map(esc).join(" ")}</p></section>` : "",
+      works ? `<section class="digest-works" aria-labelledby="works-title"><h2 id="works-title">${esc(works.label || "공연 곡목")}</h2><ol>${works.items.map(w => `<li>${esc(w)}</li>`).join("")}</ol>${works.more
+        ? `<p class="digest-more">곡목이 더 있어요.${noticeUrl ? ` <a href="${esc(noticeUrl)}" target="_blank" rel="noopener noreferrer">전체 공지에서 확인하기</a>` : ` ${esc(a.sourceName || "출처")} 공지에서 확인해 주세요.`}</p>` : ""}</section>` : "",
       program,
       notes.length || more ? `<section class="digest-notes" aria-labelledby="notes-title"><h2 id="notes-title">신청 전에 확인하세요</h2>${notes.length ? `<ul>${notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}${more}</section>` : ""
     ].filter(Boolean);
     if (!parts.length) return "";
     const p = e.program;
-    const fromNotice = intro.length || notes.length || (p && p.from.kind !== "page");
+    const fromNotice = intro.length || works || notes.length || (p && p.from.kind !== "page");
     const fromPage = p && p.from.kind === "page"
       ? `프로그램 항목은 주최 측 페이지(<a href="${esc(p.from.url)}" target="_blank" rel="noopener noreferrer">${esc(hostOf(p.from.url))}</a>)에서 옮겼어요.` : "";
     const whole = noticeUrl ? ` <a href="${esc(noticeUrl)}" target="_blank" rel="noopener noreferrer">전체 공지 보기</a>` : "";
-    const fine = `<p class="fine">${fromNotice && a.sourceName ? `${esc(a.sourceName)} 공지의 문장을 그대로 골라 옮겼어요.` : ""}${fromPage ? ` ${fromPage}` : ""}${whole}</p>`;
+    // Works are split into one line each and a known typo is fixed: the note says so instead of "as written".
+    const said = works ? `${esc(a.sourceName)} 공지에서 골라 옮겼어요. 곡목은 곡마다 나누고 쉼표만 정리했어요.` : `${esc(a.sourceName)} 공지의 문장을 그대로 골라 옮겼어요.`;
+    const fine = `<p class="fine">${fromNotice && a.sourceName ? said : ""}${fromPage ? ` ${fromPage}` : ""}${whole}</p>`;
     return `<div class="digest">${parts.join("")}${fine}</div>`;
   }
 
@@ -656,9 +668,16 @@
     else if (view === "brief") title = renderBrief(arg);
     else if (view === "closed") title = renderClosed();
     else title = renderToday(arg);
-    // An event's page ends with its own credit and check time: the collection time and source list are not repeated
-    // below it (Founder, 2026-12-07). The fictional demo keeps its label on every page.
-    if (footNote) footNote.hidden = view === "invite" && !snapshot.demo;
+    // A page of photos (today, search, saved, briefing, closed) ends with one line crediting the lists its photos
+    // came from, as their licences ask (KOGL type 1 and 3 name the source where the work is used). An event's page
+    // has its own credit line. No collection time or list of every source (Founder, 2026-12-07).
+    if (view !== "invite") {
+      const names = new Set([...main.querySelectorAll("img[data-credit]")].map(img => img.dataset.credit));
+      const parts = snapshot.sources.filter(s => names.has(s.name) && s.credit)
+        .map(s => s.licenseUrl ? `<a href="${esc(s.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(s.credit)}</a>` : esc(s.credit));
+      // Inside the page's own section, so the line keeps the list's width and edges.
+      if (parts.length) (main.querySelector(":scope > section:last-of-type") || main).insertAdjacentHTML("beforeend", `<p class="credit photo-credit">사진 출처 ${parts.join(" · ")}</p>`);
+    }
     document.title = `${title} · 옆집참새`;
     lastHash = location.hash;
     const live = saved.filter(x => events.has(x.id)).length;
