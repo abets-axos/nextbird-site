@@ -4,12 +4,12 @@ window.NEXTBIRD_SNAPSHOT = {
  "demo": false,
  "editionKind": "rules",
  "editionWindowDays": 14,
- "collectedAt": "2026-12-07T08:15:30+09:00",
- "asOf": "2026-12-07T18:28:01+09:00",
- "today": "2026-12-07",
+ "collectedAt": "2026-12-08T06:15:35+09:00",
+ "asOf": "2026-12-08T06:16:55+09:00",
+ "today": "2026-12-08",
  "tz": "Asia/Seoul",
  "staleAfterDays": 7,
- "inputsHash": "e514246f1699f9d1",
+ "inputsHash": "dcf1f22f5b23697a",
  "sources": [
   {
    "id": "seoul-culture",
@@ -132,11 +132,11 @@ window.NEXTBIRD_SNAPSHOT = {
   "서울 중랑"
  ],
  "edition": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "picks": [
-   "ev-8590922311",
    "ev-1f2b2a8290",
    "ev-1306abe1f6",
+   "ev-fe33a3694e",
    "ev-ad6faca150",
    "ev-fc34cf38e1"
   ]
@@ -169,7 +169,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "밤섬생태체험관",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -238,7 +238,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "0692da555389",
@@ -267,7 +267,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S181203132442183927",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "밤섬생태체험관 한강겨울철새학교",
      "start": null,
      "date": "2018-12-03",
@@ -343,7 +343,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "페인터즈 광화문 전용관",
    "host": "㈜펜타토닉",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T08:15:23+09:00",
+   "anchorCheckedAt": "2026-12-08T06:11:05+09:00",
    "price": {
     "kind": "paid",
     "amount": null,
@@ -389,7 +389,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T08:15:23+09:00",
+   "lastCheckedAt": "2026-12-08T06:11:05+09:00",
    "changes": [],
    "conflicts": [],
    "series": "5054b4204307",
@@ -418,7 +418,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "한국관광공사 행사·축제 정보",
      "tier": "public",
      "key": "kto-festival/t3481597",
-     "capturedAt": "2026-12-07T08:15:23+09:00",
+     "capturedAt": "2026-12-08T06:11:05+09:00",
      "title": "페인터즈",
      "start": null,
      "date": "2022-11-01",
@@ -479,7 +479,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "중랑구청 제2청사",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -540,7 +540,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "3d56deda987b",
@@ -569,7 +569,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S230816103447664444",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "중랑구디지털상담소",
      "start": null,
      "date": "2024-01-08",
@@ -638,7 +638,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "송파구청",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:26+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -723,7 +723,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:26+09:00",
    "changes": [],
    "conflicts": [],
    "series": "0d4cfee7a146",
@@ -752,7 +752,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S240607152152531185",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:26+09:00",
      "title": "송파문화관광 해설(석촌동고분군길)",
      "start": null,
      "date": "2024-06-07",
@@ -821,7 +821,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "송파구청",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:26+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -906,7 +906,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:26+09:00",
    "changes": [],
    "conflicts": [],
    "series": "72770789b282",
@@ -935,7 +935,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S240607145943269835",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:26+09:00",
      "title": "송파문화관광 해설(몽촌토성길)",
      "start": null,
      "date": "2024-06-07",
@@ -1004,7 +1004,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "송파구청",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:26+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -1089,7 +1089,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:26+09:00",
    "changes": [],
    "conflicts": [],
    "series": "a5afaa61a0dc",
@@ -1118,7 +1118,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S240607144250707220",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:26+09:00",
      "title": "송파문화관광 해설(풍납동토성길)",
      "start": null,
      "date": "2024-06-07",
@@ -1187,7 +1187,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "동대문구보건소 보건교육실",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -1248,7 +1248,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "ed7ad88ac09c",
@@ -1277,7 +1277,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S231020172159310591",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "동대문구보건소 심폐소생술교육",
      "start": null,
      "date": "2025-01-01",
@@ -1346,7 +1346,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "송파구청",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:26+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -1431,7 +1431,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:26+09:00",
    "changes": [],
    "conflicts": [],
    "series": "cb9a9b054b26",
@@ -1460,7 +1460,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S251113145022939566",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:26+09:00",
      "title": "송파문화관광 해설(루미나리에 호수길)",
      "start": null,
      "date": "2025-11-17",
@@ -1529,7 +1529,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울하수도과학관(주차료 변경)",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -1598,7 +1598,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "211dba6fe429",
@@ -1630,7 +1630,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S251224131709674675",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[연간/6세 이상~성인]서울하수도과학관 2026년 전시해설 프로그램(전시실+재이용수 처리실)",
      "start": null,
      "date": "2025-12-24",
@@ -1699,7 +1699,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울시 농업기술센터",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:26+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -1760,7 +1760,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:26+09:00",
    "changes": [],
    "conflicts": [],
    "series": "4f73e490d861",
@@ -1785,7 +1785,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S250103153915708411",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:26+09:00",
      "title": "광역반려식물병원(26년 11월~12월)",
      "start": null,
      "date": "2026-01-01",
@@ -1828,201 +1828,6 @@ window.NEXTBIRD_SNAPSHOT = {
    }
   },
   {
-   "id": "ev-70862c4cc5",
-   "title": "DDP 건축투어",
-   "kicker": null,
-   "displayTitle": "DDP 건축투어",
-   "topic": "festival",
-   "start": "2026-01-01T00:00:00+09:00",
-   "end": null,
-   "endDate": "2026-12-31",
-   "timeKnown": false,
-   "timeNote": "- 1회차: 10:30(한국어)- 2회차: 14:30(영어)- 3회차: 16:00(한국어)※ 루프탑투어 운영기간 중 2회 운영하므로 자세한 시…",
-   "join": {
-    "kind": "on-site",
-    "label": "현장 접수(잔여석, 투어 시작 10분 전부터)",
-    "url": null,
-    "login": null,
-    "curated": true
-   },
-   "curated": {
-    "at": "2026-12-06T21:53:18+09:00",
-    "exclude": false,
-    "fields": [
-     "join"
-    ]
-   },
-   "geo": {
-    "lat": 37.56605,
-    "lng": 127.00955
-   },
-   "mode": "offline",
-   "region": "서울 중구",
-   "venue": "동대문디자인플라자(DDP)",
-   "host": "서울특별시",
-   "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T08:15:15+09:00",
-   "price": {
-    "kind": "paid",
-    "amount": null,
-    "see": "facts"
-   },
-   "priceDisputed": false,
-   "lifecycle": "scheduled",
-   "application": {
-    "state": "see_source",
-    "method": null,
-    "url": null,
-    "verified": false
-   },
-   "sessions": [],
-   "alsoListed": [],
-   "image": {
-    "url": "https://tong.visitkorea.or.kr/cms/resource/09/4046009_image2_1.png",
-    "sourceId": "kto-festival",
-    "mode": "whole"
-   },
-   "sourceUrl": null,
-   "relatedUrl": "https://ddp.or.kr/",
-   "facts": [
-    [
-     "대상",
-     "만 13세(중학생) 이상 ※ 13세 미만의 경우 보호자 동행 필수"
-    ],
-    [
-     "요금",
-     "- 일반 10,000원- 국가유공자 / 군인 / 장애인 / 청소년 단체 8,000원- 어린이 5,000원"
-    ],
-    [
-     "문의",
-     "02-2153-0310, 0311 (12:00~13:00 점심시간)"
-    ],
-    [
-     "소요 시간",
-     "60분"
-    ]
-   ],
-   "periodKind": null,
-   "alsoOnline": false,
-   "program": {
-    "rows": [],
-    "items": [
-     {
-      "text": "1. 투어데스크: ddp 부지의 역사와 건축가 자하 하디드에 대해 소개한다.",
-      "sub": []
-     },
-     {
-      "text": "2. 어울림광장: 유구전시장을 포함한 역사적 배경 설명, 공중에 떠 있는 독특한 건축 구조와 스페이스 프레임 구조에 대해 설명한다.",
-      "sub": []
-     },
-     {
-      "text": "3. 팔거리: 동대문과 주변 지역 연결 및 공간의 활용도를 설명한다.",
-      "sub": []
-     },
-     {
-      "text": "4. 이간수문: 조선시대 청계천의 수문 복원에 대해 설명한다.",
-      "sub": []
-     },
-     {
-      "text": "5. 한양도성/조명탑: 성벽의 역사와 역할 설명, 동대문운동장의 역사적 조명탑과 기념관을 설명한다.",
-      "sub": []
-     },
-     {
-      "text": "6. 외장패널: DDP 외관의 알루미늄 패널과 제작 과정을 설명한다.",
-      "sub": []
-     },
-     {
-      "text": "7. 잔디언덕: 다육식물과 친환경적 요소를 설명한다.",
-      "sub": []
-     },
-     {
-      "text": "8. 디자인랩: 어린이 공간 디자인 놀이터와 내부 구조를 설명한다.",
-      "sub": []
-     },
-     {
-      "text": "9. 조형계단: 나선형 조형 계단의 디자인과 기술을 설명한다.",
-      "sub": []
-     },
-     {
-      "text": "10. 디자인둘레길: 둘레길의 구조와 활용을 설명한다.",
-      "sub": []
-     },
-     {
-      "text": "11. 미래로: 과거와 현재를 연결하는 다리임을 설명한다.",
-      "sub": []
-     }
-    ],
-    "itemsTitle": "행사내용",
-    "from": {
-     "kind": "notice"
-    }
-   },
-   "past": false,
-   "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T08:15:15+09:00",
-   "changes": [],
-   "conflicts": [],
-   "series": "f23c7a41c292",
-   "anchorSource": "kto-festival",
-   "editorial": false,
-   "note": null,
-   "about": {
-    "kind": "source",
-    "intro": [
-     "동대문디자인플라자(DDP)에서 꿈꾸고(Dream), 만들고(Design), 누리는(Play) 공간을 중심으로 ‘DDP 건축투어’를 진행한다.",
-     "자하 하디드가 설계한 건축물을 중심으로 DDP가 자리한 동대문 일대의 역사와 의미를 해설사와 함께 살펴보는 프로그램이다.",
-     "운영 일정은 화요일부터 일요일까지 상시 운영되며, 매주 월요일과 신정, 설, 추석 당일에는 휴무이다."
-    ],
-    "notes": [],
-    "more": false,
-    "sourceName": "한국관광공사 행사·축제 정보",
-    "url": null
-   },
-   "cover": {
-    "src": "assets/covers/festival.svg",
-    "alt": ""
-   },
-   "provenance": [
-    {
-     "sourceId": "kto-festival",
-     "sourceName": "한국관광공사 행사·축제 정보",
-     "tier": "public",
-     "key": "kto-festival/t3473295",
-     "capturedAt": "2026-12-07T08:15:15+09:00",
-     "title": "DDP 건축투어",
-     "start": null,
-     "date": "2026-01-01",
-     "priceText": "유료",
-     "statusText": "주최측확인",
-     "anchor": true
-    },
-    {
-     "sourceId": "kto-festival",
-     "sourceName": "한국관광공사 행사·축제 정보",
-     "tier": "public",
-     "key": "kto-festival/t3473295",
-     "capturedAt": "2026-12-06T21:17:14+09:00",
-     "title": "DDP 건축투어",
-     "start": null,
-     "date": "2026-01-01",
-     "priceText": "유료",
-     "statusText": "주최측확인",
-     "anchor": false
-    }
-   ],
-   "photo": {
-    "card": "media/cfdd53303943e6b67cbb-5665c391c8-v2-w-card.jpg",
-    "thumb": "media/cfdd53303943e6b67cbb-5665c391c8-v2-w-thumb.jpg",
-    "tone": "#2e5255",
-    "credit": "한국관광공사 행사·축제 정보",
-    "whole": true,
-    "w": 443,
-    "h": 627,
-    "tw": 226,
-    "th": 320
-   }
-  },
-  {
    "id": "ev-624f5f1977",
    "title": "성북구보건소 심폐소생술 교육 (80분)",
    "kicker": null,
@@ -2049,7 +1854,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "성북구보건소 심폐소생술 상설교육장",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -2118,7 +1923,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "cb13a2ac8e76",
@@ -2143,7 +1948,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S240704111150040674",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "성북구보건소 심폐소생술 교육 (80분)",
      "start": null,
      "date": "2026-01-02",
@@ -2212,7 +2017,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "성북구보건소 심폐소생술 상설교육장",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -2273,7 +2078,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "4c80803f38c0",
@@ -2301,7 +2106,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S240805160654612059",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "성북구보건소 AED 관리자 심폐소생술 교육",
      "start": null,
      "date": "2026-01-02",
@@ -2370,7 +2175,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "강북구 스마트팜 센터",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -2423,7 +2228,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "284695d3ff6a",
@@ -2452,7 +2257,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S250605185735074262",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "강북구 스마트팜 센터 반려식물 클리닉",
      "start": null,
      "date": "2026-01-05",
@@ -2521,7 +2326,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "종로구 반려식물클리닉 센터",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -2586,7 +2391,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "27cf4f8fa696",
@@ -2613,7 +2418,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S260304130746999535",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "종로구 반려식물클리닉 방문예약",
      "start": null,
      "date": "2026-03-04",
@@ -2689,7 +2494,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울문화예술교육센터 서초 5층 서울체임버홀",
    "host": "서울문화재단",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:07+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:08+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -2726,7 +2531,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:07+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:08+09:00",
    "changes": [],
    "conflicts": [],
    "series": "ee1ddf86e11a",
@@ -2751,7 +2556,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c157017",
-     "capturedAt": "2026-12-07T06:10:07+09:00",
+     "capturedAt": "2026-12-08T06:10:08+09:00",
      "title": "[서울문화예술교육센터 서초] 상설 마티네콘서트 [스피리오 리사이틀]",
      "start": null,
      "date": "2026-04-07",
@@ -2826,7 +2631,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울시립과학관",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:26+09:00",
    "price": {
     "kind": "paid",
     "amount": 10000,
@@ -2896,7 +2701,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:26+09:00",
    "changes": [],
    "conflicts": [],
    "series": "ab6fbbf3d192",
@@ -2928,7 +2733,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S260423100150413637",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:26+09:00",
      "title": "2026년 성인을 위한 은근히 밀도있는 과학교실 '은밀한 사이언스'",
      "start": null,
      "date": "2026-04-23",
@@ -2971,6 +2776,168 @@ window.NEXTBIRD_SNAPSHOT = {
    }
   },
   {
+   "id": "ev-63600bcb73",
+   "title": "[현장/단체/유아]우수수 친구들의 마술쇼!",
+   "kicker": "현장/단체/유아",
+   "displayTitle": "우수수 친구들의 마술쇼!",
+   "topic": "learn",
+   "start": "2026-05-20T00:00:00+09:00",
+   "end": null,
+   "endDate": "2026-12-09",
+   "timeKnown": false,
+   "timeNote": "10:40–11:40",
+   "join": {
+    "kind": "official",
+    "label": "서울시 공공서비스예약",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260520152312300689",
+    "login": true
+   },
+   "curated": null,
+   "geo": {
+    "lat": 37.5577,
+    "lng": 127.05796
+   },
+   "mode": "offline",
+   "region": "서울 성동",
+   "venue": "서울하수도과학관",
+   "host": null,
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
+   "price": {
+    "kind": "free",
+    "amount": 0
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "open",
+    "method": "서울시 공공서비스예약",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260520152312300689",
+    "verified": true
+   },
+   "sessions": [],
+   "alsoListed": [],
+   "image": {
+    "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1779261899908JJE96GBCQ9839LDBJFSWBRJ75",
+    "sourceId": "seoul-education",
+    "mode": "crop"
+   },
+   "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260520152312300689",
+   "relatedUrl": null,
+   "facts": [
+    [
+     "대상",
+     "성인(만 18세 이상 ), 어린이(초등학생), 유아(만3세~만6세)"
+    ],
+    [
+     "접수",
+     "5월 27일 10:00 – 12월 8일 23:00"
+    ],
+    [
+     "문의",
+     "02-2211-2551"
+    ]
+   ],
+   "periodKind": "operating",
+   "alsoOnline": false,
+   "program": null,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
+   "changes": [
+    {
+     "at": "2026-12-08T06:10:27+09:00",
+     "field": "application",
+     "from": "closed",
+     "to": "open",
+     "sourceId": "seoul-education"
+    }
+   ],
+   "conflicts": [],
+   "series": "64742d1bf623",
+   "anchorSource": "seoul-education",
+   "editorial": false,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "intro": [
+     "개인이 신청하실 경우에는 사전 예고 없이 취소되며, 개인 대상 프로그램 운영은 추후 안내드리겠습니다."
+    ],
+    "notes": [
+     "입장을 희망하는 인원 전체 인원수만큼 예약해주세요. (예) 6세반 유아 17명, 인솔교사 3명 -\u003e 20명 예약 /인솔자 인원 포함 필수",
+     "예약 후 사전 연락없이 방문하지 않는 단체는 예약 불량자로 간주되며, 2026년 운영되는 모든 프로그램 참여가 불가합니다.",
+     "입장을 희망하는 인원 전체 인원수만큼 예약해주세요. (예) 6세반 유아 17명, 인솔교사 3명 -\u003e 20명 예약 * 인솔자 인원도 참여인원에 포함 필수"
+    ],
+    "more": true,
+    "sourceName": "서울시 교육 공공서비스예약",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260520152312300689"
+   },
+   "cover": {
+    "src": "assets/covers/learn.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "seoul-education",
+     "sourceName": "서울시 교육 공공서비스예약",
+     "tier": "public",
+     "key": "seoul-education/S260520152312300689",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
+     "title": "[현장/단체/유아]우수수 친구들의 마술쇼!",
+     "start": null,
+     "date": "2026-05-20",
+     "priceText": "무료",
+     "statusText": "접수중",
+     "anchor": true
+    },
+    {
+     "sourceId": "seoul-education",
+     "sourceName": "서울시 교육 공공서비스예약",
+     "tier": "public",
+     "key": "seoul-education/S260520152312300689",
+     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "title": "[현장/단체/유아]우수수 친구들의 마술쇼!",
+     "start": null,
+     "date": "2026-05-20",
+     "priceText": "무료",
+     "statusText": "예약마감",
+     "anchor": false
+    },
+    {
+     "sourceId": "seoul-education",
+     "sourceName": "서울시 교육 공공서비스예약",
+     "tier": "public",
+     "key": "seoul-education/S260520152312300689",
+     "capturedAt": "2026-12-06T18:36:35+09:00",
+     "title": "[현장/단체/유아]우수수 친구들의 마술쇼!",
+     "start": null,
+     "date": "2026-05-20",
+     "priceText": "무료",
+     "statusText": "예약마감",
+     "anchor": false
+    },
+    {
+     "sourceId": "seoul-education",
+     "sourceName": "서울시 교육 공공서비스예약",
+     "tier": "public",
+     "key": "seoul-education/S260520152312300689",
+     "capturedAt": "2026-12-06T18:07:23+09:00",
+     "title": "[현장/단체/유아]우수수 친구들의 마술쇼!",
+     "start": null,
+     "date": "2026-05-20",
+     "priceText": "무료",
+     "statusText": "예약마감",
+     "anchor": false
+    }
+   ],
+   "photo": {
+    "card": "media/573b8b09da2bcaae120e-card.jpg",
+    "thumb": "media/573b8b09da2bcaae120e-thumb.jpg",
+    "tone": "#3d4745",
+    "credit": "서울시 교육 공공서비스예약"
+   }
+  },
+  {
    "id": "ev-9d02403d30",
    "title": "대학로1등 판타지코믹연극 [타임]",
    "kicker": null,
@@ -2997,7 +2964,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "대학로스타릿홀 5층",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:06+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:07+09:00",
    "price": {
     "kind": "paid",
     "amount": 15000
@@ -3038,7 +3005,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:06+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:07+09:00",
    "changes": [],
    "conflicts": [],
    "series": "0e1166aa843b",
@@ -3063,7 +3030,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c158165",
-     "capturedAt": "2026-12-07T06:10:06+09:00",
+     "capturedAt": "2026-12-08T06:10:07+09:00",
      "title": "대학로1등 판타지코믹연극 [타임]",
      "start": null,
      "date": "2026-07-15",
@@ -3132,7 +3099,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "동대문구보건소 보건교육실",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -3193,7 +3160,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "ebbf4db6c5a3",
@@ -3221,7 +3188,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S250731140445129467",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "동대문구보건소 자동심장충격기 관리자 교육",
      "start": null,
      "date": "2026-07-31",
@@ -3297,7 +3264,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "식물문화센터 프로젝트홀2, 주제원, 온실, 마곡문화관",
    "host": "서울식물원",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:06+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:07+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -3334,7 +3301,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:06+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:07+09:00",
    "changes": [],
    "conflicts": [],
    "series": "348eac00c69d",
@@ -3359,7 +3326,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c159340",
-     "capturedAt": "2026-12-07T06:10:06+09:00",
+     "capturedAt": "2026-12-08T06:10:07+09:00",
      "title": "[서울식물원] 2026 서울식물원 기획전시 《다정한 균형: 서로를 비추는》 연계 상설 프로그램 [사이를 잇는]",
      "start": null,
      "date": "2026-08-25",
@@ -3428,7 +3395,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "올림픽공원역",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -3513,7 +3480,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "0089d1234ac8",
@@ -3542,7 +3509,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S260424135839671424",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "송파문화관광 해설(올림픽산책길)",
      "start": null,
      "date": "2026-09-01",
@@ -3585,305 +3552,6 @@ window.NEXTBIRD_SNAPSHOT = {
    }
   },
   {
-   "id": "ev-9666e91e0a",
-   "title": "[주말/토 오후/초등 1~3학년]물방울의 변신",
-   "kicker": "주말/토 오후/초등 1~3학년",
-   "displayTitle": "물방울의 변신",
-   "topic": "learn",
-   "start": "2026-09-09T00:00:00+09:00",
-   "end": null,
-   "endDate": "2026-12-12",
-   "timeKnown": false,
-   "timeNote": "14:30–16:10",
-   "join": {
-    "kind": "official",
-    "label": "서울시 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260909165201790436",
-    "login": true
-   },
-   "curated": null,
-   "geo": {
-    "lat": 37.5579,
-    "lng": 127.05785
-   },
-   "mode": "offline",
-   "region": "서울 성동",
-   "venue": "서울하수도과학관(주차료 변경)",
-   "host": null,
-   "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
-   "price": {
-    "kind": "free",
-    "amount": 0
-   },
-   "priceDisputed": false,
-   "lifecycle": "scheduled",
-   "application": {
-    "state": "open",
-    "method": "서울시 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260909165201790436",
-    "verified": true
-   },
-   "sessions": [],
-   "alsoListed": [],
-   "image": {
-    "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1788940638549ZS0B1L8MVF0YA9A0BHAEWCV4B",
-    "sourceId": "seoul-education",
-    "mode": "crop"
-   },
-   "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260909165201790436",
-   "relatedUrl": null,
-   "facts": [
-    [
-     "대상",
-     "어린이(초등1~6학년)"
-    ],
-    [
-     "접수",
-     "9월 16일 10:00 – 12월 12일 09:00"
-    ],
-    [
-     "문의",
-     "02-2211-2556"
-    ]
-   ],
-   "periodKind": "operating",
-   "alsoOnline": false,
-   "program": null,
-   "past": false,
-   "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
-   "changes": [],
-   "conflicts": [],
-   "series": "c86574d94b50",
-   "anchorSource": "seoul-education",
-   "editorial": false,
-   "note": null,
-   "about": {
-    "kind": "source",
-    "intro": [],
-    "notes": [
-     "교육 중 모둠 활동이 포함되어 있으며, 해당 교육 연령이 아닌 경우",
-     "교육 연령을 반드시 준수하여 주시기 바랍니다.",
-     "2명 이상 예약이 필요한 보호자께서는 다른 보호자의 계정을 이용하시거나 교육생 본인의 계정을 생성하시어 예약바랍니다."
-    ],
-    "more": true,
-    "sourceName": "서울시 교육 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260909165201790436"
-   },
-   "cover": {
-    "src": "assets/covers/learn.svg",
-    "alt": ""
-   },
-   "provenance": [
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S260909165201790436",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
-     "title": "[주말/토 오후/초등 1~3학년]물방울의 변신",
-     "start": null,
-     "date": "2026-09-09",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": true
-    },
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S260909165201790436",
-     "capturedAt": "2026-12-06T18:36:35+09:00",
-     "title": "[주말/토 오후/초등 1~3학년]물방울의 변신",
-     "start": null,
-     "date": "2026-09-09",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": false
-    },
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S260909165201790436",
-     "capturedAt": "2026-12-06T18:07:23+09:00",
-     "title": "[주말/토 오후/초등 1~3학년]물방울의 변신",
-     "start": null,
-     "date": "2026-09-09",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": false
-    }
-   ],
-   "photo": {
-    "card": "media/8f013ae8d680125b8a91-card.jpg",
-    "thumb": "media/8f013ae8d680125b8a91-thumb.jpg",
-    "tone": "#602424",
-    "credit": "서울시 교육 공공서비스예약"
-   }
-  },
-  {
-   "id": "ev-f681c71334",
-   "title": "[주말/토 오전/초등 1~6학년]측간 귀신과 함께 찾는 경복궁 화장실의 비밀",
-   "kicker": "주말/토 오전/초등 1~6학년",
-   "displayTitle": "측간 귀신과 함께 찾는 경복궁 화장실의 비밀",
-   "topic": "learn",
-   "start": "2026-09-09T00:00:00+09:00",
-   "end": null,
-   "endDate": "2026-12-12",
-   "timeKnown": false,
-   "timeNote": "10:00–12:00",
-   "join": {
-    "kind": "official",
-    "label": "서울시 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260909164536101527",
-    "login": true
-   },
-   "curated": null,
-   "geo": {
-    "lat": 37.5579,
-    "lng": 127.05785
-   },
-   "mode": "offline",
-   "region": "서울 성동",
-   "venue": "서울하수도과학관(주차료 변경)",
-   "host": null,
-   "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
-   "price": {
-    "kind": "free",
-    "amount": 0
-   },
-   "priceDisputed": false,
-   "lifecycle": "scheduled",
-   "application": {
-    "state": "open",
-    "method": "서울시 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260909164536101527",
-    "verified": true
-   },
-   "sessions": [],
-   "alsoListed": [],
-   "image": {
-    "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17889400376946ZG7837QLD75GL1755K3YZGAK",
-    "sourceId": "seoul-education",
-    "mode": "crop"
-   },
-   "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260909164536101527",
-   "relatedUrl": null,
-   "facts": [
-    [
-     "대상",
-     "어린이(초등 1~6학년)"
-    ],
-    [
-     "접수",
-     "9월 16일 10:00 – 12월 12일 00:10"
-    ],
-    [
-     "문의",
-     "02-2211-2556"
-    ]
-   ],
-   "periodKind": "operating",
-   "alsoOnline": false,
-   "program": null,
-   "past": false,
-   "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
-   "changes": [
-    {
-     "at": "2026-12-07T06:10:25+09:00",
-     "field": "application",
-     "from": "closed",
-     "to": "open",
-     "sourceId": "seoul-education"
-    }
-   ],
-   "conflicts": [],
-   "series": "9958c49ecbb6",
-   "anchorSource": "seoul-education",
-   "editorial": false,
-   "note": null,
-   "about": {
-    "kind": "source",
-    "intro": [],
-    "notes": [
-     "보호자의 지도 부탁드립니다.",
-     "2명 이상 예약이 필요한 보호자께서는 다른 보호자의 계정을 이용하시거나 교육생 본인의 계정을 생성하시어 예약바랍니다.",
-     "예약시 예약 확정 인지, 예약 대기 상태 인지 반드시 확인 후 방문 부탁드립니다."
-    ],
-    "more": true,
-    "sourceName": "서울시 교육 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260909164536101527"
-   },
-   "cover": {
-    "src": "assets/covers/learn.svg",
-    "alt": ""
-   },
-   "provenance": [
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S260909164536101527",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
-     "title": "[주말/토 오전/초등 1~6학년]측간 귀신과 함께 찾는 경복궁 화장실의 비밀",
-     "start": null,
-     "date": "2026-09-09",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": true
-    },
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S260909164536101527",
-     "capturedAt": "2026-12-06T19:25:14+09:00",
-     "title": "[주말/토 오전/초등 1~6학년]측간 귀신과 함께 찾는 경복궁 화장실의 비밀",
-     "start": null,
-     "date": "2026-09-09",
-     "priceText": "무료",
-     "statusText": "예약마감",
-     "anchor": false
-    },
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S260909164536101527",
-     "capturedAt": "2026-12-06T18:36:35+09:00",
-     "title": "[주말/토 오전/초등 1~6학년]측간 귀신과 함께 찾는 경복궁 화장실의 비밀",
-     "start": null,
-     "date": "2026-09-09",
-     "priceText": "무료",
-     "statusText": "예약마감",
-     "anchor": false
-    },
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S260909164536101527",
-     "capturedAt": "2026-12-06T18:07:23+09:00",
-     "title": "[주말/토 오전/초등 1~6학년]측간 귀신과 함께 찾는 경복궁 화장실의 비밀",
-     "start": null,
-     "date": "2026-09-09",
-     "priceText": "무료",
-     "statusText": "예약마감",
-     "anchor": false
-    }
-   ],
-   "photo": {
-    "card": "media/d6f2e8750d38fcbf79f8-card.jpg",
-    "thumb": "media/d6f2e8750d38fcbf79f8-thumb.jpg",
-    "tone": "#303b55",
-    "credit": "서울시 교육 공공서비스예약"
-   }
-  },
-  {
    "id": "ev-57c15b5c49",
    "title": "[한강생태탐사교실] 잠원한강공원 생태탐사",
    "kicker": "한강생태탐사교실",
@@ -3910,7 +3578,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "잠원한강공원 자연학습장",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -3975,7 +3643,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "6c267df050b1",
@@ -4004,7 +3672,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S260927232104670812",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[한강생태탐사교실] 잠원한강공원 생태탐사",
      "start": null,
      "date": "2026-09-27",
@@ -4073,7 +3741,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "은평구 향림도시농업체험원",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -4146,7 +3814,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "8dce4147f641",
@@ -4171,7 +3839,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S260923134546425679",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "은평구 반려식물클리닉(10~12월)",
      "start": null,
      "date": "2026-09-28",
@@ -4240,7 +3908,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "온라인",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -4309,7 +3977,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "d76a9ff3fb6d",
@@ -4336,7 +4004,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261006150514811238",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[12월 온라인] 2026 대시민 정비사업 아카데미(12/16)",
      "start": null,
      "date": "2026-10-06",
@@ -4405,7 +4073,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "온라인",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -4474,7 +4142,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "36c4f4437b54",
@@ -4501,7 +4169,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261006145836706561",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[12월 온라인] 2026 대시민 정비사업 아카데미(12/15)",
      "start": null,
      "date": "2026-10-06",
@@ -4570,7 +4238,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "온라인",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -4639,7 +4307,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "341d9647e839",
@@ -4666,7 +4334,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261006142933644972",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[12월 온라인] 2026 대시민 정비사업 아카데미(12/14)",
      "start": null,
      "date": "2026-10-06",
@@ -4735,7 +4403,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "온라인",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -4804,7 +4472,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "98edea361164",
@@ -4833,7 +4501,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261006132933468792",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[12월 온라인] 2026 대시민 정비사업 아카데미(12/10)",
      "start": null,
      "date": "2026-10-06",
@@ -4902,7 +4570,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "온라인",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -4971,7 +4639,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "7494a71bcd6a",
@@ -5000,7 +4668,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261013104809822247",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[12월 온라인] 2026 대시민 정비사업 아카데미(12/9)",
      "start": null,
      "date": "2026-10-13",
@@ -5069,7 +4737,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "공사비120센터",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -5126,7 +4794,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "32733e9402d8",
@@ -5158,7 +4826,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261018190055002887",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "공사비120센터(시공사 선정 및 공사비 관련 상담 : 전문상담 요청 시 관련 자료를 반드시 첨부해 주시기 바랍니다.)",
      "start": null,
      "date": "2026-10-18",
@@ -5233,7 +4901,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "불암산 나비정원",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "paid",
     "amount": 5000,
@@ -5303,7 +4971,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "7089124e4db9",
@@ -5332,7 +5000,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261024103358770720",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "(토,일) 12월 불암산나비정원 곤충아카데미 -장수풍뎅이 표본교실-",
      "start": null,
      "date": "2026-11-02",
@@ -5407,7 +5075,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "동대문구청 서울한방진흥센터",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -5472,7 +5140,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "beb172d22b18",
@@ -5500,7 +5168,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261109150022261315",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[학술세미나] 한의학 전통문화의 AI디지털 대전환",
      "start": null,
      "date": "2026-11-09",
@@ -5575,7 +5243,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울로봇인공지능과학관",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "paid",
     "amount": 5000
@@ -5652,7 +5320,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "9b3989f523eb",
@@ -5681,7 +5349,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261107164740322241",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[평일/성인] 겨울밤, 뱅쇼 한 잔과 나누는 장면들: 영화로 보는 AI와 로봇",
      "start": null,
      "date": "2026-11-10",
@@ -5757,7 +5425,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울영화센터 4층 시네마라운지",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -5819,7 +5487,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "0478b654701a",
@@ -5844,7 +5512,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160216",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "[서울영화센터 x 럭키비디오스토어] LVS MOVIE CLUB - mini- 청년독립영화 미니상영회",
      "start": null,
      "date": "2026-11-11",
@@ -5913,7 +5581,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "한성백제박물관",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:26+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -5994,7 +5662,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:26+09:00",
    "changes": [],
    "conflicts": [],
    "series": "25af41f250fa",
@@ -6027,7 +5695,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261109140548424901",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:26+09:00",
      "title": "[한성백제박물관] 특별전 연계 교육 \u003c기록으로 보는 우리 가족 이야기\u003e",
      "start": null,
      "date": "2026-11-16",
@@ -6096,7 +5764,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "청와대 사랑채 1층",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -6133,7 +5801,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "3835341af500",
@@ -6158,7 +5826,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160146",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "2026 청와대 사랑채 국민화합 체험형 문화프로그램 [배우와 함께하는 참여형 전시 투어]",
      "start": null,
      "date": "2026-11-18",
@@ -6227,7 +5895,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울한방진흥센터",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -6284,7 +5952,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "d8e1f8bde491",
@@ -6317,7 +5985,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261117161357239439",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[무료] 한방북토크 :『500년 전의 조선사람들, 펜데믹에 할퀴다』역사 속 전염병을 통해 만나는 조선 사람들의 삶과 건강 이야기",
      "start": null,
      "date": "2026-11-18",
@@ -6386,7 +6054,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "파믹스가든",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -6447,7 +6115,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "67248c31c17c",
@@ -6476,7 +6144,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261119105409235644",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "(강동구) 반려식물 클리닉 방문예약(12월)",
      "start": null,
      "date": "2026-11-19",
@@ -6545,7 +6213,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "문화실험공간 호수",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -6619,7 +6287,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "1ef255c02b71",
@@ -6648,7 +6316,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261115102750586463",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "문화실험공간 호수 [월간 호수랩 12월] \u003c김나연 작가와 스마트폰 카메라 완전 정복! 브이! 인생샷 나가요!\u003e",
      "start": null,
      "date": "2026-11-20",
@@ -6717,7 +6385,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울숲 군마상",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -6758,7 +6426,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "4a149ca1af9d",
@@ -6787,7 +6455,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261118164457493480",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "서울숲, 정원이 즐겁다(겨울 나무)",
      "start": null,
      "date": "2026-11-20",
@@ -6856,7 +6524,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "길동생태공원",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:26+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -6897,7 +6565,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:26+09:00",
    "changes": [],
    "conflicts": [],
    "series": "0a9120bd4088",
@@ -6926,7 +6594,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261120100310146977",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:26+09:00",
      "title": "2026유아생태학교(12월,겨울나기, 실내외진행)",
      "start": null,
      "date": "2026-11-20",
@@ -6995,7 +6663,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "문화실험공간 호수",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -7061,7 +6729,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "720cba413895",
@@ -7093,7 +6761,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261115111016522816",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "문화실험공간 호수 [월간 호수랩 12월] 아동\u003c김나연 작가와 호수 사진 탐험대\u003e",
      "start": null,
      "date": "2026-11-20",
@@ -7136,165 +6804,6 @@ window.NEXTBIRD_SNAPSHOT = {
    }
   },
   {
-   "id": "ev-bae33d6bed",
-   "title": "문화실험공간 호수 [월간 호수랩 12월] 김튜달 작가와 12월 디지털 드로잉 수집 일기 : 크리스마스 오브제편",
-   "kicker": null,
-   "displayTitle": "문화실험공간 호수 [월간 호수랩 12월] 김튜달 작가와 12월 디지털 드로잉 수집 일기 : 크리스마스 오브제편",
-   "topic": "learn",
-   "start": "2026-11-20T00:00:00+09:00",
-   "end": null,
-   "endDate": "2026-12-31",
-   "timeKnown": false,
-   "timeNote": "14:00–16:00",
-   "join": {
-    "kind": "official",
-    "label": "서울시 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261119144937518348",
-    "login": true
-   },
-   "curated": null,
-   "geo": {
-    "lat": 37.51032,
-    "lng": 127.10109
-   },
-   "mode": "offline",
-   "region": "서울 송파",
-   "venue": "문화실험공간 호수",
-   "host": null,
-   "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
-   "price": {
-    "kind": "free",
-    "amount": 0
-   },
-   "priceDisputed": false,
-   "lifecycle": "scheduled",
-   "application": {
-    "state": "open",
-    "method": "서울시 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261119144937518348",
-    "verified": true
-   },
-   "sessions": [],
-   "alsoListed": [],
-   "image": {
-    "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795137412506EM412Z9LZAOGJ9LZ6TKFW2BPT",
-    "sourceId": "seoul-education",
-    "mode": "crop"
-   },
-   "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261119144937518348",
-   "relatedUrl": null,
-   "facts": [
-    [
-     "대상",
-     "제한없음(초등 고학년 이상 누구나)"
-    ],
-    [
-     "접수",
-     "11월 20일 11:00 – 12월 20일 00:00"
-    ],
-    [
-     "문의",
-     "02-3431-9784"
-    ]
-   ],
-   "periodKind": "operating",
-   "alsoOnline": false,
-   "program": {
-    "rows": [
-     [
-      "비용",
-      "1"
-     ],
-     [
-      "문의",
-      "02-3431-9784"
-     ]
-    ],
-    "items": [],
-    "itemsTitle": null,
-    "from": {
-     "kind": "notice"
-    }
-   },
-   "past": false,
-   "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
-   "changes": [],
-   "conflicts": [],
-   "series": "f3915d616dfd",
-   "anchorSource": "seoul-education",
-   "editorial": false,
-   "note": null,
-   "about": {
-    "kind": "source",
-    "intro": [
-     "크리스마스를 특별하게 기념하는 방식, 미션!",
-     "이번 미션은 일러스트 작가로 활동 중인 김튜달 작가님과 함께합니다.",
-     "크리스마스 시즌이 다가오면 트리를 꾸미고 싶어지죠?"
-    ],
-    "notes": [
-     "아이패드, 갤럭시 탭 등 패드로 진행되는 디지털 드로잉 프로그램입니다.",
-     "수업 신청 인원이 4인 미만일 경우 폐강 됩니다.",
-     "수업일 3일 전까지 취소가능 하며 이후 재료비 환불 불가 합니다."
-    ],
-    "more": true,
-    "sourceName": "서울시 교육 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261119144937518348"
-   },
-   "cover": {
-    "src": "assets/covers/learn.svg",
-    "alt": ""
-   },
-   "provenance": [
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S261119144937518348",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
-     "title": "문화실험공간 호수 [월간 호수랩 12월] 김튜달 작가와 12월 디지털 드로잉 수집 일기 : 크리스마스 오브제편",
-     "start": null,
-     "date": "2026-11-20",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": true
-    },
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S261119144937518348",
-     "capturedAt": "2026-12-06T18:36:35+09:00",
-     "title": "문화실험공간 호수 [월간 호수랩 12월] 김튜달 작가와 12월 디지털 드로잉 수집 일기 : 크리스마스 오브제편",
-     "start": null,
-     "date": "2026-11-20",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": false
-    },
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S261119144937518348",
-     "capturedAt": "2026-12-06T18:07:23+09:00",
-     "title": "문화실험공간 호수 [월간 호수랩 12월] 김튜달 작가와 12월 디지털 드로잉 수집 일기 : 크리스마스 오브제편",
-     "start": null,
-     "date": "2026-11-20",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": false
-    }
-   ],
-   "photo": {
-    "card": "media/4d4215d2eb1d291cf9c6-card.jpg",
-    "thumb": "media/4d4215d2eb1d291cf9c6-thumb.jpg",
-    "tone": "#3d362b",
-    "credit": "서울시 교육 공공서비스예약"
-   }
-  },
-  {
    "id": "ev-6539cc1c5c",
    "title": "(서울숲)카드로 배우는 정원속 나무친구들/12월",
    "kicker": "서울숲",
@@ -7327,7 +6836,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울숲 커뮤니티센터 1층",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "paid",
     "amount": 2000,
@@ -7393,7 +6902,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "9086ce5bb08d",
@@ -7424,7 +6933,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S260123134318852685",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "(서울숲)카드로 배우는 정원속 나무친구들/12월",
      "start": null,
      "date": "2026-11-23",
@@ -7493,7 +7002,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울숲 군마상",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -7566,7 +7075,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "09ea0817f8bc",
@@ -7597,7 +7106,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261123110137974224",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "(서울숲) 정원이 즐겁다(토) / 12월",
      "start": null,
      "date": "2026-11-23",
@@ -7672,7 +7181,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울청년센터 관악 청년문화공간 신림동쓰리룸",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -7737,7 +7246,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "56ea3ec0e02b",
@@ -7770,7 +7279,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261124162329934640",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[서울청년센터 관악 신림동쓰리룸] 공기업 완벽분석 취업전략 특강",
      "start": null,
      "date": "2026-11-24",
@@ -7839,7 +7348,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울숲 칠엽수 마당",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -7916,7 +7425,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "ee9f348adcdb",
@@ -7948,7 +7457,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261123130101786768",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "(서울숲) 정원이 즐겁다(수, 10시/ 금, 10시) / 12월",
      "start": null,
      "date": "2026-11-25",
@@ -8017,7 +7526,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "매헌시민의숲 관리사무소 앞",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -8074,7 +7583,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "fc86748be091",
@@ -8099,7 +7608,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261123130846634529",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "(매헌시민의숲)(목금,10시)조물조물 만들기 숲유치원(단체)/12월",
      "start": null,
      "date": "2026-11-25",
@@ -8168,7 +7677,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "산악문화체험센터\u003e반딧불이생태관",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:26+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -8260,7 +7769,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:26+09:00",
    "changes": [],
    "conflicts": [],
    "series": "132c086205c8",
@@ -8288,7 +7797,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261124093150069119",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:26+09:00",
      "title": "[월드컵공원] 꽁지 불빛 반딧불이 해설(12월)",
      "start": null,
      "date": "2026-11-25",
@@ -8357,7 +7866,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "동대문구 반려식물클리닉",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -8410,7 +7919,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "c56564e7f702",
@@ -8439,7 +7948,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261125161046843794",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "동대문구 반려식물클리닉(12월)",
      "start": null,
      "date": "2026-11-26",
@@ -8482,6 +7991,119 @@ window.NEXTBIRD_SNAPSHOT = {
    }
   },
   {
+   "id": "ev-48e74edbe1",
+   "title": "국립극장 마당놀이 [춘풍처도 온다]",
+   "kicker": null,
+   "displayTitle": "국립극장 마당놀이 [춘풍처도 온다]",
+   "topic": "music",
+   "start": "2026-11-27T00:00:00+09:00",
+   "end": null,
+   "endDate": "2027-01-24",
+   "timeKnown": false,
+   "timeNote": "화·수·목·토·일·공휴일 15:00 | 금 19:30",
+   "join": {
+    "kind": "ticket",
+    "label": "NOL 티켓",
+    "url": "https://nol.yanolja.com/ticket/products/26009842",
+    "login": true
+   },
+   "curated": null,
+   "geo": {
+    "lat": 37.55199,
+    "lng": 126.99927
+   },
+   "mode": "offline",
+   "region": "서울 중구",
+   "venue": "국립극장 하늘극장",
+   "host": "국립극장",
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
+   "price": {
+    "kind": "paid",
+    "amount": 70000
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "see_source",
+    "method": null,
+    "url": null,
+    "verified": false
+   },
+   "sessions": [],
+   "alsoListed": [],
+   "image": {
+    "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=41b1e5094b194830b912c4b159f2d6e7\u0026thumb=Y",
+    "sourceId": "seoul-culture",
+    "mode": "crop"
+   },
+   "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160450\u0026menuNo=200008",
+   "relatedUrl": "https://nol.yanolja.com/ticket/products/26009842",
+   "facts": [
+    [
+     "대상",
+     "초등학생 이상 관람가"
+    ],
+    [
+     "요금",
+     "전석 70,000원"
+    ],
+    [
+     "문의",
+     "02-2280-4114"
+    ]
+   ],
+   "periodKind": null,
+   "alsoOnline": false,
+   "program": null,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "6b850926e2a4",
+   "anchorSource": "seoul-culture",
+   "editorial": false,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "intro": [
+     "재산 탕진한 한량 춘풍!",
+     "이번엔 평양에서 사고를 치다!",
+     "부모에게 물려받은 재산을 모두 날린 춘풍."
+    ],
+    "notes": [],
+    "more": false,
+    "sourceName": "서울시 문화행사 정보",
+    "url": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160450\u0026menuNo=200008"
+   },
+   "cover": {
+    "src": "assets/covers/music.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "seoul-culture",
+     "sourceName": "서울시 문화행사 정보",
+     "tier": "public",
+     "key": "seoul-culture/c160450",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
+     "title": "국립극장 마당놀이 [춘풍처도 온다]",
+     "start": null,
+     "date": "2026-11-27",
+     "priceText": "유료",
+     "statusText": "주최측확인",
+     "anchor": true
+    }
+   ],
+   "photo": {
+    "card": "media/b183aa76b43d2d6493ea-8c49474c5a-v1-card.jpg",
+    "thumb": "media/b183aa76b43d2d6493ea-8c49474c5a-v1-thumb.jpg",
+    "tone": "#553530",
+    "credit": "서울시 문화행사 정보"
+   }
+  },
+  {
    "id": "ev-f637114043",
    "title": "[강서습지] 한강공원의 새(양화한강공원)",
    "kicker": "강서습지",
@@ -8508,7 +8130,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "양화한강공원",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -8557,7 +8179,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "c407691b0f54",
@@ -8586,7 +8208,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261127094256947273",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[강서습지] 한강공원의 새(양화한강공원)",
      "start": null,
      "date": "2026-11-27",
@@ -8661,7 +8283,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울로봇인공지능과학관",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "paid",
     "amount": 40000,
@@ -8739,7 +8361,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "80465ce1911e",
@@ -8768,7 +8390,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261128155611574187",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[방학특강/ 중학생] 라임 윈터스쿨 : 로봇손반, 메디컬반, 데이터반, 파이썬반",
      "start": null,
      "date": "2026-11-28",
@@ -8837,7 +8459,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울청년센터 은평",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -8918,7 +8540,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "b8f440d22c20",
@@ -8951,7 +8573,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261130092938380491",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "서울청년센터 은평 12월 티톡 \u003c소소한 연말, 마음나눔 티톡\u003e참여자 모집",
      "start": null,
      "date": "2026-11-30",
@@ -9020,7 +8642,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울청년센터 노원",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -9093,7 +8715,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "abc328b20612",
@@ -9122,7 +8744,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261130132830877566",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[서울청년센터노원] 12월 청동이 같이서기 튜토리얼 주거편 - 청동이의 취향 가득 살림 공방! 타일 트레이\u0026냄비받침 만들기 참여자 모집",
      "start": null,
      "date": "2026-11-30",
@@ -9191,7 +8813,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울청년센터 노원",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -9264,7 +8886,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "19f93ac3e081",
@@ -9297,7 +8919,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261130103557661809",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[서울청년센터노원] 12월 어서와 청동이 \u003c우리 지금 만나 일(1)단 만나 -크리스마스 베이킹 편\u003e 참여자 모집",
      "start": null,
      "date": "2026-11-30",
@@ -9366,7 +8988,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "레드로드예술실험센터",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -9431,7 +9053,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "c842c139c0c4",
@@ -9460,7 +9082,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261201140519973949",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "명사초청 특별 강연 - 사람과 도시를 바꾸는 생각 (레드로드예술실험센터)",
      "start": null,
      "date": "2026-12-01",
@@ -9536,7 +9158,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "아르코꿈밭극장",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -9602,7 +9224,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "a376fb64425e",
@@ -9627,7 +9249,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160314",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "[청소년극 단막극 연작] 동물X사람X공룡",
      "start": null,
      "date": "2026-12-01",
@@ -9696,7 +9318,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "양천도시농업공원 도시농업지원센터",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -9753,7 +9375,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "4ac7c350ffe3",
@@ -9782,7 +9404,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261201083234223229",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "양천구반려식물클리닉(12월)",
      "start": null,
      "date": "2026-12-01",
@@ -9857,7 +9479,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "강북청년창업마루",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -9922,7 +9544,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "eb12e46217e8",
@@ -9954,7 +9576,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261202172208369894",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[서울청년센터 강북] 12월 티톡: 크리스마스 리스 만들기 참여자 모집",
      "start": null,
      "date": "2026-12-01",
@@ -10023,7 +9645,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "메이커스쿨 도봉",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -10088,7 +9710,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "1b4eada56456",
@@ -10115,7 +9737,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261112170357812142",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "(월,수,금) 메이커스쿨 도봉 '4차산업교구' 프로그램",
      "start": null,
      "date": "2026-12-02",
@@ -10158,6 +9780,118 @@ window.NEXTBIRD_SNAPSHOT = {
    }
   },
   {
+   "id": "ev-9b7a028278",
+   "title": "JCC 건축탐방 : 안도 타다오 건축을 읽다",
+   "kicker": null,
+   "displayTitle": "JCC 건축탐방 : 안도 타다오 건축을 읽다",
+   "topic": "learn",
+   "start": "2026-12-02T00:00:00+09:00",
+   "end": null,
+   "endDate": "2027-01-26",
+   "timeKnown": false,
+   "timeNote": "매주 화요일 10:00, 14:00",
+   "join": {
+    "kind": "ticket",
+    "label": "NOL 티켓",
+    "url": "https://nol.yanolja.com/ticket/products/26006585",
+    "login": true
+   },
+   "curated": null,
+   "geo": {
+    "lat": 37.58718,
+    "lng": 127.00189
+   },
+   "mode": "offline",
+   "region": "서울 종로",
+   "venue": "JCC재능아트센터, 재능크리에이티브센터",
+   "host": null,
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
+   "price": {
+    "kind": "paid",
+    "amount": null,
+    "see": "facts"
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "see_source",
+    "method": null,
+    "url": null,
+    "verified": false
+   },
+   "sessions": [],
+   "alsoListed": [],
+   "image": {
+    "url": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=5f69e5865c0e483aaa0798b4d8878ea2\u0026thumb=Y",
+    "sourceId": "seoul-culture",
+    "mode": "crop"
+   },
+   "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160439\u0026menuNo=200011",
+   "relatedUrl": "https://nol.yanolja.com/ticket/products/26006585",
+   "facts": [
+    [
+     "대상",
+     "누구나"
+    ],
+    [
+     "요금",
+     "1인 18,000원 (건축 스토리북 포함 시 23,000원)"
+    ],
+    [
+     "문의",
+     "02-2138-7373"
+    ]
+   ],
+   "periodKind": null,
+   "alsoOnline": false,
+   "program": null,
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "1287b4bf5c35",
+   "anchorSource": "seoul-culture",
+   "editorial": false,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "intro": [
+     "세계적인 건축 거장, 안도 타다오가 설계한 JCC 재능문화센터 건물을 탐방하는 프로그램입니다."
+    ],
+    "notes": [],
+    "more": false,
+    "sourceName": "서울시 문화행사 정보",
+    "url": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160439\u0026menuNo=200011"
+   },
+   "cover": {
+    "src": "assets/covers/learn.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "seoul-culture",
+     "sourceName": "서울시 문화행사 정보",
+     "tier": "public",
+     "key": "seoul-culture/c160439",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
+     "title": "JCC 건축탐방 : 안도 타다오 건축을 읽다",
+     "start": null,
+     "date": "2026-12-02",
+     "priceText": "유료",
+     "statusText": "주최측확인",
+     "anchor": true
+    }
+   ],
+   "photo": {
+    "card": "media/d1be146c34152cde8110-d470e665d3-v1-card.jpg",
+    "thumb": "media/d1be146c34152cde8110-d470e665d3-v1-thumb.jpg",
+    "tone": "#403f46",
+    "credit": "서울시 문화행사 정보"
+   }
+  },
+  {
    "id": "ev-a622633e5d",
    "title": "서울청년센터 관악 신림동쓰리룸 \u003c가죽 키링 공예 클래스\u003e",
    "kicker": null,
@@ -10184,7 +9918,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울청년센터 관악 청년문화공간 신림동쓰리룸",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -10257,7 +9991,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "1cff2444b88a",
@@ -10288,7 +10022,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261202162825205313",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "서울청년센터 관악 신림동쓰리룸 \u003c가죽 키링 공예 클래스\u003e",
      "start": null,
      "date": "2026-12-02",
@@ -10357,7 +10091,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울청년센터 마포",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -10418,7 +10152,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "c18b81108586",
@@ -10450,7 +10184,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261202114339016280",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[서울청년센터 마포] 만들기는 핑계고 : 취창업 티톡 프로그램 참여자 모집",
      "start": null,
      "date": "2026-12-02",
@@ -10519,7 +10253,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울청년센터 강서",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -10576,7 +10310,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "539332de1e69",
@@ -10604,7 +10338,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261202100543025752",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[서울청년센터 강서] 12월 테마상담: 1:1 진로전문가 연계",
      "start": null,
      "date": "2026-12-02",
@@ -10679,7 +10413,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울청년센터 관악 청년문화공간 신림동쓰리룸",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -10740,7 +10474,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "c99b4b06c5ef",
@@ -10771,7 +10505,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261202105621398056",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "서울청년센터 관악 신림동쓰리룸 \u003c미리 크리스마스 소품 만들기\u003e 참여자 모집",
      "start": null,
      "date": "2026-12-02",
@@ -10840,7 +10574,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울청년센터 관악 청년문화공간 신림동쓰리룸",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -10913,7 +10647,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "495e7bf4fbb1",
@@ -10944,7 +10678,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261202164028665770",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "서울청년센터 관악 신림동쓰리룸 \u003c비누 공예 클래스\u003e",
      "start": null,
      "date": "2026-12-02",
@@ -11019,7 +10753,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "대학로 소극장 예술공간 혜화 B1",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": 40000,
@@ -11061,7 +10795,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "bc5958a5f96d",
@@ -11086,7 +10820,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160227",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "연극 [카즈오カズオ]",
      "start": null,
      "date": "2026-12-03",
@@ -11129,187 +10863,6 @@ window.NEXTBIRD_SNAPSHOT = {
    }
   },
   {
-   "id": "ev-a347af3425",
-   "title": "서울특별시 \"신세계센트럴과 함께하는 청년 커피 창업 교육 \"12월 참여자 모집",
-   "kicker": null,
-   "displayTitle": "서울특별시 \"신세계센트럴과 함께하는 청년 커피 창업 교육 \"12월 참여자 모집",
-   "topic": "learn",
-   "start": "2026-12-03T00:00:00+09:00",
-   "end": null,
-   "endDate": "2026-12-17",
-   "timeKnown": false,
-   "timeNote": "12월 17일(목) 13:00–16:30",
-   "join": {
-    "kind": "official",
-    "label": "서울시 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202164754173542",
-    "login": true
-   },
-   "curated": {
-    "at": "2026-12-06T20:16:05+09:00",
-    "exclude": false,
-    "fields": [
-     "timeNote"
-    ]
-   },
-   "geo": {
-    "lat": 37.50644,
-    "lng": 127.00683
-   },
-   "mode": "offline",
-   "region": "서울 서초",
-   "venue": "청년COFFEE LAB(고속터미널 경부선 하차",
-   "host": null,
-   "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
-   "price": {
-    "kind": "free",
-    "amount": 0
-   },
-   "priceDisputed": false,
-   "lifecycle": "scheduled",
-   "application": {
-    "state": "open",
-    "method": "서울시 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202164754173542",
-    "verified": true
-   },
-   "sessions": [],
-   "alsoListed": [],
-   "image": {
-    "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796198164170Z28OIKFP109AE00ZV0EZKTKCG",
-    "sourceId": "seoul-education",
-    "mode": "crop"
-   },
-   "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202164754173542",
-   "relatedUrl": null,
-   "facts": [
-    [
-     "대상",
-     "청년(19~39세 서울 거주 청년)"
-    ],
-    [
-     "접수",
-     "12월 3일 00:01 – 12월 13일 23:59"
-    ],
-    [
-     "문의",
-     "02-2133-6592"
-    ]
-   ],
-   "periodKind": "operating",
-   "alsoOnline": false,
-   "program": {
-    "rows": [
-     [
-      "일시",
-      "2026년 12월 17일(목) 13:00~16:30"
-     ],
-     [
-      "장소",
-      "청년 COFFEE LAB (고속터미널 경부선 하차장 2층)"
-     ],
-     [
-      "신청",
-      "2026년 12월 3일(목) 부터 선착순 마감"
-     ],
-     [
-      "신청",
-      "서울시 공공서비스예약 누리집 온라인 신청"
-     ],
-     [
-      "비용",
-      "무료 (단, 교육 시 필요한 원두 비용은 개인 부담)"
-     ],
-     [
-      "강사",
-      "청년커피랩 출신 창업자"
-     ],
-     [
-      "강사",
-      "전문 강사"
-     ]
-    ],
-    "items": [],
-    "itemsTitle": null,
-    "from": {
-     "kind": "notice"
-    }
-   },
-   "past": false,
-   "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
-   "changes": [],
-   "conflicts": [],
-   "series": "066a42952a17",
-   "anchorSource": "seoul-education",
-   "editorial": false,
-   "note": null,
-   "about": {
-    "kind": "source",
-    "intro": [
-     "서울 거주 청년들을 위한 특별한 기회!",
-     "커피 창업을 꿈꾸는 분들을 위해 실무 중심의 교육을 제공합니다.",
-     "창업 멘토링부터 로스팅 및 핸드드립 실습까지, 직접 경험하며 배울 수 있는 프로그램입니다."
-    ],
-    "notes": [],
-    "more": false,
-    "sourceName": "서울시 교육 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202164754173542"
-   },
-   "cover": {
-    "src": "assets/covers/learn.svg",
-    "alt": ""
-   },
-   "provenance": [
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S261202164754173542",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
-     "title": "서울특별시 \"신세계센트럴과 함께하는 청년 커피 창업 교육 \"12월 참여자 모집",
-     "start": null,
-     "date": "2026-12-03",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": true
-    },
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S261202164754173542",
-     "capturedAt": "2026-12-06T18:36:35+09:00",
-     "title": "서울특별시 \"신세계센트럴과 함께하는 청년 커피 창업 교육 \"12월 참여자 모집",
-     "start": null,
-     "date": "2026-12-03",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": false
-    },
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S261202164754173542",
-     "capturedAt": "2026-12-06T18:07:23+09:00",
-     "title": "서울특별시 \"신세계센트럴과 함께하는 청년 커피 창업 교육 \"12월 참여자 모집",
-     "start": null,
-     "date": "2026-12-03",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": false
-    }
-   ],
-   "photo": {
-    "card": "media/6c9419a2b25f2ed4da6f-card.jpg",
-    "thumb": "media/6c9419a2b25f2ed4da6f-thumb.jpg",
-    "tone": "#454040",
-    "credit": "서울시 교육 공공서비스예약"
-   }
-  },
-  {
    "id": "ev-59500db549",
    "title": "중랑구 환경교육센터 '초등 생태 교실,나무열매'",
    "kicker": null,
@@ -11336,7 +10889,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "중랑구 환경교육센터",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -11377,7 +10930,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "d28d24677045",
@@ -11402,7 +10955,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261204152733550681",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "중랑구 환경교육센터 '초등 생태 교실,나무열매'",
      "start": null,
      "date": "2026-12-04",
@@ -11471,7 +11024,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "중랑구 환경교육센터",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -11512,7 +11065,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "d416b23721ad",
@@ -11537,7 +11090,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261204153616182584",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "중랑구 환경교육센터 '겨울 한정! 새들의 급식실'",
      "start": null,
      "date": "2026-12-04",
@@ -11612,7 +11165,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울청년센터 관악 청년문화공간 신림동쓰리룸",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -11681,7 +11234,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "d9f677ca8800",
@@ -11714,7 +11267,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261204141827888125",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[서울청년센터 관악 신림동쓰리룸] 최신 취업트렌드 취업전략 특강",
      "start": null,
      "date": "2026-12-04",
@@ -11789,7 +11342,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "노원수학문화관",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -11875,7 +11428,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "5e04cb24391b",
@@ -11904,7 +11457,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261204162936277102",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "[12/10(목) 11:00] 어른들을 위한 수학공방",
      "start": null,
      "date": "2026-12-04",
@@ -11973,7 +11526,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "중랑구 환경교육센터",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -12014,7 +11567,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "11597ff70505",
@@ -12039,7 +11592,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261204151741064792",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "중랑구 환경교육센터 '시작이 반, 당신을 위한 제로웨이스트 라이프'",
      "start": null,
      "date": "2026-12-04",
@@ -12114,7 +11667,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울어린이대공원 녹색교실",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "paid",
     "amount": 3000,
@@ -12184,7 +11737,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "cc8cd7efb35a",
@@ -12217,7 +11770,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261202103650534650",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "12/12(토) 서울어린이대공원 자연생태 체험교실_솟대에 대하여 알아보기- 보호자 동반, 오전 오후 각1회 운영",
      "start": null,
      "date": "2026-12-04",
@@ -12286,7 +11839,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "중랑구 환경교육센터",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -12327,7 +11880,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "45894fa45cef",
@@ -12352,7 +11905,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261205094007570681",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "중랑구 환경교육센터 '자연과 사람을 잇는 환경교육자의 길'",
      "start": null,
      "date": "2026-12-05",
@@ -12421,7 +11974,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "중랑구 환경교육센터",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -12462,7 +12015,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "54f766760927",
@@ -12487,7 +12040,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261205141428349058",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "중랑구 환경교육센터 '어둠이 주는 선물'",
      "start": null,
      "date": "2026-12-05",
@@ -12556,7 +12109,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "중랑구 환경교육센터",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -12597,7 +12150,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
    "changes": [],
    "conflicts": [],
    "series": "b1aaa2921882",
@@ -12622,7 +12175,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 교육 공공서비스예약",
      "tier": "public",
      "key": "seoul-education/S261204154455153068",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
      "title": "중랑구 환경교육센터 '보드게임으로 배우는 환경: 탄소중립'",
      "start": null,
      "date": "2026-12-05",
@@ -12698,7 +12251,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "용산역사박물관 1층 로비",
    "host": "용산구청",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -12735,7 +12288,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": true,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "4b708b0c8c2b",
@@ -12760,7 +12313,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160369",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "[용산역사박물관] 월간 청음회_12월 청음회",
      "start": "2026-12-06T15:00:00+09:00",
      "date": "2026-12-06",
@@ -12797,6 +12350,139 @@ window.NEXTBIRD_SNAPSHOT = {
    ]
   },
   {
+   "id": "ev-20b129f834",
+   "title": "[서울청년센터성북] 12월 티톡 나의 겨울에 꽃이 피는 날",
+   "kicker": "서울청년센터성북",
+   "displayTitle": "12월 티톡 나의 겨울에 꽃이 피는 날",
+   "topic": "learn",
+   "start": "2026-12-07T00:00:00+09:00",
+   "end": null,
+   "endDate": "2026-12-16",
+   "timeKnown": false,
+   "timeNote": "15:00–21:00",
+   "join": {
+    "kind": "official",
+    "label": "서울시 공공서비스예약",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261207085120593860",
+    "login": true
+   },
+   "curated": null,
+   "geo": {
+    "lat": 37.59442,
+    "lng": 127.03548
+   },
+   "mode": "offline",
+   "region": "서울 성북",
+   "venue": "서울청년센터 성북",
+   "host": null,
+   "startDisputed": false,
+   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
+   "price": {
+    "kind": "free",
+    "amount": 0
+   },
+   "priceDisputed": false,
+   "lifecycle": "scheduled",
+   "application": {
+    "state": "open",
+    "method": "서울시 공공서비스예약",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261207085120593860",
+    "verified": true
+   },
+   "sessions": [],
+   "alsoListed": [],
+   "image": {
+    "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796617276989RRDM5ZYFP6UU5PZL1WSFY234J",
+    "sourceId": "seoul-education",
+    "mode": "crop"
+   },
+   "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261207085120593860",
+   "relatedUrl": null,
+   "facts": [
+    [
+     "대상",
+     "청년"
+    ],
+    [
+     "접수",
+     "12월 7일 09:00 – 12월 11일 13:00"
+    ]
+   ],
+   "periodKind": "operating",
+   "alsoOnline": false,
+   "program": {
+    "rows": [
+     [
+      "일시",
+      "12월 15일(화) 15:00~16:30"
+     ],
+     [
+      "대상",
+      "한 해의 마무리를 또래 청년들과 함께하고 싶은 청년 누구나"
+     ],
+     [
+      "인원",
+      "총 48명(회차당 12명) *1인당 1회 참여 가능"
+     ],
+     [
+      "신청",
+      "12월 11일(금) 13:00까지"
+     ]
+    ],
+    "items": [],
+    "itemsTitle": null,
+    "from": {
+     "kind": "notice"
+    }
+   },
+   "past": false,
+   "freshness": "fresh",
+   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
+   "changes": [],
+   "conflicts": [],
+   "series": "dd26bf46c98d",
+   "anchorSource": "seoul-education",
+   "editorial": false,
+   "note": null,
+   "about": {
+    "kind": "source",
+    "intro": [
+     "올 한 해도 참 바쁘게 달려왔죠.",
+     "정신없이 지나온 시간 속에서 잠시 멈춰 나를 위한 따뜻한 시간을 가져보는 건 어떨까요?",
+     "이번 티톡에서는 초록빛 생화와 크리스마스 장식으로 나만의 크리스마스 화병 꽃이를 만들어 볼 예정입니다."
+    ],
+    "notes": [],
+    "more": false,
+    "sourceName": "서울시 교육 공공서비스예약",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261207085120593860"
+   },
+   "cover": {
+    "src": "assets/covers/learn.svg",
+    "alt": ""
+   },
+   "provenance": [
+    {
+     "sourceId": "seoul-education",
+     "sourceName": "서울시 교육 공공서비스예약",
+     "tier": "public",
+     "key": "seoul-education/S261207085120593860",
+     "capturedAt": "2026-12-08T06:10:27+09:00",
+     "title": "[서울청년센터성북] 12월 티톡 나의 겨울에 꽃이 피는 날",
+     "start": null,
+     "date": "2026-12-07",
+     "priceText": "무료",
+     "statusText": "접수중",
+     "anchor": true
+    }
+   ],
+   "photo": {
+    "card": "media/9182a28e5c4975efe09c-edeae50d37-v1-card.jpg",
+    "thumb": "media/9182a28e5c4975efe09c-edeae50d37-v1-thumb.jpg",
+    "tone": "#392d20",
+    "credit": "서울시 교육 공공서비스예약"
+   }
+  },
+  {
    "id": "ev-8590922311",
    "title": "서울한국춤페스티벌",
    "kicker": null,
@@ -12830,7 +12516,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울남산국악당, 남산골한옥마을 천우각 일대",
    "host": "서울특별시 문화본부 문화예술과",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T08:14:58+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:44+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -12905,12 +12591,12 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T08:14:58+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:44+09:00",
    "changes": [],
    "conflicts": [],
    "series": "dc894c6b068b",
    "anchorSource": "kto-festival",
-   "editorial": true,
+   "editorial": false,
    "note": null,
    "about": {
     "kind": "source",
@@ -12933,7 +12619,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "한국관광공사 행사·축제 정보",
      "tier": "public",
      "key": "kto-festival/t4178037",
-     "capturedAt": "2026-12-07T08:14:58+09:00",
+     "capturedAt": "2026-12-08T06:10:44+09:00",
      "title": "서울한국춤페스티벌",
      "start": null,
      "date": "2026-12-07",
@@ -12994,7 +12680,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "금호아트홀 연세",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": 20000
@@ -13035,7 +12721,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "e51470560822",
@@ -13069,7 +12755,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160291",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "강은실 바이올린독주회",
      "start": "2026-12-08T19:30:00+09:00",
      "date": "2026-12-08",
@@ -13138,7 +12824,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "국립국악원 풍류사랑방",
    "host": "국립국악원",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -13175,7 +12861,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "555f8fb32e76",
@@ -13200,7 +12886,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "한국문화정보원 문화정보",
      "tier": "public",
      "key": "kcisa-culture/k409101",
-     "capturedAt": "2026-12-07T06:13:29+09:00",
+     "capturedAt": "2026-12-08T06:13:59+09:00",
      "title": "2026 이민하 피리 독주회",
      "start": null,
      "date": "2026-12-10",
@@ -13213,7 +12899,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160287",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "2026 이민하 피리 독주회",
      "start": "2026-12-10T19:30:00+09:00",
      "date": "2026-12-10",
@@ -13290,7 +12976,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울도서관 생각마루",
    "host": "서울도서관",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -13327,7 +13013,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "9e93ca456f1d",
@@ -13354,7 +13040,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160330",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "[서울도서관] 12월 작가힙톡(Hip-Talk) - (김지수) 극한 생존 시대를 사는 마음의 기술, 의젓함",
      "start": null,
      "date": "2026-12-11",
@@ -13429,7 +13115,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "모두예술극장",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": 30000,
@@ -13471,7 +13157,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "59d6b99d36de",
@@ -13496,7 +13182,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160393",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "공존 CO-Existence",
      "start": null,
      "date": "2026-12-11",
@@ -13539,172 +13225,6 @@ window.NEXTBIRD_SNAPSHOT = {
    }
   },
   {
-   "id": "ev-b5b8b40a66",
-   "title": "서울라이트 광화문",
-   "kicker": null,
-   "displayTitle": "서울라이트 광화문",
-   "topic": "festival",
-   "start": "2026-12-11T00:00:00+09:00",
-   "end": null,
-   "endDate": "2027-01-10",
-   "timeKnown": false,
-   "timeNote": "18:00 ~ 23:00",
-   "join": {
-    "kind": "walk-in",
-    "label": "모든 프로그램 무료 관람",
-    "url": null,
-    "login": null,
-    "curated": true
-   },
-   "curated": {
-    "at": "2026-12-06T21:48:08+09:00",
-    "exclude": false,
-    "fields": [
-     "join"
-    ]
-   },
-   "geo": {
-    "lat": 37.57162,
-    "lng": 126.97679
-   },
-   "mode": "offline",
-   "region": "서울 종로",
-   "venue": "광화문광장 일대",
-   "host": "서울특별시",
-   "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T08:14:52+09:00",
-   "price": {
-    "kind": "free",
-    "amount": 0
-   },
-   "priceDisputed": false,
-   "lifecycle": "scheduled",
-   "application": {
-    "state": "see_source",
-    "method": null,
-    "url": null,
-    "verified": false
-   },
-   "sessions": [],
-   "alsoListed": [],
-   "image": {
-    "url": "https://tong.visitkorea.or.kr/cms/resource/13/4184213_image2_1.jpg",
-    "sourceId": "kto-festival",
-    "mode": "whole"
-   },
-   "sourceUrl": null,
-   "relatedUrl": "https://seoullightgwanghwamun.com/",
-   "facts": [
-    [
-     "요금",
-     "무료"
-    ],
-    [
-     "문의",
-     "02-2133-1936"
-    ]
-   ],
-   "periodKind": null,
-   "alsoOnline": false,
-   "program": {
-    "rows": [],
-    "items": [
-     {
-      "text": "1. 광화문 미디어파사드",
-      "sub": [
-       "〈빛의 교대〉(포바이포), 〈마주치는 시간〉(로와정), 〈하늘-땅-사람〉(홍승혜), 〈데이터 궤적〉(장진승), 〈임계의 낙원〉(람한), 〈INCIDENCE〉(필립 로카)"
-      ]
-     },
-     {
-      "text": "2. 광화문광장 빛 조형물",
-      "sub": [
-       "빛의 발원, 빛의 물길, 빛의 여울, 빛의 구름"
-      ]
-     },
-     {
-      "text": "3. 시민참여 프로그램",
-      "sub": [
-       "모두의 도전(세종문화회관 외벽 미디어파사드), 모두의 소원(해치마당 미디어월)"
-      ]
-     },
-     {
-      "text": "4. 2027 광화문 신년 카운트다운",
-      "sub": [
-       "2026. 12. 31. 22:45 ~ 2027. 1. 1. 00:30 (1시간 45분)"
-      ]
-     }
-    ],
-    "itemsTitle": "행사내용",
-    "from": {
-     "kind": "notice"
-    }
-   },
-   "past": false,
-   "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T08:14:52+09:00",
-   "changes": [],
-   "conflicts": [],
-   "series": "2c21fac4ec2a",
-   "anchorSource": "kto-festival",
-   "editorial": false,
-   "note": null,
-   "about": {
-    "kind": "source",
-    "intro": [
-     "서울라이트 광화문은 서울특별시가 광화문광장 일대에서 개최하는 겨울 미디어아트 축제로, 2026년 5회째를 맞는다.",
-     "올해 주제는 '윤슬 : 시간의 수면(Yunseul : Shimmer of Time)'이다.",
-     "윤슬은 햇빛이나 달빛에 비치어 반짝이는 잔물결을 뜻하는 순우리말이며, 축제는 광화문과 서울에 쌓인 과거·현재·미래와 상상의 시간이 하나의 수면 위에서 반짝이며 섞이는 모습을 빛으로 표현한다."
-    ],
-    "notes": [],
-    "more": false,
-    "sourceName": "한국관광공사 행사·축제 정보",
-    "url": null
-   },
-   "cover": {
-    "src": "assets/covers/festival.svg",
-    "alt": ""
-   },
-   "provenance": [
-    {
-     "sourceId": "kto-festival",
-     "sourceName": "한국관광공사 행사·축제 정보",
-     "tier": "public",
-     "key": "kto-festival/t3073454",
-     "capturedAt": "2026-12-07T08:14:52+09:00",
-     "title": "서울라이트 광화문",
-     "start": null,
-     "date": "2026-12-11",
-     "priceText": "무료",
-     "statusText": "주최측확인",
-     "anchor": true
-    },
-    {
-     "sourceId": "kto-festival",
-     "sourceName": "한국관광공사 행사·축제 정보",
-     "tier": "public",
-     "key": "kto-festival/t3073454",
-     "capturedAt": "2026-12-06T21:16:56+09:00",
-     "title": "서울라이트 광화문",
-     "start": null,
-     "date": "2026-12-11",
-     "priceText": "무료",
-     "statusText": "주최측확인",
-     "anchor": false
-    }
-   ],
-   "photo": {
-    "card": "media/c1377213c5fcdb4c2d2d-a0ee979bb8-v2-w-card.jpg",
-    "thumb": "media/c1377213c5fcdb4c2d2d-a0ee979bb8-v2-w-thumb.jpg",
-    "tone": "#2f2932",
-    "credit": "한국관광공사 행사·축제 정보",
-    "whole": true,
-    "w": 443,
-    "h": 627,
-    "tw": 226,
-    "th": 320
-   }
-  },
-  {
    "id": "ev-fe33a3694e",
    "title": "청계천의 빛",
    "kicker": null,
@@ -13738,7 +13258,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울특별시 중구 청계천 청계광장 일대",
    "host": "경향신문사",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T08:15:08+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:52+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -13775,12 +13295,12 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T08:15:08+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:52+09:00",
    "changes": [],
    "conflicts": [],
    "series": "cd0fb2d33dd0",
    "anchorSource": "kto-festival",
-   "editorial": false,
+   "editorial": true,
    "note": null,
    "about": {
     "kind": "source",
@@ -13804,7 +13324,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "한국관광공사 행사·축제 정보",
      "tier": "public",
      "key": "kto-festival/t2785797",
-     "capturedAt": "2026-12-07T08:15:08+09:00",
+     "capturedAt": "2026-12-08T06:10:52+09:00",
      "title": "청계천의 빛",
      "start": null,
      "date": "2026-12-11",
@@ -13865,7 +13385,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "예술의 전당 IBK기업은행홀",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": null,
@@ -13907,7 +13427,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "ccc411f8cfe9",
@@ -13934,7 +13454,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160203",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "카로스 타악기 앙상블 109회 정기연주회 [크리스마스 이야기]",
      "start": "2026-12-11T19:30:00+09:00",
      "date": "2026-12-11",
@@ -14009,7 +13529,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울돈화문국악당",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": 20000,
@@ -14051,7 +13571,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "e98d2bc7242e",
@@ -14076,7 +13596,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160388",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "김빛나 작곡·아쟁발표회 Meta-message Ⅲ [시간이력지도 TIME GRAPH]",
      "start": "2026-12-11T19:30:00+09:00",
      "date": "2026-12-11",
@@ -14145,7 +13665,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "M극장 (서울특별시 강남구 논현로4길 36 지하)",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -14182,7 +13702,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "f93152525c65",
@@ -14207,7 +13727,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160424",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "[용인민예총] 서로 다른 소리가 하나의 이야기가 되는 공연 [RE:UNI-INTO 예술판-소리Ⅱ]",
      "start": null,
      "date": "2026-12-12",
@@ -14283,7 +13803,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "북서울꿈의숲아트센터 콘서트홀",
    "host": "북서울꿈의숲",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": 20000
@@ -14345,7 +13865,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "b07294961c43",
@@ -14370,7 +13890,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160241",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "[꿈의숲아트센터] 2026 꿈의숲 송년 클래식 만찬 [드림포레스트 키친]",
      "start": "2026-12-12T14:00:00+09:00",
      "date": "2026-12-12",
@@ -14445,7 +13965,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "세실아트홀",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": 20000,
@@ -14487,7 +14007,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "3e3b9ad38f05",
@@ -14512,7 +14032,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160350",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "12.12 : NOEL",
      "start": "2026-12-12T15:30:00+09:00",
      "date": "2026-12-12",
@@ -14581,7 +14101,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서초문화예술회관 아트홀",
    "host": "서초문화원",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -14635,7 +14155,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "b5c08880eccc",
@@ -14664,7 +14184,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160224",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "[서초문화원] 2026 송년음악회 : 크로스오버 콘서트",
      "start": "2026-12-16T19:00:00+09:00",
      "date": "2026-12-16",
@@ -14740,7 +14260,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "세종대극장",
    "host": "세종문화회관",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": null,
@@ -14782,7 +14302,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "e1ba1cddcd50",
@@ -14807,7 +14327,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160419",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "[세종문화회관] 2026 유니버설발레단 [호두까기인형]",
      "start": null,
      "date": "2026-12-17",
@@ -14876,7 +14396,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "소극장 공유 (창경궁로 303)",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": null,
@@ -14918,7 +14438,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "60f4a2cdf107",
@@ -14943,7 +14463,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160195",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "힙합 뮤지컬 [킬링 맥벌스]",
      "start": null,
      "date": "2026-12-17",
@@ -15156,7 +14676,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "소월아트홀",
    "host": "성동문화재단",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": 30000,
@@ -15198,7 +14718,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "4a49c79b6301",
@@ -15227,7 +14747,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160340",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "[성동문화재단] 크리스마스 발레 [호두까기 인형]",
      "start": null,
      "date": "2026-12-18",
@@ -15304,7 +14824,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "서울도서관 1층 생각마루",
    "host": "서울도서관",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -15341,7 +14861,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "3f9f2e9527bb",
@@ -15366,7 +14886,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160364",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "[서울도서관] 12월 작가힙톡(Hip-Talk) - (희정) 어떻게 떠나고, 어떻게 기억될 것인가",
      "start": "2026-12-18T19:00:00+09:00",
      "date": "2026-12-18",
@@ -15435,7 +14955,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "송파문화예술회관",
    "host": "송파구청",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "free",
     "amount": 0
@@ -15472,7 +14992,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "5652e1d91b62",
@@ -15497,7 +15017,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160429",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "[송파구청] 창단30주년 송파구립 민속예술단 특별공연 [항해: 빛으로의여행]",
      "start": null,
      "date": "2026-12-19",
@@ -15573,7 +15093,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "북서울꿈의숲아트센터 퍼포먼스홀",
    "host": "북서울꿈의숲",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": 66000
@@ -15635,7 +15155,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "529763cbe585",
@@ -15660,7 +15180,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "한국문화정보원 문화정보",
      "tier": "public",
      "key": "kcisa-culture/k408773",
-     "capturedAt": "2026-12-07T06:14:23+09:00",
+     "capturedAt": "2026-12-08T06:14:59+09:00",
      "title": "[꿈의숲아트센터] 2026 꿈의숲 시즌콘서트 : Winter Blossom_신인류",
      "start": null,
      "date": "2026-12-19",
@@ -15673,7 +15193,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160240",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "[꿈의숲아트센터] 2026 꿈의숲 시즌콘서트 : Winter Blossom_신인류",
      "start": "2026-12-19T17:00:00+09:00",
      "date": "2026-12-19",
@@ -15742,7 +15262,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "국립국악원 우면당",
    "host": "국립국악원",
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": null,
@@ -15784,7 +15304,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "970888007ea9",
@@ -15809,7 +15329,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "한국문화정보원 문화정보",
      "tier": "public",
      "key": "kcisa-culture/k409134",
-     "capturedAt": "2026-12-07T06:14:35+09:00",
+     "capturedAt": "2026-12-08T06:15:10+09:00",
      "title": "〈첩첩산맥 : 소리의 지형도〉",
      "start": null,
      "date": "2026-12-22",
@@ -15822,7 +15342,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160305",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "첩첩산맥 : 소리의 지형도",
      "start": null,
      "date": "2026-12-22",
@@ -15891,7 +15411,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "영등포아트홀",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": null,
@@ -15933,7 +15453,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "e5201fa78c62",
@@ -15960,7 +15480,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "한국문화정보원 문화정보",
      "tier": "public",
      "key": "kcisa-culture/k389079",
-     "capturedAt": "2026-12-07T06:14:33+09:00",
+     "capturedAt": "2026-12-08T06:15:08+09:00",
      "title": "[서울] 2026 카즈미 타테이시 트리오 내한공연-지브리, 재즈를 만나다",
      "start": null,
      "date": "2026-12-22",
@@ -15973,7 +15493,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c158691",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "2026 카즈미 타테이시 트리오 내한공연-지브리, 재즈를 만나다-(서울)",
      "start": "2026-12-22T19:30:00+09:00",
      "date": "2026-12-22",
@@ -16042,7 +15562,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "강동아트센터 대극장 한강",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": null,
@@ -16084,7 +15604,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "577db797c794",
@@ -16111,7 +15631,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "한국문화정보원 문화정보",
      "tier": "public",
      "key": "kcisa-culture/k389966",
-     "capturedAt": "2026-12-07T06:14:39+09:00",
+     "capturedAt": "2026-12-08T06:15:15+09:00",
      "title": "[서울] 2026 카즈미 타테이시 트리오 내한공연-크리스마스, 재즈를 만나다",
      "start": null,
      "date": "2026-12-24",
@@ -16124,7 +15644,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c158770",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "2026 카즈미 타테이시 트리오 내한공연-크리스마스, 재즈를 만나다-(서울)",
      "start": "2026-12-24T19:30:00+09:00",
      "date": "2026-12-24",
@@ -16193,7 +15713,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "소극장 혜화당",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": 30000
@@ -16251,7 +15771,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "71662b8ffa0e",
@@ -16276,7 +15796,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160348",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "연극 [안녕, 피터팬]",
      "start": null,
      "date": "2026-12-25",
@@ -16351,7 +15871,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "강서아트리움 아리홀",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": 40000,
@@ -16393,7 +15913,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": null,
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "d6feddb63e43",
@@ -16421,7 +15941,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160306",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "연말 콘서트 [제니스 크리스마스]",
      "start": "2026-12-26T15:30:00+09:00",
      "date": "2026-12-26",
@@ -16497,7 +16017,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "venue": "롯데콘서트홀",
    "host": null,
    "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:05+09:00",
+   "anchorCheckedAt": "2026-12-08T06:10:06+09:00",
    "price": {
     "kind": "paid",
     "amount": null,
@@ -16552,7 +16072,7 @@ window.NEXTBIRD_SNAPSHOT = {
    },
    "past": false,
    "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:05+09:00",
+   "lastCheckedAt": "2026-12-08T06:10:06+09:00",
    "changes": [],
    "conflicts": [],
    "series": "25524507bd76",
@@ -16581,7 +16101,7 @@ window.NEXTBIRD_SNAPSHOT = {
      "sourceName": "서울시 문화행사 정보",
      "tier": "public",
      "key": "seoul-culture/c160302",
-     "capturedAt": "2026-12-07T06:10:05+09:00",
+     "capturedAt": "2026-12-08T06:10:06+09:00",
      "title": "귀를 기울이면 필름 콘서트",
      "start": null,
      "date": "2026-12-30",
@@ -16650,6 +16170,10 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "removed"
   },
   {
+   "id": "ev-8eb1d8e2a1",
+   "reason": "removed"
+  },
+  {
    "id": "ev-9602bbe58f",
    "reason": "removed"
   },
@@ -16670,11 +16194,19 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-cc7d754531",
+   "reason": "curating"
+  },
+  {
    "id": "ev-f54b3fe0e8",
    "reason": "curating"
   },
   {
    "id": "ev-280e4b75d7",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d4c8980918",
    "reason": "curating"
   },
   {
@@ -16686,7 +16218,15 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-43068a2dd8",
+   "reason": "curating"
+  },
+  {
    "id": "ev-a26043e3d4",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-68571f46bb",
    "reason": "curating"
   },
   {
@@ -17386,7 +16926,15 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-4ec461ca9c",
+   "reason": "curating"
+  },
+  {
    "id": "ev-37b96ec53c",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8ca649e8bc",
    "reason": "curating"
   },
   {
@@ -17395,6 +16943,14 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-020710f590",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ac77f6f5e1",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8b376b97c8",
    "reason": "curating"
   },
   {
@@ -17446,6 +17002,10 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-9c31857520",
+   "reason": "curating"
+  },
+  {
    "id": "ev-7633ed2865",
    "reason": "curating"
   },
@@ -17454,11 +17014,23 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-a1fbffbd27",
+   "reason": "curating"
+  },
+  {
    "id": "ev-392792d9ca",
    "reason": "curating"
   },
   {
+   "id": "ev-3098afa82e",
+   "reason": "curating"
+  },
+  {
    "id": "ev-0b52ffe5c8",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1f1d5c90c7",
    "reason": "curating"
   },
   {
@@ -17631,6 +17203,10 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-6d1cdd904c",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d43dfbc233",
    "reason": "curating"
   },
   {
@@ -18138,6 +17714,14 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-d1e4d98182",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-55f42649e1",
+   "reason": "curating"
+  },
+  {
    "id": "ev-8cc44da67d",
    "reason": "curating"
   },
@@ -18159,6 +17743,18 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-526c30f52b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b0ec1ccc28",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-091ac06d85",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c0aae71d5a",
    "reason": "curating"
   },
   {
@@ -18190,6 +17786,10 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-0e429ebe00",
+   "reason": "curating"
+  },
+  {
    "id": "ev-4080de8623",
    "reason": "curating"
   },
@@ -18211,6 +17811,14 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-39da8df255",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5c98db52cc",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-cf73d054fc",
    "reason": "curating"
   },
   {
@@ -18262,6 +17870,10 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-e6139385ea",
+   "reason": "curating"
+  },
+  {
    "id": "ev-f3e61de3f9",
    "reason": "curating"
   },
@@ -18271,6 +17883,18 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-dbeae85c1d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-dd7eda19ee",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-41dc4f8059",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c01c9ecf42",
    "reason": "curating"
   },
   {
@@ -18290,11 +17914,35 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-4c4b15c186",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ea10d30ccb",
+   "reason": "curating"
+  },
+  {
    "id": "ev-d052cdb289",
    "reason": "curating"
   },
   {
+   "id": "ev-e4d8d8255b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d8a02d9cff",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8b35606e0c",
+   "reason": "curating"
+  },
+  {
    "id": "ev-878a7e1df9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-cd5dfea7f9",
    "reason": "curating"
   },
   {
@@ -18306,7 +17954,23 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-9409ec6759",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-469bcfb97d",
+   "reason": "curating"
+  },
+  {
    "id": "ev-e34aa243be",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-e69d4db3a6",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8d640740ef",
    "reason": "curating"
   },
   {
@@ -18314,7 +17978,39 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-5e06d50078",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-fa06357bce",
+   "reason": "curating"
+  },
+  {
    "id": "ev-320409b7b5",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-69d89ba0e5",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5709c1e5f0",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8d13cabf41",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-41b18bbf6a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-2a6394a153",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ad4a1ee283",
    "reason": "curating"
   },
   {
@@ -18322,7 +18018,35 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-e977a2acea",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-74c2e09908",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5cfc094450",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-bf73ae8246",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-59c89566a4",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-914ee057ca",
+   "reason": "curating"
+  },
+  {
    "id": "ev-8b81a98ef3",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-daacc75fbc",
    "reason": "curating"
   },
   {
@@ -18331,6 +18055,10 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-8cb92e58ee",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ac30a3e549",
    "reason": "curating"
   },
   {
@@ -18358,7 +18086,19 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-27bd36f285",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-66677baef3",
+   "reason": "curating"
+  },
+  {
    "id": "ev-ca4f65944c",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-375a66254b",
    "reason": "curating"
   },
   {
@@ -18366,7 +18106,15 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-5c52253f18",
+   "reason": "curating"
+  },
+  {
    "id": "ev-15d6c61f8b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-df63b71d80",
    "reason": "curating"
   },
   {
@@ -18378,7 +18126,59 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
-   "id": "ev-8eb1d8e2a1",
+   "id": "ev-30a6defb75",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-d8ab949bf4",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b2e93bcbcf",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-4b23775b88",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-2405f27580",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c5637d49b4",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-480b72d9ea",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8b7f0d4e36",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-f65f7833d1",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-dfe5e47ef9",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c115dcdc1b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-ca82a0548d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-cc5451e3d7",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-694157ebf8",
    "reason": "curating"
   },
   {
@@ -18422,11 +18222,19 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-b5b8b40a66",
+   "reason": "curating"
+  },
+  {
    "id": "ev-f327a37c21",
    "reason": "curating"
   },
   {
    "id": "ev-bce3dfc135",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-70862c4cc5",
    "reason": "curating"
   },
   {
@@ -18886,6 +18694,10 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-13258317d6",
+   "reason": "curating"
+  },
+  {
    "id": "ev-a9f3adca56",
    "reason": "curating"
   },
@@ -19174,6 +18986,10 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-249f9e5dfa",
+   "reason": "curating"
+  },
+  {
    "id": "ev-0704d28ae0",
    "reason": "curating"
   },
@@ -19195,6 +19011,10 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-ae7e0e0eda",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-e53a269aae",
    "reason": "curating"
   },
   {
@@ -19234,6 +19054,18 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-575926541a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-1b1fce956e",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5b3b3dccc0",
+   "reason": "curating"
+  },
+  {
    "id": "ev-df9eaf8cfe",
    "reason": "curating"
   },
@@ -19255,6 +19087,66 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-5e4c53084a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-dbe8ae3251",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-dc296f868f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6df45ba649",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-8ce32e9e53",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-5f9e315bad",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-bccd657f7a",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-e97acc5435",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-396252c05d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c3c58d7787",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-0f496dbb89",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-b2c37fe48f",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-91881893ec",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a53ae7067b",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-c2aeba39fa",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-6268035ecf",
    "reason": "curating"
   },
   {
@@ -19339,10 +19231,6 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-175d34351c",
-   "reason": "closed"
-  },
-  {
-   "id": "ev-63600bcb73",
    "reason": "closed"
   },
   {
@@ -19494,6 +19382,14 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "closed"
   },
   {
+   "id": "ev-f681c71334",
+   "reason": "closed"
+  },
+  {
+   "id": "ev-9666e91e0a",
+   "reason": "closed"
+  },
+  {
    "id": "ev-639eac1ba7",
    "reason": "closed"
   },
@@ -19630,6 +19526,10 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "curating"
   },
   {
+   "id": "ev-bae33d6bed",
+   "reason": "closed"
+  },
+  {
    "id": "ev-585f29b339",
    "reason": "curating"
   },
@@ -19694,6 +19594,10 @@ window.NEXTBIRD_SNAPSHOT = {
    "reason": "closed"
   },
   {
+   "id": "ev-9bbf4f90ae",
+   "reason": "curating"
+  },
+  {
    "id": "ev-8a2f0412c2",
    "reason": "closed"
   },
@@ -19719,23 +19623,23 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-fdf19645c3",
-   "reason": "curating"
+   "reason": "closed"
   },
   {
    "id": "ev-8d09521551",
-   "reason": "curating"
+   "reason": "closed"
   },
   {
    "id": "ev-0ddb812f9b",
-   "reason": "curating"
+   "reason": "closed"
   },
   {
    "id": "ev-3c52ccb4d9",
-   "reason": "curating"
+   "reason": "closed"
   },
   {
    "id": "ev-423e289e81",
-   "reason": "curating"
+   "reason": "closed"
   },
   {
    "id": "ev-5ae18eb5ae",
@@ -19783,6 +19687,10 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-ad91836c2d",
+   "reason": "curating"
+  },
+  {
+   "id": "ev-a347af3425",
    "reason": "curating"
   },
   {
