@@ -1,22 +1,6 @@
 {
  "history": [
   {
-   "at": "2026-12-06T08:42:12.066Z",
-   "mode": "hook",
-   "host": "claude",
-   "decision": "block",
-   "reason": "landing/index.html is a tasteskill page with no build armed: told how to arm it",
-   "stopHookActive": false
-  },
-  {
-   "at": "2026-12-06T09:46:37.882Z",
-   "mode": "hook",
-   "host": "claude",
-   "decision": "allow",
-   "reason": "no build is active here",
-   "stopHookActive": false
-  },
-  {
    "at": "2026-12-06T09:54:37.567Z",
    "mode": "hook",
    "host": "claude",
@@ -119,6 +103,62 @@
    "decision": "allow",
    "reason": "no build is active here",
    "stopHookActive": true
+  },
+  {
+   "at": "2026-12-07T06:02:02.246Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-07T06:21:50.267Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-07T06:40:40.834Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-07T06:44:08.780Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-07T06:46:35.474Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-07T06:49:38.932Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-07T06:50:53.173Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
   }
  ]
 }

@@ -5,11 +5,11 @@ window.NEXTBIRD_SNAPSHOT = {
  "editionKind": "rules",
  "editionWindowDays": 14,
  "collectedAt": "2026-12-07T08:15:30+09:00",
- "asOf": "2026-12-07T14:56:47+09:00",
+ "asOf": "2026-12-07T15:52:00+09:00",
  "today": "2026-12-07",
  "tz": "Asia/Seoul",
  "staleAfterDays": 7,
- "inputsHash": "bc370085e83be281",
+ "inputsHash": "8e14e5e8c321efe6",
  "sources": [
   {
    "id": "seoul-culture",
@@ -18,6 +18,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "editable": true,
    "attribution": "서울특별시, 서울시 문화행사 정보(서울 열린데이터광장), 공공누리 제1유형",
    "credit": "서울특별시 문화행사 정보(공공누리 제1유형)",
+   "photoCredit": "서울시 문화행사 정보 · 공공누리 제1유형",
    "licenseUrl": "https://data.seoul.go.kr/dataList/OA-15486/S/1/datasetView.do"
   },
   {
@@ -27,6 +28,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "editable": true,
    "attribution": "서울특별시, 서울시 교육 공공서비스예약 정보(서울 열린데이터광장)",
    "credit": "서울특별시 교육 공공서비스예약",
+   "photoCredit": "서울시 공공서비스예약",
    "licenseUrl": "https://data.seoul.go.kr/dataList/OA-2268/S/1/datasetView.do"
   },
   {
@@ -44,6 +46,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "editable": true,
    "attribution": "한국관광공사, 국문 관광정보 서비스(공공데이터포털), 이용허락범위 제한 없음. 사진은 공공누리 제3유형(출처표시·변경금지)",
    "credit": "한국관광공사(사진 공공누리 제3유형)",
+   "photoCredit": "한국관광공사 · 공공누리 제3유형",
    "licenseUrl": "https://www.data.go.kr/data/15101578/openapi.do"
   },
   {
@@ -53,6 +56,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "editable": true,
    "attribution": "한국문화정보원, 한눈에보는문화정보(공공데이터포털), 이용허락범위 제한 없음",
    "credit": "한국문화정보원",
+   "photoCredit": "한국문화정보원",
    "licenseUrl": "https://www.data.go.kr/data/15138937/openapi.do"
   }
  ],
@@ -12337,9 +12341,9 @@ window.NEXTBIRD_SNAPSHOT = {
      "공원의 자연을 활용한 다양한 체험 수업에 참여해보세요~~!!"
     ],
     "notes": [
-     "프로그램 1일 전까지만 취소가 가능하며, 당일 취소 환불 불가합니다. (노쇼 지양)",
-     "(결제 오류로 인한 접수를 못하신 건에 대하여 추가 접수 불가합니다)",
-     "공원입장료는 무료입니다."
+     "사용일 6~3일 전까지 취소 : 이용료의 100분의 10을 공제한 나머지 금액 반환,",
+     "사용일 2~1일 전까지 취소 : 이용료의 100분의 30을 공제한 나머지 금액 반환",
+     "프로그램 1일 전까지만 취소가 가능하며, 당일 취소 환불 불가합니다. (노쇼 지양)"
     ],
     "more": true,
     "sourceName": "서울시 교육 공공서비스예약",

@@ -80,8 +80,15 @@
   // The event's own image (cropped for the app at build time) when there is one; otherwise its drawn cover.
   // A photo licensed without changes (photo.whole) is never cropped or blurred: its frame takes the photo's own
   // proportions (photo.w x photo.h), so the photo fills it edge to edge.
-  // Each photo names the list it came from (data-credit), so a page of photos can credit them (render()).
+  // Each photo names the list it came from (data-credit). Its short credit (photoBy) is shown with the photo, as the
+  // licences ask (KOGL names the source where the work is used; Council of Models B1, 2026-12-07): under the
+  // today card's photo, and as a small line in each list row. An event's page has its full credit line.
   const creditOf = e => e.photo && e.photo.credit ? ` data-credit="${esc(e.photo.credit)}"` : "";
+  const photoSource = e => (e.photo && e.photo.credit ? snapshot.sources.find(s => s.name === e.photo.credit) : null);
+  const photoBy = (e, tag = "small") => {
+    const s = photoSource(e);
+    return s && (s.photoCredit || s.credit) ? `<${tag} class="photo-by">사진 ${esc(s.photoCredit || s.credit)}</${tag}>` : "";
+  };
   const poster = (e, cls = "poster") => e.photo
     ? `<img class="${cls} photo${e.photo.whole ? " whole" : ""}" src="${esc(e.photo.card)}" alt="${esc(`${e.title} 행사 이미지`)}" width="${e.photo.whole && e.photo.w ? e.photo.w : 720}" height="${e.photo.whole && e.photo.h ? e.photo.h : 900}"${creditOf(e)}>`
     : `<img class="${cls} drawn" src="${esc(e.cover.src)}" alt="${esc(e.cover.alt)}" width="1152" height="912">`;
@@ -125,7 +132,7 @@
     : `<button class="save-action" type="button" data-save="${esc(e.id)}" aria-pressed="${isSaved(e.id)}" aria-label="${isSaved(e.id) ? "보관 해제" : "초대장 보관"}">${icon(isSaved(e.id) ? "saved" : "bookmark")}</button>`;
   function row(e, extra = "") {
     return `<a href="#invite/${encodeURIComponent(e.id)}" data-event="${esc(e.id)}">${thumb(e)}
-      <span><strong>${esc(e.title)}</strong><small class="row-when">${esc(C.whenLabel(e))}</small><small>${esc(C.placeLabel(e))} · ${esc(C.priceText(e))}</small>${extra}</span>
+      <span><strong>${esc(e.title)}</strong><small class="row-when">${esc(C.whenLabel(e))}</small><small>${esc(C.placeLabel(e))} · ${esc(C.priceText(e))}</small>${extra}${photoBy(e)}</span>
       ${statusChip(e)}</a>`;
   }
   const list = items => `<ul class="results">${items.map(e => `<li>${row(e)}</li>`).join("")}</ul>`;
@@ -176,7 +183,7 @@
     const more = sessionCount(e) > 1 ? `<p class="more-sessions">이 행사는 ${sessionCount(e)}회 열려요</p>` : "";
     main.innerHTML = `<section class="discovery" aria-labelledby="home-title">${head(position)}${links}
       <article class="feature invite-card">
-        <a class="feature-image${wholeFrame(e)}" href="#invite/${encodeURIComponent(e.id)}" data-event="${esc(e.id)}" aria-label="${esc(e.title)} 초대장 열기">${poster(e)}</a>
+        <div class="feature-media"><a class="feature-image${wholeFrame(e)}" href="#invite/${encodeURIComponent(e.id)}" data-event="${esc(e.id)}" aria-label="${esc(e.title)} 초대장 열기">${poster(e)}</a>${photoBy(e, "p")}</div>
         <div class="feature-copy">
           ${reason(e)}${kicker(e)}
           <h2 class="event-title">${esc(titleOf(e))}</h2>
@@ -292,7 +299,7 @@
     const intro = a.kind === "source" && Array.isArray(a.intro) ? a.intro : [];
     const notes = a.kind === "source" && Array.isArray(a.notes) ? a.notes : [];
     // A concert that lists its works instead of describing itself: the works as a list, never as an introduction.
-    const works = a.kind === "source" && a.works && Array.isArray(a.works.items) && a.works.items.length ? a.works : null;
+    const works = a.kind === "source" && a.works && Array.isArray(a.works.items) && (a.works.items.length || a.works.more) ? a.works : null;
     // The notice the digest was read from (another list's notice when the anchor had no text).
     const noticeUrl = a.kind === "source" ? a.url || null : null;
     const more = a.kind === "source" && a.more
@@ -300,8 +307,8 @@
     const program = programSection(e);
     const parts = [
       intro.length ? `<section class="digest-intro" aria-labelledby="intro-title"><h2 id="intro-title">행사 소개</h2><p>${intro.map(esc).join(" ")}</p></section>` : "",
-      works ? `<section class="digest-works" aria-labelledby="works-title"><h2 id="works-title">${esc(works.label || "공연 곡목")}</h2><ol>${works.items.map(w => `<li>${esc(w)}</li>`).join("")}</ol>${works.more
-        ? `<p class="digest-more">곡목이 더 있어요.${noticeUrl ? ` <a href="${esc(noticeUrl)}" target="_blank" rel="noopener noreferrer">전체 공지에서 확인하기</a>` : ` ${esc(a.sourceName || "출처")} 공지에서 확인해 주세요.`}</p>` : ""}</section>` : "",
+      works ? `<section class="digest-works" aria-labelledby="works-title"><h2 id="works-title">${esc(works.label || "공연 곡목")}</h2>${works.items.length ? `<ol>${works.items.map(w => `<li>${esc(w)}</li>`).join("")}</ol>` : ""}${works.more
+        ? `<p class="digest-more">${works.items.length ? "곡목이 더 있어요." : "곡목은 공지에서 확인해 주세요."}${noticeUrl ? ` <a href="${esc(noticeUrl)}" target="_blank" rel="noopener noreferrer">전체 공지에서 확인하기</a>` : ` ${esc(a.sourceName || "출처")} 공지에서 확인해 주세요.`}</p>` : ""}</section>` : "",
       program,
       notes.length || more ? `<section class="digest-notes" aria-labelledby="notes-title"><h2 id="notes-title">신청 전에 확인하세요</h2>${notes.length ? `<ul>${notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}${more}</section>` : ""
     ].filter(Boolean);
@@ -668,16 +675,6 @@
     else if (view === "brief") title = renderBrief(arg);
     else if (view === "closed") title = renderClosed();
     else title = renderToday(arg);
-    // A page of photos (today, search, saved, briefing, closed) ends with one line crediting the lists its photos
-    // came from, as their licences ask (KOGL type 1 and 3 name the source where the work is used). An event's page
-    // has its own credit line. No collection time or list of every source (Founder, 2026-12-07).
-    if (view !== "invite") {
-      const names = new Set([...main.querySelectorAll("img[data-credit]")].map(img => img.dataset.credit));
-      const parts = snapshot.sources.filter(s => names.has(s.name) && s.credit)
-        .map(s => s.licenseUrl ? `<a href="${esc(s.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(s.credit)}</a>` : esc(s.credit));
-      // Inside the page's own section, so the line keeps the list's width and edges.
-      if (parts.length) (main.querySelector(":scope > section:last-of-type") || main).insertAdjacentHTML("beforeend", `<p class="credit photo-credit">사진 출처 ${parts.join(" · ")}</p>`);
-    }
     document.title = `${title} · 옆집참새`;
     lastHash = location.hash;
     const live = saved.filter(x => events.has(x.id)).length;

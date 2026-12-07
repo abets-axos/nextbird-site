@@ -475,6 +475,12 @@ body.immersive .invite-cover.whole-frame .poster { height: auto; }
 .results .thumb-slot { flex: none; display: grid; place-items: center; width: 76px; height: 76px; }
 .results .thumb-slot img.thumb.whole { width: auto; height: auto; max-width: 76px; max-height: 76px; object-fit: fill; background: none; border-radius: 9px; }
 /* A list row: the days (two lines at most), then the place and price */
+/* The photo's short credit (KOGL): in a list row, last and smaller; under the today card's photo. */
+.results small.photo-by { margin-top: 3px; font-size: 11px; }
+.feature-media { display: flex; flex-direction: column; min-width: 0; }
+.feature-media .feature-image { flex: 1 1 auto; }
+.feature-media .photo-by { margin: 8px 2px 0; font-size: 11px; line-height: 1.4; color: var(--muted); }
+body.immersive .feature-media .photo-by { color: rgb(255 255 255 / .62); }
 .results small.row-when { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 /* Days and hours on their own lines */
 .fact-date, .fact-time { display: block; }
