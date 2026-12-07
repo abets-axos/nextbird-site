@@ -5,11 +5,11 @@ window.NEXTBIRD_SNAPSHOT = {
  "editionKind": "rules",
  "editionWindowDays": 14,
  "collectedAt": "2026-12-07T08:15:30+09:00",
- "asOf": "2026-12-07T16:20:52+09:00",
+ "asOf": "2026-12-07T17:51:14+09:00",
  "today": "2026-12-07",
  "tz": "Asia/Seoul",
  "staleAfterDays": 7,
- "inputsHash": "bddf3d8421998430",
+ "inputsHash": "42979bb9a669755b",
  "sources": [
   {
    "id": "seoul-culture",
@@ -11445,202 +11445,6 @@ window.NEXTBIRD_SNAPSHOT = {
    }
   },
   {
-   "id": "ev-6f4159bc6f",
-   "title": "(추가모집) 서울청년센터성북 [월간 성북 : 연극] 바바서커스 존X무의미해",
-   "kicker": "추가모집",
-   "displayTitle": "서울청년센터성북 [월간 성북 : 연극] 바바서커스 존X무의미해",
-   "topic": "learn",
-   "start": "2026-12-04T00:00:00+09:00",
-   "end": null,
-   "endDate": "2026-12-09",
-   "timeKnown": false,
-   "timeNote": "19:20–21:30",
-   "join": {
-    "kind": "official",
-    "label": "서울시 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261203203335152759",
-    "login": true
-   },
-   "curated": null,
-   "geo": {
-    "lat": 37.59442,
-    "lng": 127.03548
-   },
-   "mode": "offline",
-   "region": "서울 성북",
-   "venue": "서울청년센터 성북",
-   "host": null,
-   "startDisputed": false,
-   "anchorCheckedAt": "2026-12-07T06:10:25+09:00",
-   "price": {
-    "kind": "free",
-    "amount": 0
-   },
-   "priceDisputed": false,
-   "lifecycle": "scheduled",
-   "application": {
-    "state": "open",
-    "method": "서울시 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261203203335152759",
-    "verified": true
-   },
-   "sessions": [],
-   "alsoListed": [],
-   "image": {
-    "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796383699828SS0ZCZGDNWVI7UOI1C9WQ2M34",
-    "sourceId": "seoul-education",
-    "mode": "crop"
-   },
-   "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261203203335152759",
-   "relatedUrl": null,
-   "facts": [
-    [
-     "대상",
-     "청년"
-    ],
-    [
-     "접수",
-     "12월 4일 00:00 – 12월 7일 17:00"
-    ]
-   ],
-   "periodKind": "operating",
-   "alsoOnline": false,
-   "program": {
-    "rows": [
-     [
-      "일시",
-      "2026년 12월 9일(수) 19:20 ~ 21:30"
-     ],
-     [
-      "신청",
-      "~ 12월 7일(월) 17:00까지"
-     ],
-     [
-      "대상",
-      "수능을 갓 마친 예비 청년"
-     ],
-     [
-      "대상",
-      "수능을 준비하던 시절의 나를 들여다보고 싶은 청년 (만 19~39세)"
-     ],
-     [
-      "인원",
-      "16명"
-     ],
-     [
-      "신청",
-      "공공서비스예약"
-     ],
-     [
-      "장소",
-      "아르코예술극장 소극장 (서울특별시 종로구 대학로8길 7)"
-     ],
-     [
-      "문의",
-      "젬마 매니저"
-     ]
-    ],
-    "items": [
-     {
-      "text": "① 공연 전 단체 채팅방에 사전 기대평 남기기",
-      "sub": []
-     },
-     {
-      "text": "② 극단 바바서커스의 연극 함께 관람하기",
-      "sub": []
-     },
-     {
-      "text": "③ 공연 연출님과 작품에 관한 이야기 나누기",
-      "sub": []
-     },
-     {
-      "text": "④ 공연 후 소감 나누며 참여자들과 교류하기",
-      "sub": []
-     }
-    ],
-    "itemsTitle": "활동내용",
-    "from": {
-     "kind": "notice"
-    }
-   },
-   "past": false,
-   "freshness": "fresh",
-   "lastCheckedAt": "2026-12-07T06:10:25+09:00",
-   "changes": [],
-   "conflicts": [],
-   "series": "8e2a504bb2de",
-   "anchorSource": "seoul-education",
-   "editorial": false,
-   "note": null,
-   "about": {
-    "kind": "source",
-    "intro": [
-     "모든 것이 '수능 이후'로 미뤄지던 고3, 기억하시나요?",
-     "긴 시간 수능을 준비해 온 여러분, 정말 고생 많았어요!",
-     "고3이라는 이름 뒤에는 늘 수능이 따라붙었지만, 우리의 고3 시절에 수능만 있었던 건 아니잖아요."
-    ],
-    "notes": [
-     "공연 관람 후 공연 제작진과의 대화 및 간단한 교류 시간이 진행됩니다.",
-     "12월 7일(월) 추첨을 통해 선정된 분께 개별 연락드릴 예정입니다.",
-     "추첨을 통해 선정하며, 취소자가 발생하면 추가 추첨으로 충원할 예정입니다."
-    ],
-    "more": true,
-    "sourceName": "서울시 교육 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261203203335152759"
-   },
-   "cover": {
-    "src": "assets/covers/learn.svg",
-    "alt": ""
-   },
-   "provenance": [
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S261203203335152759",
-     "capturedAt": "2026-12-07T06:10:25+09:00",
-     "title": "(추가모집) 서울청년센터성북 [월간 성북 : 연극] 바바서커스 존X무의미해",
-     "start": null,
-     "date": "2026-12-04",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": true
-    },
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S261203203335152759",
-     "capturedAt": "2026-12-06T18:36:35+09:00",
-     "title": "(추가모집) 서울청년센터성북 [월간 성북 : 연극] 바바서커스 존X무의미해",
-     "start": null,
-     "date": "2026-12-04",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": false
-    },
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S261203203335152759",
-     "capturedAt": "2026-12-06T18:07:23+09:00",
-     "title": "(추가모집) 서울청년센터성북 [월간 성북 : 연극] 바바서커스 존X무의미해",
-     "start": null,
-     "date": "2026-12-04",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": false
-    }
-   ],
-   "photo": {
-    "card": "media/563ea31a63c824d4462e-card.jpg",
-    "thumb": "media/563ea31a63c824d4462e-thumb.jpg",
-    "tone": "#314754",
-    "credit": "서울시 교육 공공서비스예약"
-   }
-  },
-  {
    "id": "ev-9f78c53d81",
    "title": "중랑구 환경교육센터 '겨울 한정! 새들의 급식실'",
    "kicker": null,
@@ -19987,6 +19791,10 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-47d0ee1e83",
+   "reason": "closed"
+  },
+  {
+   "id": "ev-6f4159bc6f",
    "reason": "closed"
   },
   {
