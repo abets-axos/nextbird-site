@@ -317,7 +317,7 @@
   // (pickReason); the full order is in tools/pipeline.cjs.
   function editionRuleText(snapshot) {
     const days = snapshot.editionWindowDays;
-    return `${days === 14 ? "2주" : `${days}일`} 안에 열리는 행사에서 분야마다 한 장씩, 가까운 날부터 골랐어요.`;
+    return `소개나 프로그램이 있는 ${days === 14 ? "2주" : `${days}일`} 안 행사에서 분야마다 한 장씩, 시작일이 오늘 이후인 것부터 골랐어요.`;
   }
   function touchesWeekend(from, to) {
     for (let d = from, i = 0; d <= to && i < 7; d = addDays(d, 1), i++) if (dow(d) === 0 || dow(d) === 6) return true;

@@ -5,11 +5,11 @@ window.NEXTBIRD_SNAPSHOT = {
  "editionKind": "rules",
  "editionWindowDays": 14,
  "collectedAt": "2026-12-07T08:15:30+09:00",
- "asOf": "2026-12-07T15:52:00+09:00",
+ "asOf": "2026-12-07T16:20:52+09:00",
  "today": "2026-12-07",
  "tz": "Asia/Seoul",
  "staleAfterDays": 7,
- "inputsHash": "8e14e5e8c321efe6",
+ "inputsHash": "bddf3d8421998430",
  "sources": [
   {
    "id": "seoul-culture",
@@ -5791,7 +5791,32 @@ window.NEXTBIRD_SNAPSHOT = {
    ],
    "periodKind": null,
    "alsoOnline": false,
-   "program": null,
+   "program": {
+    "rows": [
+     [
+      "장소",
+      "4F 시네마라운지"
+     ],
+     [
+      "비용",
+      "무료"
+     ],
+     [
+      "일시",
+      "2026.11.11(수) ~ 12.23(수) 매주 수요일 저녁 5시-6시 | 6시-7시 (총 2회 진행)"
+     ],
+     [
+      "문의",
+      "서울영화센터 대표문의 (02-3455-8389)"
+     ]
+    ],
+    "items": [],
+    "itemsTitle": null,
+    "from": {
+     "kind": "page",
+     "url": "https://www.seoulfilmcenter.com/evnt/view.do?evntSn=2611090001\u0026key=2508270012\u0026pageIndex=1\u0026sw=\u0026sc_sttsCd=\u0026sc_wDateS=\u0026sc_wDateE="
+    }
+   },
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-07T06:10:05+09:00",
@@ -9545,7 +9570,36 @@ window.NEXTBIRD_SNAPSHOT = {
    ],
    "periodKind": null,
    "alsoOnline": false,
-   "program": null,
+   "program": {
+    "rows": [
+     [
+      "장소",
+      "아르코꿈밭극장"
+     ],
+     [
+      "일시",
+      "평일 19시 30분｜토 15시·19시｜일 15시 (월 공연없음)"
+     ],
+     [
+      "소요 시간",
+      "110분 (인터미션 없음) *변경될 수 있음"
+     ],
+     [
+      "문의",
+      "1600-6261"
+     ],
+     [
+      "대상",
+      "11세 이상 관람가(2015년 12월 31일 출생자까지)"
+     ]
+    ],
+    "items": [],
+    "itemsTitle": null,
+    "from": {
+     "kind": "page",
+     "url": "https://www.ntck.or.kr/ko/performance/info/257339"
+    }
+   },
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-07T06:10:05+09:00",
@@ -14463,7 +14517,28 @@ window.NEXTBIRD_SNAPSHOT = {
    ],
    "periodKind": null,
    "alsoOnline": false,
-   "program": null,
+   "program": {
+    "rows": [
+     [
+      "장소",
+      "꿈의숲 콘서트홀"
+     ],
+     [
+      "대상",
+      "3세 이상 관람 가능"
+     ],
+     [
+      "소요 시간",
+      "80분"
+     ]
+    ],
+    "items": [],
+    "itemsTitle": null,
+    "from": {
+     "kind": "page",
+     "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37779\u0026menuNo=1200007"
+    }
+   },
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-07T06:10:05+09:00",
@@ -14736,7 +14811,24 @@ window.NEXTBIRD_SNAPSHOT = {
    ],
    "periodKind": null,
    "alsoOnline": false,
-   "program": null,
+   "program": {
+    "rows": [
+     [
+      "소요 시간",
+      "총 100분"
+     ],
+     [
+      "장소",
+      "서초문화예술회관 아트홀"
+     ]
+    ],
+    "items": [],
+    "itemsTitle": null,
+    "from": {
+     "kind": "page",
+     "url": "https://ticket.yes24.com/Perf/61138"
+    }
+   },
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-07T06:10:05+09:00",
@@ -15715,7 +15807,28 @@ window.NEXTBIRD_SNAPSHOT = {
    ],
    "periodKind": null,
    "alsoOnline": false,
-   "program": null,
+   "program": {
+    "rows": [
+     [
+      "장소",
+      "꿈의숲 퍼포먼스홀"
+     ],
+     [
+      "대상",
+      "7세 이상 관람 가능"
+     ],
+     [
+      "소요 시간",
+      "70분"
+     ]
+    ],
+    "items": [],
+    "itemsTitle": null,
+    "from": {
+     "kind": "page",
+     "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37781\u0026menuNo=1200007"
+    }
+   },
    "past": false,
    "freshness": "fresh",
    "lastCheckedAt": "2026-12-07T06:10:05+09:00",
@@ -16317,7 +16430,7 @@ window.NEXTBIRD_SNAPSHOT = {
    "program": {
     "rows": [
      [
-      "일시",
+      "소요 시간",
       "총 60분"
      ],
      [
