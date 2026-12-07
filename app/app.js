@@ -184,7 +184,6 @@
   }
 
   // ---------- detail ----------
-  const TIER = { organizer: "주최", public: "공공", aggregator: "모음" };
   function noticeBoxes(e) {
     const out = [];
     const names = new Map(snapshot.sources.map(s => [s.id, s.name]));
@@ -234,20 +233,14 @@
     try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; }
   }
 
-  function attribution(e) {
-    const ids = [...new Set(e.provenance.map(p => p.sourceId))];
-    const lines = ids.map(id => sourceById.get(id)).filter(s => s && s.attribution)
-      .map(s => `<li>${esc(s.attribution)}${s.licenseUrl ? ` · <a href="${esc(s.licenseUrl)}" target="_blank" rel="noopener noreferrer">이용조건</a>` : ""}</li>`);
-    return lines.length ? `<ul class="attribution">${lines.join("")}</ul>` : "";
-  }
-  function provenance(e) {
-    const count = new Set(e.provenance.map(p => p.sourceId)).size;
-    return `<details class="source-fold"><summary><span>출처와 갱신 기록 <small>${count}곳 · ${e.provenance.length}건</small></span>${icon("down")}</summary>
-      <p>여러 출처의 공지를 같은 회차로 묶었어요. 일정·가격·상태는 ‘기준’ 표시가 된 공지를 따릅니다.</p>
-      <ul class="source-list">${e.provenance.map(p => `<li class="source-entry">
-        <p><strong>${esc(p.sourceName)}</strong> <span class="tier">${esc(TIER[p.tier] || "")}</span>${p.anchor ? ` <span class="tier anchor">기준</span>` : ""}<small>${esc(C.stampLabel(p.capturedAt))} 확인</small></p>
-        <p>${esc(p.title)}</p><p class="muted">${esc([p.start ? `${C.dayLabel(p.start)} ${p.start.slice(11, 16)}` : p.date ? C.dayLabel(p.date) : "", p.priceText, p.statusText === "주최측확인" ? "" : p.statusText].filter(Boolean).join(" · "))}</p>
-      </li>`).join("")}</ul></details>${attribution(e)}`;
+  // The credit the licences ask for (공공누리 제1유형 data, 제3유형 photos): one line naming this event's sources,
+  // each linked to its terms. The record of every source and check (the old "출처와 갱신 기록") is no longer shown
+  // (Founder, 2026-12-07); the links to the source and the check time stay on the page.
+  function credit(e) {
+    const ids = [...new Set([e.anchorSource, ...e.provenance.map(p => p.sourceId)].filter(Boolean))];
+    const parts = ids.map(id => sourceById.get(id)).filter(s => s && s.credit)
+      .map(s => s.licenseUrl ? `<a href="${esc(s.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(s.credit)}</a>` : esc(s.credit));
+    return parts.length ? `<p class="credit">자료 출처 ${parts.join(" · ")}</p>` : "";
   }
   // The place: venue and district, and a map of the spot from the source's coordinates (OpenStreetMap), shown
   // at once. Map-app links are not offered: none could be checked to open the right place every time.
@@ -284,10 +277,32 @@
     const dl = rows.size ? `<dl class="program-rows">${order.map(label => `<div><dt>${esc(label)}</dt>${rows.get(label).map(v => `<dd>${esc(v)}</dd>`).join("")}</div>`).join("")}</dl>` : "";
     const steps = p && p.items.length ? `<h3>${esc(p.itemsTitle || "프로그램 내용")}</h3><ul class="program-steps">${p.items.map(x =>
       `<li>${esc(x.text)}${x.sub.length ? `<ul>${x.sub.map(s => `<li>${esc(s)}</li>`).join("")}</ul>` : ""}</li>`).join("")}</ul>` : "";
-    const from = !p ? "" : p.from.kind === "page"
-      ? `<p class="fine">항목은 주최 측 페이지(<a href="${esc(p.from.url)}" target="_blank" rel="noopener noreferrer">${esc(hostOf(p.from.url))}</a>)의 문구를 그대로 옮겨 정리했어요.</p>`
-      : `<p class="fine">항목은 ${esc(e.about.sourceName)} 공지 문구를 그대로 옮겨 정리했어요.</p>`;
-    return `<section class="program" aria-labelledby="program-title"><h2 id="program-title">프로그램 안내</h2>${dl}${steps}${from}</section>`;
+    return `<section class="program" aria-labelledby="program-title"><h2 id="program-title">프로그램 안내</h2>${dl}${steps}</section>`;
+  }
+  // The notice, refined (tools/pipeline.cjs digestOf): its opening sentences, the programme, and a few cautions,
+  // each a whole sentence or line in the source's words. The whole notice is never copied in; it stays at the source.
+  function noticeDigest(e) {
+    const a = e.about || {};
+    const intro = a.kind === "source" && Array.isArray(a.intro) ? a.intro : [];
+    const notes = a.kind === "source" && Array.isArray(a.notes) ? a.notes : [];
+    // The notice the digest was read from (another list's notice when the anchor had no text).
+    const noticeUrl = a.kind === "source" ? a.url || null : null;
+    const more = a.kind === "source" && a.more
+      ? `<p class="digest-more">신청 전에 확인할 내용이 더 있어요.${noticeUrl ? ` <a href="${esc(noticeUrl)}" target="_blank" rel="noopener noreferrer">전체 공지에서 확인하기</a>` : ` ${esc(a.sourceName || "출처")} 공지에서 확인해 주세요.`}</p>` : "";
+    const program = programSection(e);
+    const parts = [
+      intro.length ? `<section class="digest-intro" aria-labelledby="intro-title"><h2 id="intro-title">행사 소개</h2><p>${intro.map(esc).join(" ")}</p></section>` : "",
+      program,
+      notes.length || more ? `<section class="digest-notes" aria-labelledby="notes-title"><h2 id="notes-title">신청 전에 확인하세요</h2>${notes.length ? `<ul>${notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}${more}</section>` : ""
+    ].filter(Boolean);
+    if (!parts.length) return "";
+    const p = e.program;
+    const fromNotice = intro.length || notes.length || (p && p.from.kind !== "page");
+    const fromPage = p && p.from.kind === "page"
+      ? `프로그램 항목은 주최 측 페이지(<a href="${esc(p.from.url)}" target="_blank" rel="noopener noreferrer">${esc(hostOf(p.from.url))}</a>)에서 옮겼어요.` : "";
+    const whole = noticeUrl ? ` <a href="${esc(noticeUrl)}" target="_blank" rel="noopener noreferrer">전체 공지 보기</a>` : "";
+    const fine = `<p class="fine">${fromNotice && a.sourceName ? `${esc(a.sourceName)} 공지의 문장을 그대로 골라 옮겼어요.` : ""}${fromPage ? ` ${fromPage}` : ""}${whole}</p>`;
+    return `<div class="digest">${parts.join("")}${fine}</div>`;
   }
 
   // How to take part, from what the build found (real data). The demo keeps the older application panel.
@@ -353,12 +368,9 @@
       return "초대장을 찾을 수 없어요";
     }
     setStage(e);
-    const paragraphs = text => String(text).split("\n").map(line => `<p>${esc(line)}</p>`).join("");
-    // The notice's full text stays available; when the programme card already lays it out, it is folded away.
-    const about = e.about.kind === "editorial" ? `<p class="about">${esc(e.about.text)}</p>`
-      : e.about.kind === "withheld" ? `<div class="source-text"><h2>${esc(e.about.sourceName)} 공지 내용</h2><p class="muted">이 공지의 설명은 검토가 끝날 때까지 보여드리지 않아요.</p></div>`
-      : e.about.text && e.program ? `<details class="source-text"><summary>${esc(e.about.sourceName)} 공지 전문 보기</summary>${paragraphs(e.about.text)}<p class="fine">출처 문구에서 서식만 정리했어요.</p></details>`
-      : e.about.text ? `<div class="source-text"><h2>${esc(e.about.sourceName)} 공지 내용</h2>${paragraphs(e.about.text)}<p class="fine">출처 문구에서 서식만 정리했어요.</p></div>` : "";
+    const about = e.about.kind === "editorial" ? `<p class="about">${esc(e.about.text)}</p>${programSection(e)}`
+      : e.about.kind === "withheld" ? `${programSection(e)}<div class="source-text"><h2>${esc(e.about.sourceName)} 공지 내용</h2><p class="muted">이 공지의 설명은 검토가 끝날 때까지 보여드리지 않아요.</p></div>`
+      : noticeDigest(e);
     main.innerHTML = `<article class="invitation theme-${esc(coverKey(e))}">
       <a class="back" href="${esc(returnHash())}" data-return>${icon("back")}돌아가기</a>
       <div class="invite-shell">
@@ -370,12 +382,10 @@
           ${noticeBoxes(e)}
           ${sessionsPanel(e)}
           ${e.note ? `<div class="editor-note"><img src="assets/sparrow.png" width="35" height="28" alt=""><div><h2>참새가 고른 이유</h2><p>${esc(e.note)}</p></div></div>` : ""}
-          ${programSection(e)}
           ${about}
           ${archived ? "" : `<div class="detail-action">${saveButton(e, true)}</div>`}
           ${archived ? closedNotice(e) : joinSection(e)}
-          ${provenance(e)}
-          ${e.photo ? `<p class="image-credit">${e.photo.whole ? `이미지: ${esc(e.photo.credit)} 제공(공공누리 제3유형). 자르거나 바꾸지 않고 크기만 줄였어요.` : `이미지: ${esc(e.photo.credit)} 제공 이미지를 화면 크기에 맞게 잘라 썼어요.`}</p>` : ""}
+          ${credit(e)}
           <p class="reviewed">마지막 확인 <time datetime="${esc(e.lastCheckedAt)}">${esc(C.stampLabel(e.lastCheckedAt))} (한국시간)</time> · ${esc(C.ageLabel(e.lastCheckedAt, snapshot.asOf))}</p>
         </div>
       </div></article>`;
@@ -646,6 +656,9 @@
     else if (view === "brief") title = renderBrief(arg);
     else if (view === "closed") title = renderClosed();
     else title = renderToday(arg);
+    // An event's page ends with its own credit and check time: the collection time and source list are not repeated
+    // below it (Founder, 2026-12-07). The fictional demo keeps its label on every page.
+    if (footNote) footNote.hidden = view === "invite" && !snapshot.demo;
     document.title = `${title} · 옆집참새`;
     lastHash = location.hash;
     const live = saved.filter(x => events.has(x.id)).length;
