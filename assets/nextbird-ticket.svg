@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1100" viewBox="105 45 730 550" role="img" aria-labelledby="title desc">
+  <title id="title">옆집참새 – 이벤트 티켓</title>
+  <desc id="desc">보라색 테두리와 노란 별이 있는 티켓 뒤에서 고개를 내민 갈색 참새.</desc>
+  <defs>
+    <linearGradient id="feathers" x1="0" y1="0" x2="0.4" y2="1">
+      <stop stop-color="#DDA078"/>
+      <stop offset="0.62" stop-color="#D68C5D"/>
+      <stop offset="1" stop-color="#C77F46"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFF9E9"/>
+      <stop offset="1" stop-color="#FBF1DC"/>
+    </linearGradient>
+    <linearGradient id="ticketPaper" x1="0" y1="0" x2="0.86" y2="0.92">
+      <stop stop-color="#FFFDFB"/>
+      <stop offset="1" stop-color="#FAF5EF"/>
+    </linearGradient>
+    <linearGradient id="lavender" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#DFC8F0"/>
+      <stop offset="0.54" stop-color="#D5B9EA"/>
+      <stop offset="1" stop-color="#C9ABE2"/>
+    </linearGradient>
+    <linearGradient id="lavenderFade" x1="0" y1="0" x2="1" y2="0.25">
+      <stop stop-color="#DCC4EC" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#DCC4EC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#FFB82A"/>
+      <stop offset="1" stop-color="#FFC63C"/>
+    </linearGradient>
+    <path id="birdShape" d="M 229,289 C 240,272 252,260 267,248 C 281,188 314,139 365,107 C 430,67 497,65 558,93 C 603,114 628,152 642,210 C 661,224 674,244 677,271 L 678,329 L 222,329 Z"/>
+    <clipPath id="birdClip"><use href="#birdShape"/></clipPath>
+    <path id="ticketShape" d="M 149,397 L 146,344 C 145,315 164,300 195,296 L 619,279 Q 632,278 640,289 Q 647,277 660,276 L 725,273 C 757,273 770,291 771,316 L 771,347 C 746,351 727,368 727,391 C 727,416 746,434 773,435 L 774,479 C 774,510 753,527 720,530 L 660,535 Q 649,536 641,525 Q 633,538 615,539 L 205,560 C 167,562 151,545 150,514 L 150,489 C 174,484 194,465 194,444 C 194,421 175,400 149,397 Z"/>
+    <clipPath id="ticketClip"><use href="#ticketShape"/></clipPath>
+  </defs>
+  <!-- Three cheerful discovery rays -->
+  <g fill="url(#gold)">
+    <path d="M 681,125 L 705,81 Q 713,67 725,74 Q 738,82 731,95 L 704,140 Q 698,150 687,144 Q 677,138 681,125 Z"/>
+    <path d="M 725,148 L 779,110 Q 792,101 801,114 Q 809,126 794,136 L 739,172 Q 728,178 721,167 Q 714,157 725,148 Z"/>
+    <path d="M 748,191 L 795,191 Q 808,192 809,204 Q 810,218 795,219 L 748,215 Q 734,214 734,203 Q 734,191 748,191 Z"/>
+  </g>
+  <!-- Sparrow, with cream facial patches and chestnut crown -->
+  <g>
+    <use href="#birdShape" fill="url(#feathers)"/>
+    <g clip-path="url(#birdClip)">
+      <path fill="url(#face)" d="M 276,251 C 299,237 321,232 333,223 C 345,181 375,155 413,156 C 446,155 472,170 486,196 C 495,181 510,176 529,184 C 535,155 556,138 580,140 C 606,141 625,168 630,211 C 657,231 671,257 675,281 L 674,333 L 251,333 C 253,310 260,290 281,271 L 276,251 Z"/>
+      <path fill="#C9854E" d="M 228,286 C 250,263 268,255 286,258 C 306,260 325,266 332,282 L 321,320 L 220,327 Z"/>
+    </g>
+    <use href="#birdShape" fill="none" stroke="#432D27" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="413" cy="212" rx="21" ry="22" fill="#38251E"/>
+    <ellipse cx="581" cy="191" rx="18" ry="20" fill="#38251E"/>
+    <path d="M 480,197 C 488,181 505,176 520,186 C 529,192 539,201 533,212 C 529,223 517,233 509,233 C 498,233 487,223 481,216 Q 476,207 480,197 Z" fill="#B56D39" stroke="#432D27" stroke-width="15" stroke-linejoin="round"/>
+  </g>
+  <!-- Ticket with real vector clipping, not an embedded bitmap -->
+  <g>
+    <use href="#ticketShape" fill="url(#ticketPaper)"/>
+    <g clip-path="url(#ticketClip)">
+      <path d="M 134,291 L 546,282 L 178,565 L 125,574 Z" fill="url(#lavender)"/>
+      <path d="M 135,302 L 546,283 L 492,323 L 135,337 Z" fill="#FFF9FF" opacity="0.14"/>
+      <path d="M 139,501 L 248,454 L 379,557 L 150,568 Z" fill="url(#lavenderFade)"/>
+      <path d="M 278,421 C 281,405 302,390 320,378 Q 335,368 335,381 Q 332,392 320,403 L 290,440 Q 278,451 278,421 Z" fill="#B796D8" opacity="0.64"/>
+    </g>
+    <use href="#ticketShape" fill="none" stroke="#623B83" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#623B83" stroke-width="23" stroke-linecap="round">
+      <path d="M 640,287 L 641,301"/>
+      <path d="M 642,350 L 642,373"/>
+      <path d="M 642,427 L 642,452"/>
+      <path d="M 642,503 L 642,526"/>
+    </g>
+    <path fill="url(#gold)" d="M 493,381 Q 500,381 504,392 L 515,420 L 549,422 Q 560,423 559,431 Q 559,435 551,442 L 531,458 L 540,487 Q 544,500 534,502 Q 529,503 521,499 L 494,482 L 467,501 Q 455,509 450,500 Q 448,496 452,483 L 458,459 L 432,438 Q 422,430 430,425 Q 434,422 446,422 L 471,420 L 483,391 Q 487,381 493,381 Z"/>
+  </g>
+</svg>

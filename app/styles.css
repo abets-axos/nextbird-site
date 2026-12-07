@@ -29,7 +29,7 @@ main:focus { outline: none; }
 .masthead { border-bottom: 1px solid var(--line); }
 .bar { min-height: 78px; display: flex; justify-content: space-between; align-items: center; }
 .brand { display: inline-flex; gap: 8px; align-items: center; font-family: var(--display); font-size: 26px; font-weight: 800; letter-spacing: -.085em; }
-.brand img { width: 43px; height: auto; }
+.brand img { width: auto; height: 50px; font-size: 13px; line-height: 1.25; letter-spacing: 0; }
 nav { display: flex; align-items: center; gap: 11px; }
 nav a { display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 0 11px; min-width: 44px; min-height: 44px; border-radius: 12px; font-size: 15px; font-weight: 600; }
 nav a:hover, nav a[aria-current] { background: #e9ebe0; }
@@ -150,7 +150,7 @@ summary::-webkit-details-marker { display: none; }
   nav { gap: 1px; }
   nav a { font-size: 14px; padding: 0 8px; }
   .brand { font-size: 23px; gap: 4px; }
-  .brand img { width: 36px; }
+  .brand img { height: 42px; }
   .discovery { padding-top: 27px; }
   .issue-head { margin-bottom: 18px; }
   .issue-date { font-size: 12px; gap: 7px; }
@@ -332,6 +332,8 @@ body.immersive .backdrop::after { content: ""; position: absolute; inset: 0;
 body.immersive :focus-visible { outline-color: #fff; }
 body.immersive .masthead { border-bottom-color: rgb(255 255 255 / .14); }
 body.immersive .brand, body.immersive nav a, body.immersive .back { color: #fff; }
+/* The CI is one brown; over a photo backdrop it turns white. */
+body.immersive .brand img { filter: brightness(0) invert(1); }
 body.immersive nav a:hover, body.immersive nav a[aria-current] { background: rgb(255 255 255 / .12); }
 body.immersive #save-count { background: #fff; color: #1d241f; }
 body.immersive .icon { filter: invert(1); opacity: .92; }
