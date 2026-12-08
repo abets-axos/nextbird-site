@@ -5,11 +5,11 @@ window.NEXTBIRD_SNAPSHOT = {
  "editionKind": "rules",
  "editionWindowDays": 14,
  "collectedAt": "2026-12-08T06:15:35+09:00",
- "asOf": "2026-12-08T06:16:55+09:00",
+ "asOf": "2026-12-08T13:13:55+09:00",
  "today": "2026-12-08",
  "tz": "Asia/Seoul",
  "staleAfterDays": 7,
- "inputsHash": "dcf1f22f5b23697a",
+ "inputsHash": "acede599a0433723",
  "sources": [
   {
    "id": "seoul-culture",
@@ -4539,173 +4539,6 @@ window.NEXTBIRD_SNAPSHOT = {
    "photo": {
     "card": "media/c3a91a5c8d27555925c4-card.jpg",
     "thumb": "media/c3a91a5c8d27555925c4-thumb.jpg",
-    "tone": "#3f3c49",
-    "credit": "서울시 교육 공공서비스예약"
-   }
-  },
-  {
-   "id": "ev-1478ecec55",
-   "title": "[12월 온라인] 2026 대시민 정비사업 아카데미(12/9)",
-   "kicker": "12월 온라인",
-   "displayTitle": "2026 대시민 정비사업 아카데미(12/9)",
-   "topic": "learn",
-   "start": "2026-10-13T00:00:00+09:00",
-   "end": null,
-   "endDate": "2026-12-09",
-   "timeKnown": false,
-   "timeNote": "19:00–21:00",
-   "join": {
-    "kind": "official",
-    "label": "서울시 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261013104809822247",
-    "login": true
-   },
-   "curated": null,
-   "geo": {
-    "lat": 37.53309,
-    "lng": 127.07655
-   },
-   "mode": "offline",
-   "region": "서울 광진",
-   "venue": "온라인",
-   "host": null,
-   "startDisputed": false,
-   "anchorCheckedAt": "2026-12-08T06:10:27+09:00",
-   "price": {
-    "kind": "free",
-    "amount": 0
-   },
-   "priceDisputed": false,
-   "lifecycle": "scheduled",
-   "application": {
-    "state": "open",
-    "method": "서울시 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261013104809822247",
-    "verified": true
-   },
-   "sessions": [],
-   "alsoListed": [],
-   "image": {
-    "url": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1791856229790KAY6W6I3T8IURBWMSYF5HTFM5",
-    "sourceId": "seoul-education",
-    "mode": "crop"
-   },
-   "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261013104809822247",
-   "relatedUrl": null,
-   "facts": [
-    [
-     "대상",
-     "제한없음(서울시민 누구나)"
-    ],
-    [
-     "접수",
-     "10월 13일 00:00 – 12월 8일 10:00"
-    ],
-    [
-     "문의",
-     "02-464-4114"
-    ]
-   ],
-   "periodKind": "operating",
-   "alsoOnline": false,
-   "program": {
-    "rows": [
-     [
-      "대상",
-      "서울시민 누구나"
-     ],
-     [
-      "일시",
-      "2026년 12월 9일 수요일 19:00-21:00 (120 분)"
-     ],
-     [
-      "신청",
-      "2026 년 12 월 8 일까지"
-     ],
-     [
-      "비용",
-      "무료"
-     ],
-     [
-      "문의",
-      "02-464-4114(대시민 정비사업 아카데미 사무국)"
-     ]
-    ],
-    "items": [],
-    "itemsTitle": null,
-    "from": {
-     "kind": "notice"
-    }
-   },
-   "past": false,
-   "freshness": "fresh",
-   "lastCheckedAt": "2026-12-08T06:10:27+09:00",
-   "changes": [],
-   "conflicts": [],
-   "series": "7494a71bcd6a",
-   "anchorSource": "seoul-education",
-   "editorial": false,
-   "note": null,
-   "about": {
-    "kind": "source",
-    "intro": [
-     "재개발, 재건축 비용마련은 어떻게?"
-    ],
-    "notes": [
-     "온라인 강의 접속 주소는 신청하신 분들께 강의 당일 문자로 안내드립니다."
-    ],
-    "more": false,
-    "sourceName": "서울시 교육 공공서비스예약",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261013104809822247"
-   },
-   "cover": {
-    "src": "assets/covers/learn.svg",
-    "alt": ""
-   },
-   "provenance": [
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S261013104809822247",
-     "capturedAt": "2026-12-08T06:10:27+09:00",
-     "title": "[12월 온라인] 2026 대시민 정비사업 아카데미(12/9)",
-     "start": null,
-     "date": "2026-10-13",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": true
-    },
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S261013104809822247",
-     "capturedAt": "2026-12-06T18:36:35+09:00",
-     "title": "[12월 온라인] 2026 대시민 정비사업 아카데미(12/9)",
-     "start": null,
-     "date": "2026-10-13",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": false
-    },
-    {
-     "sourceId": "seoul-education",
-     "sourceName": "서울시 교육 공공서비스예약",
-     "tier": "public",
-     "key": "seoul-education/S261013104809822247",
-     "capturedAt": "2026-12-06T18:07:23+09:00",
-     "title": "[12월 온라인] 2026 대시민 정비사업 아카데미(12/9)",
-     "start": null,
-     "date": "2026-10-13",
-     "priceText": "무료",
-     "statusText": "접수중",
-     "anchor": false
-    }
-   ],
-   "photo": {
-    "card": "media/2fa81b0e16a364ed6105-card.jpg",
-    "thumb": "media/2fa81b0e16a364ed6105-thumb.jpg",
     "tone": "#3f3c49",
     "credit": "서울시 교육 공공서비스예약"
    }
@@ -19395,6 +19228,10 @@ window.NEXTBIRD_SNAPSHOT = {
   },
   {
    "id": "ev-ab2a7c2caf",
+   "reason": "closed"
+  },
+  {
+   "id": "ev-1478ecec55",
    "reason": "closed"
   },
   {
